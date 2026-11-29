@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-28T06:08:08.647Z",
+  "lastUpdated": "2026-11-29T05:27:49.147Z",
   "comparisonAsOf": "2026-10-31",
   "monthKey": "2026-11",
   "monthStartSnapshot": "2026-10-31",
   "monthlySummary": {
-    "new": 1,
+    "new": 2,
     "exit": 1,
-    "pending": 1,
+    "pending": 0,
     "stale": 0
   },
   "health": {
@@ -488,7 +488,7 @@
       "storeId": "롯데-0013",
       "brand": "지오송지오",
       "sales": "",
-      "note": "신규 입점 재확인 중",
+      "note": "이번 달 신규 입점",
       "changeMonth": "2026-11",
       "comparisonCheck": "2026-10-31 미입점"
     },
