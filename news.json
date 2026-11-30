@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T03:33:22.806Z",
+  "lastUpdated": "2026-11-30T04:00:21.982Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -25,7 +25,7 @@
         "띠어리 옴믴 패션",
         "Theory 남성 패션"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -51,7 +51,7 @@
         "시스템옴므",
         "시스템옴므 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 22,
+      "candidates": 19,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 12,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 10,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 18,
       "sources": {
         "google": true,
         "naver": true
@@ -399,7 +399,7 @@
         "이스트로그 패션",
         "프레이트 패션"
       ],
-      "candidates": 8,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,14 @@
   ],
   "industry": [
     {
+      "title": "미스토홀딩스, 강남으로 본사 이전…아쿠쉬네트코리아도 한 지붕",
+      "link": "https://www.kukinews.com/article/view/kuk202611300059",
+      "source": "kukinews.com",
+      "pubDate": "2026-11-30T01:48:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "장인정신부터 캐릭터까지... 겨울 패션 이야기 입었다 [최기자의 패션 ...",
       "link": "https://www.meconomynews.com/news/articleView.html?idxno=204270",
       "source": "meconomynews.com",
@@ -542,21 +550,21 @@
       "pubDate": "2026-11-23T04:36:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "아모레퍼시픽, 남성 립케어 신제품부터 1위 쿠션까지 연말 뷰티 공세 박...",
-      "link": "https://www.pointe.co.kr/news/articleView.html?idxno=88231",
-      "source": "pointe.co.kr",
-      "pubDate": "2026-11-23T01:38:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "협업·신제품"
-      ]
     }
   ],
   "data": {
     "타임옴므": [],
     "띠어리맨": [
+      {
+        "title": "[매치업] 이제는 경험…콘텐츠 확장하는 삼성물산 패션·LF",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088927",
+        "source": "shinailbo.co.kr",
+        "pubDate": "2026-11-29T20:00:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "리뉴얼·확장"
+        ]
+      },
       {
         "title": "진짜 문제는 옷이 아니다…ABC로 풀어본 '영포티 논쟁' [더 라이프이스...",
         "link": "https://www.hankyung.com/article/202611096066Q",
@@ -616,6 +624,14 @@
         "events": []
       },
       {
+        "title": "준지, 중국 럭셔리 시장 본격 진출",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuVmVTSUpvdWpHNFBnSXZLVjJuR2RMajdZQzE5YV9lYnhWYkc2THJtZHZHMEpvQklYbk55UUZVNDdnaW5LMm1qUzYzUG9jdTh4NGZCa1Jocm1MbTVZeTRwRWU1REVrVlZIczY5ZnpqSzZ3WUZzWS1JazhR?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-11-25T04:57:14.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "'스타일워즈' 3라운드 팀전 미션 갈등 고조",
         "link": "https://www.bntnews.co.kr/article/view/bnt202611250141",
         "source": "bntnews.co.kr",
@@ -630,20 +646,36 @@
         "pubDate": "2026-11-24T23:46:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "삼성물산 패션, 3분기 실적 '호조'…브랜드별 성장전략 통했다",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150422",
-        "source": "ktnews.com",
-        "pubDate": "2026-11-24T17:06:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "송지오옴므": [],
     "스톤아일랜드": [
+      {
+        "title": "\"40대 되면 후드티도 압수?\"…'영포티 금지 목록' 대체 뭐길래",
+        "link": "http://www.yonhapnewstv.co.kr/news/AKR20261130114903VMu",
+        "source": "yonhapnewstv.co.kr",
+        "pubDate": "2026-11-30T02:49:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "\"40대는 후드티·아이폰·성수동 금지\"…'영포티' 조롱 확산",
+        "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090062.html",
+        "source": "news.tvchosun.com",
+        "pubDate": "2026-11-29T22:31:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[패션 공간의 경제학③] 스톤아일랜드, 독립 디자이너 7팀과 매장 제작…가구·조명·음향까지 분업",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zLXlUXzdQR0VTYWdjb19VOVRfdExPSS0za1BzTEFHY0JfcEJjR2wwMTRVcWNLVlpidl9CVXlqYndfWWpHaVFLTlNnanRsS3MzTGlWcGpjZzVXcDZQMklGeWFvTXBDYmJmdGlEVnBfXzk?oc=5",
+        "source": "케이트렌디뉴스",
+        "pubDate": "2026-11-29T21:35:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "[패션 공간의 경제학②] 스톤아일랜드가 코르크를 태운 이유…옷감 연구에서 건축 소재로",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOEpWX19lSFhub2ZMRFpmeVU5cVM1NXdLdlg5OTFkdm9iTlFXR1NMV2MtaFBHVnVTQUY4RjVvcFM3WDU4MnU0SGc3RjRYWjNDcGU0UnN6Zk8xb1FEQ2tCanVrZ2pfT29MZjZFLXowblE?oc=5",
@@ -686,6 +718,14 @@
     ],
     "CP컴퍼니": [
       {
+        "title": "연말 럭셔리 정조준...쿠팡 알럭스, 대규모 캠페인·블프 총력전",
+        "link": "https://www.techm.kr/news/articleView.html?idxno=157900",
+        "source": "techm.kr",
+        "pubDate": "2026-11-29T08:12:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "수능 끝나자 220원 특가까지…구찌·셀린느부터 생굴까지 할인 경쟁",
         "link": "https://www.segye.com/newsView/20261121502248?OutUrl=naver",
         "source": "segye.com",
@@ -706,14 +746,6 @@
         "link": "https://www.hankyung.com/article/202611200185v",
         "source": "hankyung.com",
         "pubDate": "2026-11-20T06:27:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "알럭스, 패션 블랙 프라이데이 진행…33만개 상품 선보여",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229151",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-11-20T04:42:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -844,6 +876,40 @@
     "지오송지오": [],
     "바버": [
       {
+        "title": "TP, 합성 충전재 브랜드 ‘신클라우드’ 국내 영업 강화",
+        "link": "https://www.ekn.kr/web/view.php?key=20261130025136511",
+        "source": "ekn.kr",
+        "pubDate": "2026-11-30T02:40:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF·LG유플러스, 방한객에 22개 패션 브랜드 최대 10% 할인 제휴",
+        "link": "https://www.yna.co.kr/view/AKR20261130052300030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "2026-11-30T01:44:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "방한객 2천만 시대에 달라진 패션 마케팅···외국인 공략 '고삐'",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498505",
+        "source": "enewstoday.co.kr",
+        "pubDate": "2026-11-30T01:40:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[유통갤러리] 대교문화재단, ‘제34회 눈높이아동문학대전’ 시상식 개...",
+        "link": "https://theviewers.co.kr/View.aspx?No=4334939",
+        "source": "theviewers.co.kr",
+        "pubDate": "2026-11-29T23:52:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "매장이 곧 콘텐츠…연말 나들이 목적지로",
         "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366706",
         "source": "smedaily.co.kr",
@@ -882,47 +948,55 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "LF 바버, 롯데타운서 홀리데이 세계관 펼친다",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Md29zQ1JsM0VOeFE1aXpMMDNkeUhJTXV6bkd1emliYVNzZ1YxYXNUSnZ0WG8zTjVsRmRjbE9ubEVLeXZORWVLck5iWWVHZDJ5Mzc5S0FkdldfdXJmTXJaNXh5YldYaUhwQ3ZhTw?oc=5",
-        "source": "ER 이코노믹리뷰",
-        "pubDate": "2026-11-19T09:13:47.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "바버, 잠실에 영국식 크리스마스 마켓…월레스와 그로밋 협업 팝업",
-        "link": "https://www.joongangenews.com/news/articleView.html?idxno=565183",
-        "source": "joongangenews.com",
-        "pubDate": "2026-11-19T08:30:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "[똑똑한패션] 지그재그, LF 바버, 코오롱FnC 헬리녹스, 신성통상 올젠, ...",
-        "link": "https://www.ekn.kr/web/view.php?key=20261119025582125",
-        "source": "ekn.kr",
-        "pubDate": "2026-11-19T08:16:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "영국 마켓부터 뉴욕 거리까지...유통가, 크리스마스 콘텐츠 경쟁",
-        "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147264",
-        "source": "opinionnews.co.kr",
-        "pubDate": "2026-11-19T05:50:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
       }
     ],
     "산드로옴므": [],
     "알레그리": [
+      {
+        "title": "LF, 외국인 고객 매출 44% 증가···글로벌 통신사와 K쇼핑 공략",
+        "link": "https://www.smartbizn.com/news/articleView.html?idxno=160991",
+        "source": "smartbizn.com",
+        "pubDate": "2026-11-30T02:30:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "외국인 관광객 2000만 시대… LF, 글로벌 고객 접점 확대",
+        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732394",
+        "source": "the-biz.co.kr",
+        "pubDate": "2026-11-30T02:14:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF, 원더조이 제휴로 방한객 쇼핑 혜택 확대",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=785850",
+        "source": "slist.kr",
+        "pubDate": "2026-11-30T01:28:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF, '인바운드 마케팅 강화'…글로벌 통신사 고객에 K쇼핑 혜택 확대",
+        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567387",
+        "source": "joongangenews.com",
+        "pubDate": "2026-11-30T01:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF, LG유플러스와 K쇼핑 접점 넓힌다…여행 멤버십 '원더조이' 제휴",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430213",
+        "source": "daily.hankooki.com",
+        "pubDate": "2026-11-30T00:38:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "알레그리, 최근 챔피언스리그 12경기 중 9패",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sSUpoOFZYMkZNMjYzUmEya0VwNm92MWNZYlhhSm1vdXllTFRVTjA2TE44dWphSkZOOHZtS3BUSlZLVzlOeGRGeXp0VUdTTjBQZUwyVGN1RQ?oc=5",
@@ -946,92 +1020,80 @@
         "pubDate": "2026-11-23T14:03:28.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "알레그리: 크리스티안 풀리시치는 대체 불가능한 선수, 겨울 이적시장은 계획대로 진행될 것",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TzVzTjN5ajZLZ2xMQ3FsRmc3ZGg5eHpjUzVLc1l0c2hMZFV6TnJDSC13VGk5dHNiWUtJN2NUSm0wUGt5a1Z5ZEsxTXNXcEI4Ni1nNTRDWl9GNjhMeWE0?oc=5",
-        "source": "AllFootball",
-        "pubDate": "2026-11-21T22:05:49.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "금가루에이전시, '가을밤 한강, 음악에 물들다' 성료… 음악으로 여의도...",
-        "link": "https://www.job-post.co.kr/news/articleView.html?idxno=238590",
-        "source": "job-post.co.kr",
-        "pubDate": "2026-11-16T05:28:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "질스튜어트뉴욕": [
       {
-        "title": "카리나·안유진도 신더니…20년 만에 부활한 신발 뭐길래 [트렌드+]",
-        "link": "https://www.hankyung.com/article/202611286088i",
-        "source": "hankyung.com",
-        "pubDate": "2026-11-28T10:01:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "'퍼는 짧아지고 깃은 높아지고'…겨울 아우터가 달라진다",
-        "link": "https://www.asiatime.co.kr/article/20261125500352",
-        "source": "asiatime.co.kr",
-        "pubDate": "2026-11-25T06:54:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "LF 헤지스, 캐나다 '카나타'와 손잡았다… 헤리티지 입은 클래식 패션 강...",
-        "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45547",
-        "source": "s-journal.co.kr",
-        "pubDate": "2026-11-23T07:32:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "남성복, 경량다운서 퍼·무스탕으로 겨울 매기 넓힌다",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150372",
-        "source": "ktnews.com",
-        "pubDate": "2026-11-22T10:24:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "패션 잡화, 기능 넘어 취향 저격 나섰다 [최기자의 패션 털기]",
-        "link": "https://www.meconomynews.com/news/articleView.html?idxno=203972",
-        "source": "meconomynews.com",
-        "pubDate": "2026-11-21T23:38:00.000Z",
+        "title": "LF, 외국인 고객 매출 44% 증가···글로벌 통신사와 K쇼핑 공략",
+        "link": "https://www.smartbizn.com/news/articleView.html?idxno=160991",
+        "source": "smartbizn.com",
+        "pubDate": "2026-11-30T02:30:00.000Z",
         "sentiment": "positive",
         "events": [
           "실적·성장"
         ]
       },
       {
-        "title": "검은 롱패딩 지겹다면… 올겨울 ‘퍼’펙트 룩 도전할 때 [Weekend 스타일...",
-        "link": "https://www.fnnews.com/news/202611191845139696",
-        "source": "fnnews.com",
-        "pubDate": "2026-11-19T19:31:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "LF몰, 12주년 맞아 '패밀리 쇼핑 플랫폼' 으로 도약",
-        "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45431",
-        "source": "s-journal.co.kr",
-        "pubDate": "2026-11-18T10:34:00.000Z",
+        "title": "LF, LG유플러스와 손잡고 외국인 고객 유치 나선다",
+        "link": "https://www.etoday.co.kr/news/view/2654597",
+        "source": "etoday.co.kr",
+        "pubDate": "2026-11-30T02:20:00.000Z",
         "sentiment": "positive",
         "events": [
           "실적·성장"
         ]
       },
       {
-        "title": "LF, 올가을 '소프트 클래식'로퍼 매출 전년 대비 약 8배 상승",
-        "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=362633",
-        "source": "biztribune.co.kr",
-        "pubDate": "2026-11-17T13:20:00.000Z",
+        "title": "외국인 관광객 2000만 시대… LF, 글로벌 고객 접점 확대",
+        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732394",
+        "source": "the-biz.co.kr",
+        "pubDate": "2026-11-30T02:14:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "방한객 2천만 시대에 달라진 패션 마케팅···외국인 공략 '고삐'",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498505",
+        "source": "enewstoday.co.kr",
+        "pubDate": "2026-11-30T01:40:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF, 원더조이 제휴로 방한객 쇼핑 혜택 확대",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=785850",
+        "source": "slist.kr",
+        "pubDate": "2026-11-30T01:28:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF, '인바운드 마케팅 강화'…글로벌 통신사 고객에 K쇼핑 혜택 확대",
+        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567387",
+        "source": "joongangenews.com",
+        "pubDate": "2026-11-30T01:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF, LG유플러스와 K쇼핑 접점 넓힌다…여행 멤버십 '원더조이' 제휴",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430213",
+        "source": "daily.hankooki.com",
+        "pubDate": "2026-11-30T00:38:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF, 아시아 7개 통신사 고객 'K쇼핑' 동선 공략...\"폰 켜면 쿠폰이 뜬다...",
+        "link": "http://www.kdfnews.com/news/articleView.html?idxno=191575",
+        "source": "kdfnews.com",
+        "pubDate": "2026-11-30T00:30:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1140,37 +1202,6 @@
         "sentiment": "positive",
         "events": [
           "협업·신제품"
-        ]
-      },
-      {
-        "title": "[똑똑한패션] 지그재그, 에이블리, 듀베디카, 세정 웰메이드, 이랜드 로...",
-        "link": "https://www.ekn.kr/web/view.php?key=20261116028550003",
-        "source": "ekn.kr",
-        "pubDate": "2026-11-16T02:30:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "[유통갤러리] G마켓, ‘더모 뷰티’ 큐레이션 강화 外",
-        "link": "https://theviewers.co.kr/View.aspx?No=4313754",
-        "source": "theviewers.co.kr",
-        "pubDate": "2026-11-16T00:38:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "[유통딜리버리] 신세계百ㆍCUㆍ29CMㆍ롯데홈쇼핑ㆍ롯데온ㆍGS25ㆍ갤러리...",
-        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611160906395510150",
-        "source": "dnews.co.kr",
-        "pubDate": "2026-11-16T00:20:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품",
-          "실적·성장"
         ]
       }
     ],
