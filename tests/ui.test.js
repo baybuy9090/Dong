@@ -62,16 +62,12 @@ test('브랜드 랭킹 회사별 숫자는 축약된 한 줄 형식으로 표시
   assert.match(html, /bar-detail-text[^>]*white-space:nowrap/);
 });
 
-test('한눈에 보기 상단에서 2025년 백화점 매출 순위를 연다', () => {
-  const overview = html.indexOf('id="overviewView"');
-  const salesButton = html.indexOf('id="salesRankingOpen"');
-  const monthlyArchive = html.indexOf('id="monthlyOverviewToggle"');
-  assert.ok(overview < salesButton && salesButton < monthlyArchive);
-  assert.match(html, /id="salesRankingModal"[^>]*role="dialog"/);
-  assert.match(html, /function loadSalesRanking\(\)/);
-  assert.match(html, /fetch\('sales-2025\.json\?_='/);
-  assert.match(html, /sales-growth-up/);
-  assert.match(html, /sales-growth-down/);
+test('2025년 백화점 매출 순위 버튼·창·자료 요청을 제거한다', () => {
+  assert.doesNotMatch(html, /salesRanking|SalesRanking|sales-2025\.json|sales-modal|sales-table|overview-toolbar/);
+  assert.doesNotMatch(html, /2025.*백화점.*매출 순위/);
+  assert.match(html, /id="brandRanking"/);
+  assert.match(html, /id="monthlyArchiveChart"/);
+  assert.match(html, /closeStoreDetail\(\);/);
 });
 
 test('브랜드 상세는 해당 층 도면 버튼과 공통 디자인 토큰을 사용한다', () => {
