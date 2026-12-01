@@ -1,216 +1,229 @@
 {
-  "lastUpdated": "2026-11-30T09:40:19.366Z",
+  "lastUpdated": "2026-12-01T17:13:42.427Z",
   "diagnostics": [
     {
       "storeId": "신세계-SC00002",
       "store": "강남",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 13
     },
     {
       "storeId": "신세계-SC00006",
       "store": "광주",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 11
     },
     {
       "storeId": "신세계-SC00011",
       "store": "김해",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 6
     },
     {
       "storeId": "신세계-SC00013",
       "store": "대구",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 11
     },
     {
       "storeId": "신세계-SC00060",
       "store": "대전",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00005",
       "store": "마산",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00001",
       "store": "본점",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 15
     },
     {
       "storeId": "신세계-SC00008",
       "store": "센텀",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 13
     },
     {
       "storeId": "신세계-SC00010",
       "store": "의정부",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00009",
       "store": "천안아산",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 7
     },
     {
       "storeId": "신세계-SC00003",
       "store": "타임스퀘어",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 12
     },
     {
       "storeId": "신세계-SC00012",
       "store": "하남",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 4
     },
     {
       "storeId": "신세계-SC00007",
       "store": "경기",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 12
     },
     {
       "storeId": "롯데-0013",
       "store": "강남점",
-      "status": "ok",
-      "floors": 9,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 9
     },
     {
       "storeId": "롯데-0333",
       "store": "광복점",
-      "status": "ok",
-      "floors": 14,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 14
     },
     {
       "storeId": "롯데-0007",
       "store": "광주점",
-      "status": "ok",
-      "floors": 12,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 12
     },
     {
       "storeId": "롯데-0022",
       "store": "노원점",
-      "status": "ok",
-      "floors": 11,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 11
     },
     {
       "storeId": "롯데-0023",
       "store": "대구점",
-      "status": "ok",
-      "floors": 13,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 13
     },
     {
       "storeId": "롯데-0399",
       "store": "동탄점",
-      "status": "ok",
-      "floors": 13,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 13
     },
     {
       "storeId": "롯데-0001",
       "store": "본점",
-      "status": "ok",
-      "floors": 21,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 21
     },
     {
       "storeId": "롯데-0005",
       "store": "부산본점",
-      "status": "ok",
-      "floors": 20,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 20
     },
     {
       "storeId": "롯데-0349",
       "store": "수원점",
-      "status": "ok",
-      "floors": 15,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 15
     },
     {
       "storeId": "롯데-0010",
       "store": "영등포",
-      "status": "ok",
-      "floors": 12,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 12
     },
     {
       "storeId": "롯데-0015",
       "store": "울산점",
-      "status": "ok",
-      "floors": 9,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 9
     },
     {
       "storeId": "롯데-0344",
       "store": "인천점",
-      "status": "ok",
-      "floors": 9,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 9
     },
     {
       "storeId": "롯데-0011",
       "store": "일산",
-      "status": "ok",
-      "floors": 13,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 13
     },
     {
       "storeId": "롯데-0002",
       "store": "잠실점",
-      "status": "ok",
-      "floors": 16,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 16
     },
     {
       "storeId": "롯데-0348",
       "store": "잠실에비뉴엘",
-      "status": "ok",
-      "floors": 7,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 7
     },
     {
       "storeId": "롯데-0025",
       "store": "전주점",
-      "status": "ok",
-      "floors": 10,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 10
     },
     {
       "storeId": "롯데-0017",
       "store": "창원점",
-      "status": "ok",
-      "floors": 7,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 7
     },
     {
       "storeId": "롯데-0004",
       "store": "청량리",
-      "status": "ok",
-      "floors": 11,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 11
     },
     {
       "storeId": "롯데-0341",
       "store": "평촌점",
-      "status": "ok",
-      "floors": 18,
-      "format": "svg"
+      "status": "stale",
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "floors": 18
     },
     {
       "storeId": "현대-B00142000",
@@ -222,8 +235,7 @@
     {
       "storeId": "현대-B00122000",
       "store": "무역센터",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 15,
       "format": "svg"
     },
@@ -258,8 +270,7 @@
     {
       "storeId": "현대-B00129000",
       "store": "울산",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 20,
       "format": "svg"
     },
