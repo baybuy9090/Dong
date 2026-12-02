@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:17:20.524Z",
+  "generatedAt": "2026-12-02T20:07:01.886Z",
   "months": [
     {
       "month": "2026-08",
@@ -227,6 +227,13 @@
           "brand": "준지"
         }
       ]
+    },
+    {
+      "month": "2026-12",
+      "baselineSnapshot": "2026-11-30",
+      "endSnapshot": "2026-12-03",
+      "new": [],
+      "exit": []
     }
   ]
 }
