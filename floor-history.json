@@ -1,7 +1,279 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-01T17:13:42.427Z",
+  "lastUpdated": "2026-12-02T22:36:37.770Z",
   "events": [
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "강남점",
+      "storeId": "롯데-0013",
+      "floor": "08F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "노원점",
+      "storeId": "롯데-0022",
+      "floor": "01F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "대구점",
+      "storeId": "롯데-0023",
+      "floor": "05F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "동탄점",
+      "storeId": "롯데-0399",
+      "floor": "02F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "12F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "11F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "10F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "09F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "08F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "07F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "01F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "09F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "02F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "01F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "B2F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "에비뉴엘 1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "부산본점",
+      "storeId": "롯데-0005",
+      "floor": "에비뉴엘 MF"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "영등포",
+      "storeId": "롯데-0010",
+      "floor": "05F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "일산",
+      "storeId": "롯데-0011",
+      "floor": "02F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실점",
+      "storeId": "롯데-0002",
+      "floor": "09F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실점",
+      "storeId": "롯데-0002",
+      "floor": "03F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실점",
+      "storeId": "롯데-0002",
+      "floor": "01F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실점",
+      "storeId": "롯데-0002",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실에비뉴엘",
+      "storeId": "롯데-0348",
+      "floor": "05F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "잠실에비뉴엘",
+      "storeId": "롯데-0348",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "전주점",
+      "storeId": "롯데-0025",
+      "floor": "06F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "청량리",
+      "storeId": "롯데-0004",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "평촌점",
+      "storeId": "롯데-0341",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "5F"
+    },
+    {
+      "detectedAt": "2026-12-02T22:36:37.770Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B1"
+    },
     {
       "detectedAt": "2026-12-01T17:13:42.427Z",
       "type": "도면 변경",
@@ -3764,278 +4036,6 @@
       "store": "노원점",
       "storeId": "롯데-0022",
       "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "동탄점",
-      "storeId": "롯데-0399",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "11F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "10F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "09F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "07F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "부산본점",
-      "storeId": "롯데-0005",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "인천점",
-      "storeId": "롯데-0344",
-      "floor": "04F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "인천점",
-      "storeId": "롯데-0344",
-      "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "인천점",
-      "storeId": "롯데-0344",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실점",
-      "storeId": "롯데-0002",
-      "floor": "09F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "청량리",
-      "storeId": "롯데-0004",
-      "floor": "06F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "신촌",
-      "storeId": "현대-B00127000",
-      "floor": "7F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "강남",
-      "storeId": "신세계-SC00002",
-      "floor": "9F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "대전",
-      "storeId": "신세계-SC00060",
-      "floor": "7F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "대전",
-      "storeId": "신세계-SC00060",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "본점",
-      "storeId": "신세계-SC00001",
-      "floor": "7F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "천안아산",
-      "storeId": "신세계-SC00009",
-      "floor": "3F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "타임스퀘어",
-      "storeId": "신세계-SC00003",
-      "floor": "10F"
-    },
-    {
-      "detectedAt": "2026-11-05T07:50:44.692Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "타임스퀘어",
-      "storeId": "신세계-SC00003",
-      "floor": "6F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "광주점",
-      "storeId": "롯데-0007",
-      "floor": "02F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "광주점",
-      "storeId": "롯데-0007",
-      "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "부산본점",
-      "storeId": "롯데-0005",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "부산본점",
-      "storeId": "롯데-0005",
-      "floor": "B2F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "수원점",
-      "storeId": "롯데-0349",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "수원점",
-      "storeId": "롯데-0349",
-      "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "수원점",
-      "storeId": "롯데-0349",
-      "floor": "몰 3F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "수원점",
-      "storeId": "롯데-0349",
-      "floor": "몰 1F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "영등포",
-      "storeId": "롯데-0010",
-      "floor": "09F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "영등포",
-      "storeId": "롯데-0010",
-      "floor": "08F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "영등포",
-      "storeId": "롯데-0010",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "인천점",
-      "storeId": "롯데-0344",
-      "floor": "02F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-04T07:25:26.458Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "01F"
     }
   ],
   "current": {
@@ -4047,7 +4047,7 @@
       "label": "8F 가전ㆍ가구ㅣ리빙",
       "url": "floor-maps/lotte/0013/08F.svg",
       "brands": [],
-      "signature": "e18f32f6b36dd0bf99078ba9be46117a212a39359148a059fd9b2ea6a69cd15e"
+      "signature": "89eb946fadf2c3be867bfc8cf0777a1762147b591f5c8709d697d2a1ec6377df"
     },
     "롯데-0013|07F|7F 스포츠": {
       "company": "롯데",
@@ -4510,7 +4510,7 @@
       "label": "1F 화장품ㅣ해외패션ㅣ주얼리ㅣ쉐이크쉑",
       "url": "floor-maps/lotte/0022/01F.svg",
       "brands": [],
-      "signature": "0b56ec4449ec26bf721b64baa6c4d66ae8906f31bfca9a6fac38f01002a1a3bb"
+      "signature": "2e84271df9c285fbd592fd6f02948925216e1e677160dfd3c740243275588006"
     },
     "롯데-0022|B1F|B1 Food Avenue": {
       "company": "롯데",
@@ -4599,7 +4599,7 @@
       "label": "5F 영캐릭터ㅣ영캐주얼ㅣ아동ㅣKIDS CAFE(메타시티)",
       "url": "floor-maps/lotte/0023/05F.svg",
       "brands": [],
-      "signature": "e0732ee619a28cd2f71834d7a6a14f5f22180e3d8b5bf9709ed3c41b27638a76"
+      "signature": "b20c0b5dbe3e76a7db4532cda072fbd4e844d00a95ca58f36d55e2159cfeacd4"
     },
     "롯데-0023|04F|4F 여성컨템포러리ㅣ여성캐릭터ㅣ슈즈ㅣ헤드스파K": {
       "company": "롯데",
@@ -4729,7 +4729,7 @@
       "label": "2F 글로벌패션 | 코스메틱 | 액세서리",
       "url": "floor-maps/lotte/0399/02F.svg",
       "brands": [],
-      "signature": "340c195fc7a1b013a1f0722b941ad9fa7644d7dae57fb405e899ccc5c379e0cf"
+      "signature": "38d24b867e8ac4332ecfbc98e408f9e3000b23de0562672f2baeabf6cb42d853"
     },
     "롯데-0399|01F|1F 럭셔리 | 워치 | 주얼리": {
       "company": "롯데",
@@ -4831,7 +4831,7 @@
       "label": "12F 롯데면세점",
       "url": "floor-maps/lotte/0001/12F.svg",
       "brands": [],
-      "signature": "0a7d4ac414c70614d1e07e2d6c000aad99ce0fe31933cd1a2a4f6c942bc77f37"
+      "signature": "0e2a2bc2ff66d82c5a68306f6281e585b01b66e55d22d9ff800a7cc555e7b3bb"
     },
     "롯데-0001|11F|11F 롯데면세점": {
       "company": "롯데",
@@ -4841,7 +4841,7 @@
       "label": "11F 롯데면세점",
       "url": "floor-maps/lotte/0001/11F.svg",
       "brands": [],
-      "signature": "20e840b0d9a89463fdb7db7aa05b781e5f7e80bfb3a6f35d8f7fc9bd6b085afe"
+      "signature": "26eafc21e71413a8f411df1eb1e966ccb8cf8c86c9f5086b16e3fc907d9dc45d"
     },
     "롯데-0001|10F|10F 롯데면세점": {
       "company": "롯데",
@@ -4851,7 +4851,7 @@
       "label": "10F 롯데면세점",
       "url": "floor-maps/lotte/0001/10F.svg",
       "brands": [],
-      "signature": "45db7e66725ab5fb9a2078715b80d1c5a855916848564c137289d73d4d136520"
+      "signature": "213412ec2116b3076e7e348e6f6aab0a2f433d6739ea79d1e2c1b3012e3a3138"
     },
     "롯데-0001|09F|9F 면세점 l 키네틱 그라운드(K-패션 전문관)": {
       "company": "롯데",
@@ -4861,7 +4861,7 @@
       "label": "9F 면세점 l 키네틱 그라운드(K-패션 전문관)",
       "url": "floor-maps/lotte/0001/09F.svg",
       "brands": [],
-      "signature": "f85e1ecafbd992118438155120630f02a9fdbcc3118c712cd3012e2fed827b3a"
+      "signature": "78afcd7cab57ac31a15f73ed00e90f74fb00a479e0a8cbfb76b882f8e67e310d"
     },
     "롯데-0001|08F|8F 가전ㆍ가구ㅣ주방식기ㅣ홈데코ㅣ홈패션": {
       "company": "롯데",
@@ -4871,7 +4871,7 @@
       "label": "8F 가전ㆍ가구ㅣ주방식기ㅣ홈데코ㅣ홈패션",
       "url": "floor-maps/lotte/0001/08F.svg",
       "brands": [],
-      "signature": "64bd72eca8c57c08933e284314ff6e9a5cfbb2f5b3d76d7bdd29a3b4264184d1"
+      "signature": "96021e62684af52c5a42715e621d32cefbbeb2e2ac0447496102fef47340b1bb"
     },
     "롯데-0001|07F|7F 스포츠ㆍ아웃도어ㅣ킨더유니버스(아동ㆍ유아)": {
       "company": "롯데",
@@ -4881,7 +4881,7 @@
       "label": "7F 스포츠ㆍ아웃도어ㅣ킨더유니버스(아동ㆍ유아)",
       "url": "floor-maps/lotte/0001/07F.svg",
       "brands": [],
-      "signature": "c90c2cbf141453dc203484c12adab21e52d267266ec146b635034608dcec9be7"
+      "signature": "af3f39e325f5e0f8334e4757a33a7bdf047537c89da9ce9a968c454dbe81a1dc"
     },
     "롯데-0001|06F|6F 골프ㅣ남성컨템포러리ㅣ남성패션": {
       "company": "롯데",
@@ -4960,7 +4960,7 @@
       "label": "1F 화장품ㅣ해외패션",
       "url": "floor-maps/lotte/0001/01F.svg",
       "brands": [],
-      "signature": "0a19db79b5a21a8e72a1aa3ff2bcd57c11661b65eac864dda7ca4c512e93106d"
+      "signature": "5a2036601d36547f3e39738298fb1986859d4d916fcdef01489a83347406e707"
     },
     "롯데-0001|B1F|B1 푸드에비뉴ㅣ화장품ㅣ보석ㅣ핸드백 l 구두ㅣ문화센터": {
       "company": "롯데",
@@ -4970,7 +4970,7 @@
       "label": "B1 푸드에비뉴ㅣ화장품ㅣ보석ㅣ핸드백 l 구두ㅣ문화센터",
       "url": "floor-maps/lotte/0001/B1F.svg",
       "brands": [],
-      "signature": "83017d6f7c609ab5e55beebec68bc9641a9247dd9fdded693cca3a0ba41ac4d9"
+      "signature": "6ec96ce39a4fefe3a8741eeafec425b26e8204db594142011faccb74946973d0"
     },
     "롯데-0001|B2F|B2 주차장": {
       "company": "롯데",
@@ -5060,7 +5060,7 @@
       "label": "9F 식당가ㅣ삼성ㅣ애플, 투바ㅣ엘아레나ㅣ롯데카드",
       "url": "floor-maps/lotte/0005/09F.svg",
       "brands": [],
-      "signature": "eb460f89f07c1a49a3e64e1318ad91aa5db2d6534c7995dbb4ba8f0c7682a9e6"
+      "signature": "38e30965a7f988fed6fe13d3f16df0fb80d7a86b41cd323d7790a00d8fc0b5f6"
     },
     "롯데-0005|08F|8F 면세점": {
       "company": "롯데",
@@ -5147,7 +5147,7 @@
       "label": "2F 여성캐주얼ㅣ주얼리·워치ㅣ란제리",
       "url": "floor-maps/lotte/0005/02F.svg",
       "brands": [],
-      "signature": "a08fecd46b87aa1364248a95ce8a238d974aa8662f5bd5b6e86cc4f390443d81"
+      "signature": "6c039bdf09c06d91d8d9afa53003b6f963a4f3adfde17b4a14d67e197c04bc42"
     },
     "롯데-0005|01F|1F 화장품ㅣ해외패션": {
       "company": "롯데",
@@ -5157,7 +5157,7 @@
       "label": "1F 화장품ㅣ해외패션",
       "url": "floor-maps/lotte/0005/01F.svg",
       "brands": [],
-      "signature": "48ab9a12b6902228a59a41692b7843cff5574ac39e2c7e0f921481d4a2823274"
+      "signature": "2667df03285b53fd559f61286d811555888b15cbeef0b9ef8b3e7720960a556a"
     },
     "롯데-0005|B1F|B1 팬덤스페이스ㅣ키네틱 스테이지ㅣ델리ㅣ패션잡화ㅣ점행사장": {
       "company": "롯데",
@@ -5167,7 +5167,7 @@
       "label": "B1 팬덤스페이스ㅣ키네틱 스테이지ㅣ델리ㅣ패션잡화ㅣ점행사장",
       "url": "floor-maps/lotte/0005/B1F.svg",
       "brands": [],
-      "signature": "adf92da41d2f969ad14b6686e545026890e09bcc41dc17fb16dfcb1bd9e456e9"
+      "signature": "07b6acfe6eb4a8740fd68161a76dddcb9ca7f118fde2a013dda7af30fe9ac12f"
     },
     "롯데-0005|B2F|B2 식품관 푸드에비뉴": {
       "company": "롯데",
@@ -5177,7 +5177,7 @@
       "label": "B2 식품관 푸드에비뉴",
       "url": "floor-maps/lotte/0005/B2F.svg",
       "brands": [],
-      "signature": "a52195a5f3d06f7f2b2ae478cdeb7c8ca56b3678b7864abbacd8211c076a61fa"
+      "signature": "968d2cf2555627dc3e4d9bf0dbd8cb4e05553a78cce08181607dd6039735d400"
     },
     "롯데-0005|B3F|B3 주차장": {
       "company": "롯데",
@@ -5217,7 +5217,7 @@
       "label": "에비뉴엘 1F 해외시계ㆍ보석",
       "url": "floor-maps/lotte/0005/에비뉴엘-01F.svg",
       "brands": [],
-      "signature": "9798abf166de2e94fb3929cb9d5682fd984aaf791daef11769ac85820d748936"
+      "signature": "80b7370cdf373f6dc2df11865f3fbfae3dad662480e05306499bb4d567f7ee6c"
     },
     "롯데-0005|에비뉴엘 2F|에비뉴엘 2F 해외패션": {
       "company": "롯데",
@@ -5249,7 +5249,7 @@
       "brands": [
         "스톤아일랜드"
       ],
-      "signature": "df279a436223710036f7d4e895721ec36f02c7b7d15038fb611d32bb7f16ff82"
+      "signature": "858e6443366dc7a23d941d76877c41b6646618eb63186b3fd019ee4c016f1d62"
     },
     "롯데-0349|08F|8F 샤롯데가든": {
       "company": "롯데",
@@ -5482,7 +5482,7 @@
       "label": "5F 여성패션ㅣ란제리ㅣ점행사장",
       "url": "floor-maps/lotte/0010/05F.svg",
       "brands": [],
-      "signature": "50395604a875464aba199e30db97cd651434468f240f12173c1a784d072a1301"
+      "signature": "49d5190b7b50adde3a19e2609e6cd61553c64fe22bb3a4498772eb684f201e48"
     },
     "롯데-0010|04F|4F 여성 캐릭터ㅣ핸드백": {
       "company": "롯데",
@@ -5826,7 +5826,7 @@
       "label": "2F 해외명품 Ι 화장품",
       "url": "floor-maps/lotte/0011/02F.svg",
       "brands": [],
-      "signature": "03fe2da20fa4138e939163bd8a415981fc13f0df2bdd9fa7e5713343c6c29f03"
+      "signature": "5987adc4068fa1c869802875af2f934ec634a7ca33629502da2ecb1963c22099"
     },
     "롯데-0011|01F|1F 패션잡화 Ι 준보석 Ι 多樂별장": {
       "company": "롯데",
@@ -5896,7 +5896,7 @@
       "label": "9F 홈패션ㅣ주방식기ㅣ가구",
       "url": "floor-maps/lotte/0002/09F.svg",
       "brands": [],
-      "signature": "af0dd08b7ff1b560b33ab2a3855d4c06cfe2635536df0aad94b51ae908a4cde7"
+      "signature": "1c1a4facdaaaa92719bbc6d932985eaacdca929ba6ef8fde2aabe34c9b54f458"
     },
     "롯데-0002|08F|8F 아동ㆍ유아ㅣ사은품증정": {
       "company": "롯데",
@@ -5973,7 +5973,7 @@
       "label": "3F 컨템포러리ㅣ여성캐주얼ㅣ핸드백",
       "url": "floor-maps/lotte/0002/03F.svg",
       "brands": [],
-      "signature": "44e06ad0029541045fda2d29eeb407ae398bd3cf38975bdc2ad1d2babad420f3"
+      "signature": "c2b773fdeb0cb9f95b02966163771d835d696b51edd96578e59a415fa3edbb46"
     },
     "롯데-0002|02F|2F 키네틱그라운드·무신사 | 캐릭터 | 진·영패션 | 슈즈": {
       "company": "롯데",
@@ -5993,7 +5993,7 @@
       "label": "1F 명품잡화ㅣ화장품ㅣ시계&보석",
       "url": "floor-maps/lotte/0002/01F.svg",
       "brands": [],
-      "signature": "d4595388d013a159c9163bdd65f5e1d46daf94783d777538656f6c5a0a0add3b"
+      "signature": "8d507922edd2b3e5928eb6d27868608937f3b6e0f985f1320fc68b92f8b67e61"
     },
     "롯데-0002|B1F|B1 식품": {
       "company": "롯데",
@@ -6003,7 +6003,7 @@
       "label": "B1 식품",
       "url": "floor-maps/lotte/0002/B1F.svg",
       "brands": [],
-      "signature": "8287213ddac4985bd26a5837de42feb2b6276f25dc13120feae3e8936886cffe"
+      "signature": "30ea53a839363b4d38013aedfcb8a7adf1cbefc7bd82314536b9657d429810d9"
     },
     "롯데-0002|B2F|B2 Parking Lot": {
       "company": "롯데",
@@ -6053,7 +6053,7 @@
       "label": "5F 여성 컨템포러리",
       "url": "floor-maps/lotte/0348/05F.svg",
       "brands": [],
-      "signature": "c16c26222bed3c4b37c9d06553652b710b9717722561a204493283d09325820c"
+      "signature": "d3f7088975599c3090f77da53e5595ef742eb0c9ff41423349a0d47e4c0afe4b"
     },
     "롯데-0348|04F|4F 럭셔리 맨즈": {
       "company": "롯데",
@@ -6111,7 +6111,7 @@
       "label": "B1 카페 | 헤어샵 | 더크라운 | 팝업",
       "url": "floor-maps/lotte/0348/B1F.svg",
       "brands": [],
-      "signature": "fc8dbac9d030b2fc283527a800778017d0ca8266353251393465ece53ba32252"
+      "signature": "62e38578e0bd01c0acb8db6f23105e17b989c7c6aa6a425d2219960f64971cc8"
     },
     "롯데-0025|09F|9F 삐삐블럭ㅣ샤롯데가든": {
       "company": "롯데",
@@ -6151,7 +6151,7 @@
       "label": "6F 진유니섹스ㅣ식당가ㅣ헤어숍ㅣ패션안경",
       "url": "floor-maps/lotte/0025/06F.svg",
       "brands": [],
-      "signature": "add5403640a7b8678cfab60698da1b769eedb6f944c6c18461964888e7160ff2"
+      "signature": "885501e4883c8a5da74805632397a3b4f5cb2a05599685d44cb33229c14f34bf"
     },
     "롯데-0025|05F|5F 아동ㅣ유아ㅣ골프ㅣ스포츠": {
       "company": "롯데",
@@ -6401,7 +6401,7 @@
       "label": "B1 영플라자ㅣ교보문고",
       "url": "floor-maps/lotte/0004/B1F.svg",
       "brands": [],
-      "signature": "740eed362f202af31367b1b3aa47e1c4600f68e2709ab5c6aa59893014cd1bfd"
+      "signature": "9b981e01198a112b827bec33b5fa74a3d2cfa6e129f34b6a2535bbd726e314ad"
     },
     "롯데-0004|B2F|B2 식품 슈퍼ㅣF&B": {
       "company": "롯데",
@@ -6529,7 +6529,7 @@
       "label": "B1 푸드에비뉴 | 팝업스테이지",
       "url": "floor-maps/lotte/0341/B1F.svg",
       "brands": [],
-      "signature": "f13abcd68e67d38f0cb2d247bd4e75fe554e4497a4ad134075a6bcc8953a07bd"
+      "signature": "6f0a9b5f58c5a9f3d79308f338e7a92ff7dac154a444f0bed9be1d0b4860c161"
     },
     "롯데-0341|B2F|B2 주차장": {
       "company": "롯데",
@@ -7460,7 +7460,7 @@
       "label": "1F 층 안내도",
       "url": "floor-maps/hyundai/B00140000/1F.svg",
       "brands": [],
-      "signature": "d2dfeb4f91e128dba412b40c8adba5510fa451edc64b2ffff4d834007c57e469"
+      "signature": "eac342ff80535f65388a43573563330c2e461d3f23673988701bb93c6759d737"
     },
     "현대-B00140000|B1|B1 층 안내도": {
       "company": "현대",
@@ -8468,7 +8468,7 @@
       "label": "1F 층 안내도",
       "url": "floor-maps/hyundai/B00145000/1F.svg",
       "brands": [],
-      "signature": "5eb252e0154e9b0e8e7b551f8d5ba8d374b43065be01596056c0f3dd9f29752a"
+      "signature": "92c3b9f5d0d33d0cbccbb458e333bee9076aec201431030180836822f02ae16f"
     },
     "현대-B00145000|B1|B1 층 안내도": {
       "company": "현대",
@@ -8602,7 +8602,7 @@
       "label": "5F 층 안내도",
       "url": "floor-maps/hyundai/B00148000/5F.svg",
       "brands": [],
-      "signature": "b3c92d125b446f4f71fc22ae00843a86e9785149336b58f4b592950b7b2f9241"
+      "signature": "42a7e0238f6c920cea8567ebd6f796e1d68c74cf4c8639654725d13aaeba3db9"
     },
     "현대-B00148000|4F|4F 층 안내도": {
       "company": "현대",
@@ -8822,7 +8822,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00146000/B1.svg",
       "brands": [],
-      "signature": "8567c15d9af2434faec2df9976debfc96265d47c0af9ce80898f21e715592e29"
+      "signature": "000c8a0ddc6997bfe8a33d5f7e61246a73bbe869e74ac639a219fe43a2e6e62a"
     },
     "현대-B00146000|B2|B2 층 안내도": {
       "company": "현대",

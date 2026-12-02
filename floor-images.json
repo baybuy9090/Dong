@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T17:13:42.427Z",
+  "lastUpdated": "2026-12-02T22:36:37.770Z",
   "diagnostics": [
     {
       "storeId": "신세계-SC00002",
@@ -95,135 +95,135 @@
     {
       "storeId": "롯데-0013",
       "store": "강남점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 9
+      "status": "ok",
+      "floors": 9,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0333",
       "store": "광복점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 14
+      "status": "ok",
+      "floors": 14,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0007",
       "store": "광주점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 12
+      "status": "ok",
+      "floors": 12,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0022",
       "store": "노원점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 11
+      "status": "ok",
+      "floors": 11,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0023",
       "store": "대구점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 13
+      "status": "ok",
+      "floors": 13,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0399",
       "store": "동탄점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 13
+      "status": "ok",
+      "floors": 13,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0001",
       "store": "본점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 21
+      "status": "ok",
+      "floors": 21,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0005",
       "store": "부산본점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 20
+      "status": "ok",
+      "floors": 20,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0349",
       "store": "수원점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 15
+      "status": "ok",
+      "floors": 15,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0010",
       "store": "영등포",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 12
+      "status": "ok",
+      "floors": 12,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0015",
       "store": "울산점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 9
+      "status": "ok",
+      "floors": 9,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0344",
       "store": "인천점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 9
+      "status": "ok",
+      "floors": 9,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0011",
       "store": "일산",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 13
+      "status": "ok",
+      "floors": 13,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0002",
       "store": "잠실점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 16
+      "status": "ok",
+      "floors": 16,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0348",
       "store": "잠실에비뉴엘",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 7
+      "status": "ok",
+      "floors": 7,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0025",
       "store": "전주점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 10
+      "status": "ok",
+      "floors": 10,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0017",
       "store": "창원점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 7
+      "status": "ok",
+      "floors": 7,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0004",
       "store": "청량리",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 11
+      "status": "ok",
+      "floors": 11,
+      "format": "svg"
     },
     {
       "storeId": "롯데-0341",
       "store": "평촌점",
-      "status": "stale",
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "floors": 18
+      "status": "ok",
+      "floors": 18,
+      "format": "svg"
     },
     {
       "storeId": "현대-B00142000",
@@ -1319,7 +1319,7 @@
         "url": "floor-maps/lotte/0013/08F.svg",
         "highlightUrl": "floor-maps/lotte/0013/08F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e007fa2b-6558-4534-a147-6628496a6af6/17942904842436BV71.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e007fa2b-6558-4534-a147-6628496a6af6/1796116909893EKq8r.svg",
         "brands": []
       },
       {
@@ -1744,7 +1744,7 @@
         "url": "floor-maps/lotte/0022/01F.svg",
         "highlightUrl": "floor-maps/lotte/0022/01F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/be0f7419-39f7-47ac-860a-663357db0a80/1796029950587GpsU6.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/be0f7419-39f7-47ac-860a-663357db0a80/17960300167517hYyr.svg",
         "brands": []
       },
       {
@@ -1947,7 +1947,7 @@
         "url": "floor-maps/lotte/0399/02F.svg",
         "highlightUrl": "floor-maps/lotte/0399/02F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/99f441a7-743f-4b0f-9fa9-27f6d7f273bc/1796003215631cY8RJ.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/99f441a7-743f-4b0f-9fa9-27f6d7f273bc/1796086411292JAuhL.svg",
         "brands": []
       },
       {
@@ -2023,7 +2023,7 @@
         "url": "floor-maps/lotte/0001/14F.svg",
         "highlightUrl": "floor-maps/lotte/0001/14F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795881703271nOWZs.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796155538484wfKqc.svg",
         "brands": []
       },
       {
@@ -2041,7 +2041,7 @@
         "url": "floor-maps/lotte/0001/12F.svg",
         "highlightUrl": "floor-maps/lotte/0001/12F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795881701157vV8Xv.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/17961555365912IZsD.svg",
         "brands": []
       },
       {
@@ -2050,7 +2050,7 @@
         "url": "floor-maps/lotte/0001/11F.svg",
         "highlightUrl": "floor-maps/lotte/0001/11F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795881694829GIna1.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796204775387tjFIy.svg",
         "brands": []
       },
       {
@@ -2059,7 +2059,7 @@
         "url": "floor-maps/lotte/0001/10F.svg",
         "highlightUrl": "floor-maps/lotte/0001/10F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795881695160X0XzM.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796204578416Fqwc0.svg",
         "brands": []
       },
       {
@@ -2068,7 +2068,7 @@
         "url": "floor-maps/lotte/0001/09F.svg",
         "highlightUrl": "floor-maps/lotte/0001/09F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795881700155bE3O0.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796204501334eazV8.svg",
         "brands": []
       },
       {
@@ -2077,7 +2077,7 @@
         "url": "floor-maps/lotte/0001/08F.svg",
         "highlightUrl": "floor-maps/lotte/0001/08F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795946599010a9RW9.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796178311459cws05.svg",
         "brands": []
       },
       {
@@ -2086,7 +2086,7 @@
         "url": "floor-maps/lotte/0001/07F.svg",
         "highlightUrl": "floor-maps/lotte/0001/07F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/17945413549940UGPp.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796110681314zy4pT.svg",
         "brands": []
       },
       {
@@ -2159,7 +2159,7 @@
         "url": "floor-maps/lotte/0001/01F.svg",
         "highlightUrl": "floor-maps/lotte/0001/01F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795505005836hE6TX.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796193528783Od9WL.svg",
         "brands": []
       },
       {
@@ -2168,7 +2168,7 @@
         "url": "floor-maps/lotte/0001/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0001/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1795676408281FzwkC.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796193467891OWhTc.svg",
         "brands": []
       },
       {
@@ -2251,7 +2251,7 @@
         "url": "floor-maps/lotte/0005/09F.svg",
         "highlightUrl": "floor-maps/lotte/0005/09F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1789545357762HMqOs.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795848074246OrM0L.svg",
         "brands": []
       },
       {
@@ -2260,7 +2260,7 @@
         "url": "floor-maps/lotte/0005/08F.svg",
         "highlightUrl": "floor-maps/lotte/0005/08F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795795259245rpAQO.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/17961554834953Z5f7.svg",
         "brands": []
       },
       {
@@ -2331,7 +2331,7 @@
         "url": "floor-maps/lotte/0005/02F.svg",
         "highlightUrl": "floor-maps/lotte/0005/02F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795143198060LPlP3.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796090222880yIuPI.svg",
         "brands": []
       },
       {
@@ -2340,7 +2340,7 @@
         "url": "floor-maps/lotte/0005/01F.svg",
         "highlightUrl": "floor-maps/lotte/0005/01F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795837013949UNDkN.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796109700063WmtNY.svg",
         "brands": []
       },
       {
@@ -2349,7 +2349,7 @@
         "url": "floor-maps/lotte/0005/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0005/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795690523999rxa9f.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796191797134jnS3l.svg",
         "brands": []
       },
       {
@@ -2358,7 +2358,7 @@
         "url": "floor-maps/lotte/0005/B2F.svg",
         "highlightUrl": "floor-maps/lotte/0005/B2F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795689860444IJRMy.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796191760128QDo0b.svg",
         "brands": []
       },
       {
@@ -2394,7 +2394,7 @@
         "url": "floor-maps/lotte/0005/에비뉴엘-01F.svg",
         "highlightUrl": "floor-maps/lotte/0005/에비뉴엘-01F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795143198060LPlP3.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796090222880yIuPI.svg",
         "brands": []
       },
       {
@@ -2421,7 +2421,7 @@
         "url": "floor-maps/lotte/0005/에비뉴엘-MFF.svg",
         "highlightUrl": "floor-maps/lotte/0005/에비뉴엘-MFF-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1795837013949UNDkN.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/41ec21cc-a28b-4e09-b363-0c9e24ee5dc5/1796109700063WmtNY.svg",
         "brands": [
           "스톤아일랜드"
         ]
@@ -2638,7 +2638,7 @@
         "url": "floor-maps/lotte/0010/05F.svg",
         "highlightUrl": "floor-maps/lotte/0010/05F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/09710d3a-1c61-4c3f-8336-0e11dfbabd9a/1792377492952UvcNn.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/09710d3a-1c61-4c3f-8336-0e11dfbabd9a/1796109909660SfTRM.svg",
         "brands": []
       },
       {
@@ -2955,7 +2955,7 @@
         "url": "floor-maps/lotte/0011/02F.svg",
         "highlightUrl": "floor-maps/lotte/0011/02F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/67d82918-3262-4917-8d97-76b17519e93f/1794561371830Iah9e.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/67d82918-3262-4917-8d97-76b17519e93f/1795998502647w2w5Y.svg",
         "brands": []
       },
       {
@@ -3020,7 +3020,7 @@
         "url": "floor-maps/lotte/0002/09F.svg",
         "highlightUrl": "floor-maps/lotte/0002/09F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1793852570165vn00W.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1796086671230HxC5S.svg",
         "brands": []
       },
       {
@@ -3091,7 +3091,7 @@
         "url": "floor-maps/lotte/0002/03F.svg",
         "highlightUrl": "floor-maps/lotte/0002/03F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1796005667412xHES3.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/17962008945923d4Hb.svg",
         "brands": []
       },
       {
@@ -3109,7 +3109,7 @@
         "url": "floor-maps/lotte/0002/01F.svg",
         "highlightUrl": "floor-maps/lotte/0002/01F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/17943661750034nStQ.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1796086728570fCIzs.svg",
         "brands": []
       },
       {
@@ -3118,7 +3118,7 @@
         "url": "floor-maps/lotte/0002/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0002/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1794877372422CC8gl.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/17961743423834AF87.svg",
         "brands": []
       },
       {
@@ -3165,7 +3165,7 @@
         "url": "floor-maps/lotte/0348/05F.svg",
         "highlightUrl": "floor-maps/lotte/0348/05F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1792568684661R2wQI.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1796201144681Iz0FN.svg",
         "brands": []
       },
       {
@@ -3218,7 +3218,7 @@
         "url": "floor-maps/lotte/0348/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0348/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1795582655121003gd.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e2048cd2-68f3-44fd-8310-0c30a43f6092/1796091755385oCuaV.svg",
         "brands": []
       }
     ],
@@ -3256,7 +3256,7 @@
         "url": "floor-maps/lotte/0025/06F.svg",
         "highlightUrl": "floor-maps/lotte/0025/06F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/36fd26a1-26fd-451a-a2c3-4b234ac6e013/1790647029617bmbev.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/36fd26a1-26fd-451a-a2c3-4b234ac6e013/1796090043782Qnn5M.svg",
         "brands": []
       },
       {
@@ -3487,7 +3487,7 @@
         "url": "floor-maps/lotte/0004/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0004/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e5430e7d-5e16-4ebc-bdd9-77d162a08fb2/1795943274428A2eaH.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e5430e7d-5e16-4ebc-bdd9-77d162a08fb2/1796092708833NdSmq.svg",
         "brands": []
       },
       {
@@ -3605,7 +3605,7 @@
         "url": "floor-maps/lotte/0341/B1F.svg",
         "highlightUrl": "floor-maps/lotte/0341/B1F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/04d6e1a9-cea4-4102-9cf4-bf541be794bd/17938422635148P7SB.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/04d6e1a9-cea4-4102-9cf4-bf541be794bd/17961732513870ZWME.svg",
         "brands": []
       },
       {
