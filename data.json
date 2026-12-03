@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T19:56:48.735Z",
+  "lastUpdated": "2026-12-03T23:35:19.964Z",
   "comparisonAsOf": "2026-11-30",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-11-30",
   "monthlySummary": {
     "new": 0,
     "exit": 0,
-    "pending": 0,
+    "pending": 1,
     "stale": 164
   },
   "health": {
@@ -209,7 +209,7 @@
       "company": "현대",
       "store": "목동",
       "status": "ok",
-      "brands": 15,
+      "brands": 16,
       "successfulPages": 1,
       "failedPages": 0,
       "expectedPages": 1
@@ -1912,6 +1912,16 @@
       "sales": "",
       "note": "확인",
       "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "brand": "아페쎄맨",
+      "sales": "",
+      "note": "신규 입점 재확인 중",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 미입점"
     },
     {
       "company": "현대",
