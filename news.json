@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T22:00:54.116Z",
+  "lastUpdated": "2026-12-04T11:28:22.934Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 14,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 5,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -182,7 +182,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -425,7 +425,7 @@
         "에잇디비젼 패션",
         "8DIVISION 패션"
       ],
-      "candidates": 4,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -611,6 +611,22 @@
     ],
     "준지": [
       {
+        "title": "\"다른 방송과 태도 달라, 걱정도 많이하더라\"…홍진경 '모델 본업' 살린...",
+        "link": "https://www.xportsnews.com/article/2225815",
+        "source": "xportsnews.com",
+        "pubDate": "2026-12-04T03:16:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "혜리, 첫 서바이벌 MC 성공적…김나현 PD \"굉장히 똑똑한 친구, MC 자질 ...",
+        "link": "https://www.xportsnews.com/article/2225814",
+        "source": "xportsnews.com",
+        "pubDate": "2026-12-04T02:33:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "에스모드 서울 고은경 대표, '제19회 코리아패션대상' 국무총리 표창 수...",
         "link": "https://www.bntnews.co.kr/article/view/bnt202612030295",
         "source": "bntnews.co.kr",
@@ -664,24 +680,6 @@
         "pubDate": "2026-12-02T21:30:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "안효섭의 한 해를 영화로 만든다면?",
-        "link": "https://www.bntnews.co.kr/article/view/bnt202612020144",
-        "source": "bntnews.co.kr",
-        "pubDate": "2026-12-02T00:34:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "안효섭, 한국 배우 최초 '키즈 초이스' 수상… \"굉장히 영광이고 감사하...",
-        "link": "https://mhnse.com/news/articleView.html?idxno=1719607",
-        "source": "mhnse.com",
-        "pubDate": "2026-12-02T00:20:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "송지오옴므": [],
@@ -695,14 +693,6 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "[패션 공간의 경제학④] 스톤아일랜드, 밀라노 매장 2층에 음악공간…판매와 문화가 만나는 구조",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CaXp3MUlscVkzU2dlUFdTbTVQTVptQUtqSzlkU082NnhRcFJzYml1UzNXT2IyZWZ6SjF1T0JxRDFickpma2s4amlxTk02MzI3dkxFS19laHhCUDBfektuX1hIQnUxbEJCVzNFR3BEOEs?oc=5",
-        "source": "케이트렌디뉴스",
-        "pubDate": "2026-11-30T21:42:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "\"40대 되면 후드티도 압수?\"…'영포티 금지 목록' 대체 뭐길래",
@@ -731,46 +721,22 @@
         "pubDate": "2026-11-29T08:12:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "수능 끝나자 220원 특가까지…구찌·셀린느부터 생굴까지 할인 경쟁",
-        "link": "https://www.segye.com/newsView/20261121502248?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-11-20T23:42:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "알럭스, 블랙프라이데이 행사…구찌·셀린느 등 2500개 브랜드 참여",
-        "link": "https://zdnet.co.kr/view/?no=20261120183502",
-        "source": "zdnet.co.kr",
-        "pubDate": "2026-11-20T09:40:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "모자부터 신발까지 다 걸렸다…올겨울 '영포티룩'에 발끈 [이러쿵저러쿵...",
-        "link": "https://www.hankyung.com/article/202611200185v",
-        "source": "hankyung.com",
-        "pubDate": "2026-11-20T06:27:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "구찌·버버리도 ‘블프’… 쿠팡 알럭스, 33만개 명품 패션 할인전",
-        "link": "https://biz.chosun.com/distribution/channel/2026/11/20/VFSJBZF34JCHBPXZJQ3MA6AZFU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "source": "biz.chosun.com",
-        "pubDate": "2026-11-20T04:26:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "비이커": [
       {
+        "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
+        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229436",
+        "source": "apparelnews.co.kr",
+        "pubDate": "2026-12-04T05:42:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
         "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://www.newsis.com/view/NISX20261203_0003893935",
-        "source": "newsis.com",
-        "pubDate": "2026-12-03T06:22:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM1pzeks5cEU2Qm1la0JlMUhKc3p5QU9WWDZ6MkFnNjZKS1BhTTROZFhHT0pLTHZqYjRFVEtFT3U2ajhsNHgtWjRiVTItUmpUSzNYSkM1NXgyYWJmQ2t1StIBeEFVX3lxTE9LTVRoVklYY21vYlZnZ2pvR3FOdzdlMEdrZ1VtSFA1VkgyNXJKSUFBMFo2SC1PX0JZT18yLTJJVUV2NEVmZ2dfRFk0ek9KTzBfdUgwS3dmZzUyZktYR09XRmpxWmV6M1FIa2xocGoxdlQ1THQ5eHpzRA?oc=5",
+        "source": "뉴시스",
+        "pubDate": "2026-12-03T06:22:26.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -781,16 +747,6 @@
         "pubDate": "2026-11-30T12:01:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "[매치업] 이제는 경험…콘텐츠 확장하는 삼성물산 패션·LF",
-        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088927",
-        "source": "shinailbo.co.kr",
-        "pubDate": "2026-11-29T20:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장"
-        ]
       },
       {
         "title": "구찌 입은 박보검부터 스쿨룩스 교복 입은 앳하트 나현[유통가 새 얼굴...",
@@ -857,6 +813,16 @@
     "지오송지오": [],
     "바버": [
       {
+        "title": "LF 바버, '월레스와 그로밋' 협업…크리스마스 세계관 마케팅 강화",
+        "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxORkkyTlRXTWY4akdHcE15Zm5iOFcwZHZERERPOVpkai1DUE15NkkxMTYyNHZ4VGlPRm1tOTR3WjNZWndjRGU4U0ZUMXlZVS1zQVc5dUdrZnJVRktHQkRDVzBUdnpzd19vdEk4cFNwX0dFaVhmbXByT3dPbkxsbU9MQU1oUFUtbFl0YmhkcmVabVA0b2RsbS01N0U4RFFUeVM3Q2ROeVNnWG9WWG5TODRnTGZWSnRHSS1qZjN3RUhoS2NMcnZiQUI5OUtXb3NzT0FyZHJKZW4xZ0lvSXYzeFhkOEJjQllEUG1DNzlacUk5QXlCdXdRQ3cxUUhHNm1odG11OGFFckpZaDA1c29LZnZZLTRndWdxbkNKdHBBNzlZQWMtSHlid3dpbGJOeHZxQmV4czgzNThWSVRnM0VqR3JJZ2hDcTFKWkZ4RlhfU2pGNVc0U2wycS11TnVLcmRYRXhqSjRoVnJ0a2NsYXoxZi14cXd3b3V3cWZ0MjZTck4xcU41R282THVkVmtaU3BRT0VtR3ZSUWxpWnlraEhfWEJPeXJVYkhmalIzdUdFVVRtNVhEbl9HVDZ3MFktYW5VeWR6ZFhtYldhQXlrTE5MS2NaaHVoNFloR3RfYjJpTUJSbkI3RGZaN2l4eXY0REFNYW5abk1aTnAyaHZqSWVpNklPSEgtczdtZU9iVGw3bWlTNk9tWVVVVlI5TGZCaEllYlVxUU84Mnp0N1pkSEdLd2NSYUtrVDd3NGRrU1phYlBzeVRzUWJiNUNCREhhcUJJbGNqYUlQclEtWG4wSmcxWkNyalQtWlZDXzF3Q2EzOWVtZzByOHVXRFRkSEFCRldaaVlVaVk3djVfbWN4VXd2eU11Z2wxUjBMeUxIYnVyT0taTVc4M0FfcGZBZG1Bd1FKa3ZNY1F4NU1tVXc1bVdlbDJhNHBaaV83MUI1Q2tHZUlhNnRJOU1VdEtKNU9JT2Z6NzlzQmtlTkR0UXByTjhyNkV2Vk14eUQ4aUN1UExSaGgxZDBsc0VMV2tNNGg2S2hDSHhWbmR1TURtTTJYWXhrWDBBRlNsUHJkQXRuaklUWHNPOUVkQQ?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-04T05:04:54.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
         "title": "백화점 입점 프리미엄 세탁 브랜드 '크렌즈갤러리', 450만 회원 만난다...",
         "link": "http://www.bizwnews.com/news/articleView.html?idxno=154008",
         "source": "bizwnews.com",
@@ -865,14 +831,6 @@
         "events": [
           "입점·유통"
         ]
-      },
-      {
-        "title": "LF, 방한 외국인 쇼핑 혜택 확대…22개 브랜드·60여 개 매장 참여",
-        "link": "http://www.popcornnews.net/news/articleView.html?idxno=142033",
-        "source": "popcornnews.net",
-        "pubDate": "2026-11-30T01:48:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "TP '신클라우드', 국내 아웃도어·패션 브랜드 대상 영업 확대",
@@ -908,26 +866,6 @@
         "sentiment": "positive",
         "events": [
           "실적·성장"
-        ]
-      },
-      {
-        "title": "예약 30분 만에 매진…롯데백화점, 잠실에 19세기 영국 크리스마스 거리...",
-        "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=194981",
-        "source": "wikileaks-kr.org",
-        "pubDate": "2026-11-20T08:36:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "[현장] 잠실에 푼 130년 이야기...LF 바버 크리스마스 팝업 가보니",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqVnhHYWxFZV9OWk9KNE9JenJKTDBaaXlyMVZxeVdzMHFhVlkwbGNaazdiXzNDeVVfdjI3N0k1VktIcmFsSG9jcDJNajNrdXVCS045YmdjUnVycDNk?oc=5",
-        "source": "뉴스핌",
-        "pubDate": "2026-11-20T08:00:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
         ]
       }
     ],
@@ -1051,6 +989,16 @@
         ]
       },
       {
+        "title": "LF, LG유플러스와 손잡고 외국인 고객 유치 나선다",
+        "link": "https://www.etoday.co.kr/news/view/2654597",
+        "source": "etoday.co.kr",
+        "pubDate": "2026-11-30T02:20:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "외국인 관광객 2000만 시대… LF, 글로벌 고객 접점 확대",
         "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732394",
         "source": "the-biz.co.kr",
@@ -1058,16 +1006,6 @@
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF, 외국인 매출 44% 증가…LG유플러스와 방한 관광객 공략 강화",
-        "link": "https://sateconomy.co.kr/news/view/1065576804976758",
-        "source": "sateconomy.co.kr",
-        "pubDate": "2026-11-30T02:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
           "실적·성장"
         ]
       },
@@ -1106,11 +1044,11 @@
     "맨온더분": [],
     "수트서플라이": [
       {
-        "title": "[단독] 삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5",
-        "source": "뉴스1",
-        "pubDate": "2026-12-03T21:10:00.000Z",
-        "sentiment": "positive",
+        "title": "삼성물산 '수트서플라이' 10년 만에 사업 종료…내년 1월 네덜란드 본...",
+        "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629583",
+        "source": "mdtoday.co.kr",
+        "pubDate": "2026-12-04T07:54:00.000Z",
+        "sentiment": "neutral",
         "events": []
       }
     ],
@@ -1165,14 +1103,6 @@
           "신규 매장·팝업",
           "협업·신제품"
         ]
-      },
-      {
-        "title": "로버트 패틴슨이 입은 K-패션 브랜드는?... ‘포스트아카이브팩션’ 재...",
-        "link": "https://www.fashionbiz.co.kr/article/231234",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-11-20T01:52:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "TEN-C": [],
@@ -1180,21 +1110,10 @@
     "헤리티지플로스": [],
     "에잇디비젼": [
       {
-        "title": "킨, ‘아웃도어 포멀’ 앞세워 클래식 슈즈로 영역 확장",
-        "link": "https://www.fashionbiz.co.kr/article/231537",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-03T00:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "LF 킨, 클래식 슈즈 시장 공략…로퍼·옥스퍼드 매출 7배 성장",
-        "link": "http://www.inews24.com/view/2032964",
-        "source": "inews24.com",
-        "pubDate": "2026-12-02T05:59:00.000Z",
+        "title": "LF 던스트, 中 광저우 이어 항저우 팝업 오픈… 현지 시장 공략 가속화",
+        "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45996",
+        "source": "s-journal.co.kr",
+        "pubDate": "2026-12-04T09:12:00.000Z",
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
@@ -1202,13 +1121,48 @@
         ]
       },
       {
-        "title": "LF 킨, 클래식 디자인에 기능성 더한 '아웃도어 포멀' 강화",
-        "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371077",
-        "source": "ftoday.co.kr",
-        "pubDate": "2026-12-02T01:00:00.000Z",
+        "title": "LF 킨, 아웃도어 넘어 클래식 슈즈로…로퍼·옥스퍼드 매출 7배로 성장",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215334",
+        "source": "thefirstmedia.net",
+        "pubDate": "2026-12-02T06:51:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF 킨, 클래식 슈즈 영역 확장…로퍼·부츠 라인 확대",
+        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196800",
+        "source": "weekly.hankooki.com",
+        "pubDate": "2026-12-02T05:30:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "리뉴얼·확장",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF 킨, 아웃도어의 기능성과 클래식 디자인의 결합! 아웃도어 포멀 클래...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63344",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-02T01:32:00.000Z",
         "sentiment": "neutral",
         "events": [
-          "신규 매장·팝업"
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "아웃도어 신발의 변신… 킨, 클래식 슈즈 시장 정조준",
+        "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159660",
+        "source": "koreaittimes.com",
+        "pubDate": "2026-12-02T00:44:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
         ]
       },
       {
