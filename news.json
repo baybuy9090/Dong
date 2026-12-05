@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T11:28:22.934Z",
+  "lastUpdated": "2026-12-05T04:08:15.392Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 15,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 17,
+      "candidates": 18,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 10,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 13,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -425,7 +425,7 @@
         "에잇디비젼 패션",
         "8DIVISION 패션"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,24 @@
   ],
   "industry": [
     {
+      "title": "크리스마스 감성 담은 수영복부터 바디워시까지[패션·뷰티 HOT신상]",
+      "link": "https://www.newsis.com/view/NISX20261204_0003896529",
+      "source": "newsis.com",
+      "pubDate": "2026-12-05T00:00:00.000Z",
+      "sentiment": "negative",
+      "events": [
+        "협업·신제품"
+      ]
+    },
+    {
+      "title": "[송년특집] 2027 유망 브랜드 집중 조명",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUU5jVTFVcW5UUnBVbjlMa2ZHQ25IUEkybHA0bXpGTV9jVV9DdHdtMDdDMVRHWEJjc1AwV2NHdUhzSDZRaUdpa2F0UTJTM3RGR211akJ4RU85Q0hBTnR3MlhFSDhPRkk?oc=5",
+      "source": "국제섬유신문",
+      "pubDate": "2026-12-04T02:22:47.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "블랭크룸, 백화점 출점 늘린다",
       "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229402",
       "source": "apparelnews.co.kr",
@@ -504,10 +522,10 @@
       ]
     },
     {
-      "title": "[송년특집2026 베스트브랜드①] ​​​​​​​신사복 '지이크 SIEG'",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZclVxNFJnYmQ3YXdXVTRhZktWaHotMXdHYVlMTzJiVGI5aUdBSU5LSHlSZHcwdDVUZHBza21UZ2I1UkNqUXN1cmYzU1p4c3RIWmE1WkFlOHpjci1fNTZ1ckdOdWRwR1U?oc=5",
+      "title": "[송년특집2026 베스트브랜드⑮]란제리 'CK' vs 'FILA 언더웨어'",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13djZoVzF1aVhEaC0waEtlekN3ald2Q3FTQjA0YVF4N0UtYmY4Y2RiU3VjRlVuSTB0Rngtdkgycjc3UnNKYlJFbV9MQlRlOE1YbHhKQ1BZRnduTUNaVElBN09JdjBGWlE?oc=5",
       "source": "국제섬유신문",
-      "pubDate": "2026-11-30T10:30:54.000Z",
+      "pubDate": "2026-11-30T06:34:40.000Z",
       "sentiment": "positive",
       "events": []
     },
@@ -532,24 +550,6 @@
       "link": "https://www.meconomynews.com/news/articleView.html?idxno=204270",
       "source": "meconomynews.com",
       "pubDate": "2026-11-28T23:36:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "2026 한국디자이너패션어워즈, 임동준 최우수디자이너상",
-      "link": "https://www.nocutnews.co.kr/news/6613869?utm_source=naver&utm_medium=article&utm_campaign=20261127164339",
-      "source": "nocutnews.co.kr",
-      "pubDate": "2026-11-27T07:44:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "입점·유통"
-      ]
-    },
-    {
-      "title": "\"오래 입는 클래식\" 트레몰로, 소재 디자인 강화한 겨울 코트로 남심 잡...",
-      "link": "https://www.sportschosun.com/life/2026-11-26/202611260100162500015006",
-      "source": "sportschosun.com",
-      "pubDate": "2026-11-26T00:57:00.000Z",
       "sentiment": "neutral",
       "events": []
     }
@@ -656,16 +656,6 @@
         "events": []
       },
       {
-        "title": "미스토그룹, K패션 브랜드 '무센트' 대만 3호점 오픈",
-        "link": "https://www.news1.kr/industry/distribution/6374499",
-        "source": "news1.kr",
-        "pubDate": "2026-12-03T01:03:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
         "title": "[인사이드 스토리]미스토홀딩스는 왜 '휠라'만 성북에 남겨뒀나",
         "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/02/0029",
         "source": "news.bizwatch.co.kr",
@@ -680,10 +670,30 @@
         "pubDate": "2026-12-02T21:30:00.000Z",
         "sentiment": "positive",
         "events": []
+      },
+      {
+        "title": "안효섭의 한 해를 영화로 만든다면?",
+        "link": "https://www.bntnews.co.kr/article/view/bnt202612020144",
+        "source": "bntnews.co.kr",
+        "pubDate": "2026-12-02T00:34:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
       }
     ],
     "송지오옴므": [],
     "스톤아일랜드": [
+      {
+        "title": "[이주의 공연]뮤지컬 '레베카' '크리스마스 캐럴' '시카고' 外",
+        "link": "https://www.newsis.com/view/NISX20261204_0003896115",
+        "source": "newsis.com",
+        "pubDate": "2026-12-04T15:05:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "협업·신제품"
+        ]
+      },
       {
         "title": "[더벨][Company Watch] 에이유브랜즈, 日 첫 플래그십…JV 체제 안착 속도",
         "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261451243320101744",
@@ -733,8 +743,16 @@
         "events": []
       },
       {
+        "title": "비이커 Somewhere Warm 라이브, 주혜린 김춘추 연말 공연",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV29xRTE0S3Z3ck5aZXhKazRCSkJvNU4yeGNieEF0THV6R3BYMWlJV1ExVHE4WW5taEJOa2FPM3JSY25pQ3ljYmxyb2NOek5UTXpIT2h2RTA2Skwzam9ULTNPNnZxX2s3X3BqMFFMcUxKQVlmSVBtX2NRNEswcVR2b2Rn?oc=5",
+        "source": "PAP Magazine",
+        "pubDate": "2026-12-04T00:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM1pzeks5cEU2Qm1la0JlMUhKc3p5QU9WWDZ6MkFnNjZKS1BhTTROZFhHT0pLTHZqYjRFVEtFT3U2ajhsNHgtWjRiVTItUmpUSzNYSkM1NXgyYWJmQ2t1StIBeEFVX3lxTE9LTVRoVklYY21vYlZnZ2pvR3FOdzdlMEdrZ1VtSFA1VkgyNXJKSUFBMFo2SC1PX0JZT18yLTJJVUV2NEVmZ2dfRFk0ek9KTzBfdUgwS3dmZzUyZktYR09XRmpxWmV6M1FIa2xocGoxdlQ1THQ5eHpzRA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSThtMVoxTjVCTGVBS2JPSWN3dVFRMl9xUmpNZm5tZURsN3NhU2VDUEFWeWhqNUhHMldBVVUzcFpWdjFOTEpqRHRXZnE2RkFYVzJ5OHZEQ082UmVoc0xCbVpSUlZXdWg0ZVhZeDV3eE5RN0nSAXhBVV95cUxPS01UaFZJWGNtb2JWZ2dqb0dxTnc3ZTBHa2dVbUhQNVZIMjVySklBQTBaNkgtT19CWU9fMi0ySVVFdjRFZmdnX0RZNHpPSk8wX3VIMEt3Zmc1MmZLWEdPV0ZqcVplejNRSGtsaHBqMXZUNUx0OXh6c0Q?oc=5",
         "source": "뉴시스",
         "pubDate": "2026-12-03T06:22:26.000Z",
         "sentiment": "neutral",
@@ -785,16 +803,6 @@
         "pubDate": "2026-11-26T03:00:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "[똑똑한유통] 신세계라이브쇼핑, 삼성물산 패션 비이커, SK스토아, 스토...",
-        "link": "https://www.ekn.kr/web/view.php?key=20261125024364705",
-        "source": "ekn.kr",
-        "pubDate": "2026-11-25T08:48:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
       }
     ],
     "톰그레이하운드맨": [
@@ -937,10 +945,10 @@
         "events": []
       },
       {
-        "title": "알레그리, 최근 챔피언스리그 12경기 중 9패",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sSUpoOFZYMkZNMjYzUmEya0VwNm92MWNZYlhhSm1vdXllTFRVTjA2TE44dWphSkZOOHZtS3BUSlZLVzlOeGRGeXp0VUdTTjBQZUwyVGN1RQ?oc=5",
-        "source": "懂球帝",
-        "pubDate": "2026-11-25T03:47:00.000Z",
+        "title": "예린, 노란 은행잎 앞 화이트룩…'REACH YOU'로 이어가는 솔로 행보",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16285023",
+        "source": "topstarnews.net",
+        "pubDate": "2026-11-24T09:12:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -1121,10 +1129,21 @@
         ]
       },
       {
-        "title": "LF 킨, 아웃도어 넘어 클래식 슈즈로…로퍼·옥스퍼드 매출 7배로 성장",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215334",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-12-02T06:51:00.000Z",
+        "title": "킨, ‘아웃도어 포멀’ 앞세워 클래식 슈즈로 영역 확장",
+        "link": "https://www.fashionbiz.co.kr/article/231537",
+        "source": "fashionbiz.co.kr",
+        "pubDate": "2026-12-03T00:32:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "리뉴얼·확장"
+        ]
+      },
+      {
+        "title": "LF 킨, 클래식 슈즈 시장 공략…로퍼·옥스퍼드 매출 7배 성장",
+        "link": "http://www.inews24.com/view/2032964",
+        "source": "inews24.com",
+        "pubDate": "2026-12-02T05:59:00.000Z",
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
@@ -1132,37 +1151,13 @@
         ]
       },
       {
-        "title": "LF 킨, 클래식 슈즈 영역 확장…로퍼·부츠 라인 확대",
-        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7196800",
-        "source": "weekly.hankooki.com",
-        "pubDate": "2026-12-02T05:30:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF 킨, 아웃도어의 기능성과 클래식 디자인의 결합! 아웃도어 포멀 클래...",
-        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63344",
-        "source": "fashionn.com",
-        "pubDate": "2026-12-02T01:32:00.000Z",
+        "title": "LF 킨, 클래식 디자인에 기능성 더한 '아웃도어 포멀' 강화",
+        "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371077",
+        "source": "ftoday.co.kr",
+        "pubDate": "2026-12-02T01:00:00.000Z",
         "sentiment": "neutral",
         "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "아웃도어 신발의 변신… 킨, 클래식 슈즈 시장 정조준",
-        "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159660",
-        "source": "koreaittimes.com",
-        "pubDate": "2026-12-02T00:44:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
+          "신규 매장·팝업"
         ]
       },
       {
