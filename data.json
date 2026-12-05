@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T12:49:56.263Z",
+  "lastUpdated": "2026-12-05T05:52:58.830Z",
   "comparisonAsOf": "2026-11-30",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-11-30",
   "monthlySummary": {
-    "new": 1,
+    "new": 2,
     "exit": 0,
-    "pending": 1,
+    "pending": 0,
     "stale": 164
   },
   "health": {
@@ -2010,7 +2010,7 @@
       "storeId": "현대-B00142000",
       "brand": "비이커",
       "sales": "",
-      "note": "신규 입점 재확인 중",
+      "note": "이번 달 신규 입점",
       "changeMonth": "2026-12",
       "comparisonCheck": "2026-11-30 미입점"
     },
