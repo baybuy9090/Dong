@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T04:08:15.392Z",
+  "lastUpdated": "2026-12-06T03:44:42.255Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 18
+    "withNews": 19
   },
   "diagnostics": [
     {
@@ -51,7 +51,7 @@
         "시스템옴므",
         "시스템옴므 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 13,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 18,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -193,7 +193,7 @@
         "지오송지오",
         "지오송지오 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 9,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 12,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -399,7 +399,7 @@
         "이스트로그 패션",
         "프레이트 패션"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,16 @@
   ],
   "industry": [
     {
+      "title": "\"일상과 특별함의 경계를 허물다\"... 올 겨울 패션 키워드는 '취향' [최...",
+      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204549",
+      "source": "meconomynews.com",
+      "pubDate": "2026-12-06T03:12:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "협업·신제품"
+      ]
+    },
+    {
       "title": "크리스마스 감성 담은 수영복부터 바디워시까지[패션·뷰티 HOT신상]",
       "link": "https://www.newsis.com/view/NISX20261204_0003896529",
       "source": "newsis.com",
@@ -544,14 +554,6 @@
       "pubDate": "2026-11-30T01:48:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "장인정신부터 캐릭터까지... 겨울 패션 이야기 입었다 [최기자의 패션 ...",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204270",
-      "source": "meconomynews.com",
-      "pubDate": "2026-11-28T23:36:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
@@ -586,19 +588,7 @@
       }
     ],
     "솔리드옴므": [],
-    "시스템옴므": [
-      {
-        "title": "[월요기획] 패션 대기업, 3분기 매출 훈풍 속 수익성 개선 얼마나?",
-        "link": "https://www.fashionbiz.co.kr/article/231251",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-11-23T00:34:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품",
-          "실적·성장"
-        ]
-      }
-    ],
+    "시스템옴므": [],
     "우영미": [
       {
         "title": "[올해의 기업인상] 역대 수상자 46명… K-경영 이끌었다",
@@ -610,6 +600,22 @@
       }
     ],
     "준지": [
+      {
+        "title": "안효섭, ‘AAA 2026’ 베스트 아티스트상 수상…드라마·음악·애니메이...",
+        "link": "https://sports.donga.com/ent/article/all/20261206/135148747/1",
+        "source": "sports.donga.com",
+        "pubDate": "2026-12-06T00:32:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "‘스타일 워즈’ PD들 “옷장 앞에서 색다른 생각 해보길…시즌2 한다,...",
+        "link": "https://www.segye.com/newsView/20261204513274?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-05T21:21:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "\"다른 방송과 태도 달라, 걱정도 많이하더라\"…홍진경 '모델 본업' 살린...",
         "link": "https://www.xportsnews.com/article/2225815",
@@ -656,30 +662,12 @@
         "events": []
       },
       {
-        "title": "[인사이드 스토리]미스토홀딩스는 왜 '휠라'만 성북에 남겨뒀나",
-        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/02/0029",
-        "source": "news.bizwatch.co.kr",
-        "pubDate": "2026-12-02T22:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "안효섭, 1%대 자체 최저 시청률로 종영 후에도 경사 터졌다…\"굉장히 영...",
         "link": "https://www.tenasia.co.kr/article/2026120235374",
         "source": "tenasia.co.kr",
         "pubDate": "2026-12-02T21:30:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "안효섭의 한 해를 영화로 만든다면?",
-        "link": "https://www.bntnews.co.kr/article/view/bnt202612020144",
-        "source": "bntnews.co.kr",
-        "pubDate": "2026-12-02T00:34:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
       }
     ],
     "송지오옴므": [],
@@ -752,7 +740,7 @@
       },
       {
         "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSThtMVoxTjVCTGVBS2JPSWN3dVFRMl9xUmpNZm5tZURsN3NhU2VDUEFWeWhqNUhHMldBVVUzcFpWdjFOTEpqRHRXZnE2RkFYVzJ5OHZEQ082UmVoc0xCbVpSUlZXdWg0ZVhZeDV3eE5RN0nSAXhBVV95cUxPS01UaFZJWGNtb2JWZ2dqb0dxTnc3ZTBHa2dVbUhQNVZIMjVySklBQTBaNkgtT19CWU9fMi0ySVVFdjRFZmdnX0RZNHpPSk8wX3VIMEt3Zmc1MmZLWEdPV0ZqcVplejNRSGtsaHBqMXZUNUx0OXh6c0Q?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM1pzeks5cEU2Qm1la0JlMUhKc3p5QU9WWDZ6MkFnNjZKS1BhTTROZFhHT0pLTHZqYjRFVEtFT3U2ajhsNHgtWjRiVTItUmpUSzNYSkM1NXgyYWJmQ2t1StIBeEFVX3lxTE9LTVRoVklYY21vYlZnZ2pvR3FOdzdlMEdrZ1VtSFA1VkgyNXJKSUFBMFo2SC1PX0JZT18yLTJJVUV2NEVmZ2dfRFk0ek9KTzBfdUgwS3dmZzUyZktYR09XRmpxWmV6M1FIa2xocGoxdlQ1THQ5eHpzRA?oc=5",
         "source": "뉴시스",
         "pubDate": "2026-12-03T06:22:26.000Z",
         "sentiment": "neutral",
@@ -818,17 +806,26 @@
     "플랫폼플레이스": [],
     "아페쎄맨": [],
     "이로맨": [],
-    "지오송지오": [],
-    "바버": [
+    "지오송지오": [
       {
-        "title": "LF 바버, '월레스와 그로밋' 협업…크리스마스 세계관 마케팅 강화",
-        "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxORkkyTlRXTWY4akdHcE15Zm5iOFcwZHZERERPOVpkai1DUE15NkkxMTYyNHZ4VGlPRm1tOTR3WjNZWndjRGU4U0ZUMXlZVS1zQVc5dUdrZnJVRktHQkRDVzBUdnpzd19vdEk4cFNwX0dFaVhmbXByT3dPbkxsbU9MQU1oUFUtbFl0YmhkcmVabVA0b2RsbS01N0U4RFFUeVM3Q2ROeVNnWG9WWG5TODRnTGZWSnRHSS1qZjN3RUhoS2NMcnZiQUI5OUtXb3NzT0FyZHJKZW4xZ0lvSXYzeFhkOEJjQllEUG1DNzlacUk5QXlCdXdRQ3cxUUhHNm1odG11OGFFckpZaDA1c29LZnZZLTRndWdxbkNKdHBBNzlZQWMtSHlid3dpbGJOeHZxQmV4czgzNThWSVRnM0VqR3JJZ2hDcTFKWkZ4RlhfU2pGNVc0U2wycS11TnVLcmRYRXhqSjRoVnJ0a2NsYXoxZi14cXd3b3V3cWZ0MjZTck4xcU41R282THVkVmtaU3BRT0VtR3ZSUWxpWnlraEhfWEJPeXJVYkhmalIzdUdFVVRtNVhEbl9HVDZ3MFktYW5VeWR6ZFhtYldhQXlrTE5MS2NaaHVoNFloR3RfYjJpTUJSbkI3RGZaN2l4eXY0REFNYW5abk1aTnAyaHZqSWVpNklPSEgtczdtZU9iVGw3bWlTNk9tWVVVVlI5TGZCaEllYlVxUU84Mnp0N1pkSEdLd2NSYUtrVDd3NGRrU1phYlBzeVRzUWJiNUNCREhhcUJJbGNqYUlQclEtWG4wSmcxWkNyalQtWlZDXzF3Q2EzOWVtZzByOHVXRFRkSEFCRldaaVlVaVk3djVfbWN4VXd2eU11Z2wxUjBMeUxIYnVyT0taTVc4M0FfcGZBZG1Bd1FKa3ZNY1F4NU1tVXc1bVdlbDJhNHBaaV83MUI1Q2tHZUlhNnRJOU1VdEtKNU9JT2Z6NzlzQmtlTkR0UXByTjhyNkV2Vk14eUQ4aUN1UExSaGgxZDBsc0VMV2tNNGg2S2hDSHhWbmR1TURtTTJYWXhrWDBBRlNsUHJkQXRuaklUWHNPOUVkQQ?oc=5",
-        "source": "전자신문",
-        "pubDate": "2026-12-04T05:04:54.000Z",
+        "title": "2026년 결산 베스트오브베스트★송지오★",
+        "link": "http://www.ktnews.com/news/articleView.html?idxno=150638",
+        "source": "ktnews.com",
+        "pubDate": "2026-12-02T11:04:00.000Z",
         "sentiment": "positive",
         "events": [
-          "협업·신제품"
+          "실적·성장"
         ]
+      }
+    ],
+    "바버": [
+      {
+        "title": "LF 바버, '월레스와 그로밋'과 크리",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tcVVVQ2RlMHpNbTBkVTZJTTNrZktZUWJhVG80RldWZHpjYjFqZnpHOGR3ZzZyUFpmVDFDLWp5Q1d1dUo0LWVQY2R2QUJNY2ZsSkoxa2NVMWtRMk5TNUt0TDk3NWhCOTN1?oc=5",
+        "source": "이투데이",
+        "pubDate": "2026-12-05T14:08:01.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "백화점 입점 프리미엄 세탁 브랜드 '크렌즈갤러리', 450만 회원 만난다...",
@@ -839,6 +836,14 @@
         "events": [
           "입점·유통"
         ]
+      },
+      {
+        "title": "LF, 방한 외국인 쇼핑 혜택 확대…22개 브랜드·60여 개 매장 참여",
+        "link": "http://www.popcornnews.net/news/articleView.html?idxno=142033",
+        "source": "popcornnews.net",
+        "pubDate": "2026-11-30T01:48:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "TP '신클라우드', 국내 아웃도어·패션 브랜드 대상 영업 확대",
@@ -1114,7 +1119,18 @@
       }
     ],
     "TEN-C": [],
-    "이스트로그(프레이트)": [],
+    "이스트로그(프레이트)": [
+      {
+        "title": "무신사가 운영하는 편집숍 '무신사 엠프티'는 미국 클래식 패션 브랜드 '브룩스브라더스'와 국내 디자이너 브랜드 '이스트로그'의 26FW 협업 컬렉션을 단독 선발매한다고 5일 밝혔다.",
+        "link": "https://news.google.com/rss/articles/CBMi3AtBVV95cUxPVXhoTVdMZ1BvTTZPZjJtMS1qZkZtRG1vMVItZVJXLVoxQ1FPcjc1a1FtRlVwTlJSRnFYMm1UaXNzM0x2RXU1WHpkRlJDOVpKTTQwYUh3aXpVMkZTOHNXT1pOX1pXV3ZkanR6bjJGQm1LTTNvMzJ6NkxidmR4YzNFT21oUERla2p0cWlmRUwwQkpSOFgxMnJFVEhTN2tzUlFyOFp2cTJ6MGp0MnBhdjFReHJJZWZ3WU81TG9uQTJfUm1MNGpfeXlEMXhFc2tzOTZ5a0pJdktYTl9UdFFpZnd5ZVYtVWt1enA3bmhTTF8yc0tmaTZvaURkeFJGLTEtYzl4eWJsSDZUanlFMC1SM29WQy1NZWF2LU1ZTWMwTk43dE0wQzhRa25yUnpKWmFfaWJ0MGFXVXdheFpfUTY2LWpDQll4aG85S2Q0YURTUUlWQ3BHUTh6Q25JbVVkRnNWdDBJX3E2bGdjb0FISWZRenUxZWNKUkdlNk9EejVpb2ZhVzZjbU1FcV9TYlNmYlFNZVBQVHNIU3pqVGtWRElUSVQzN3Z2SGJLSEE3NGV3YXhrOVJKZmhpYXZ5dDRGdVUwMGRWc2VSXzh4REJaZ0owNHl0cEpvMzJkdDQ5dllmVTJhcXp1UDBLVlZGc0xEdnYzTVprRDBZdnQ3c0ZPRDBhSDRMSnA4OUw4WDQwdVNfVHc1WGJ5dk5GcEVRcHFuTFBod1dmcUllSFg1U1owVk1jMW43SXhqTURaSnd6OE1xbWgyNXBNbUpPWUx4Sndfd0xPWEtLWXNtTGhvVV9LUkEwcDNBSHVHUlNBd05Tc3EyLTdOT095QTc1TzFtSjYzR0g4NzkxS1NpVlBMYU1qSVF3bTF2cmtNRlhVbE16SXNqLUFDeGYxWWFodFpDcnNSLUpWNHNlNU5fRURsMVFqX0M4OEJ4ZzBUdUpPSjNTTkszRk1RbGdrZHVDQkQ5cXVpRllSQkJxdWowN2RVS1NFYTgyc3BYN1g4QldCSjluTVJuNnVjalpteVRreWVaQlFHTkRBaEY3MnBpT3VGa3lGTkVTV0RVekd2MlhGdWx6QWtuMjJvNHpTNjFKczdPYzFuRUxwWUl1d01WanViX05ROUlxdTVYa3dlWGFJNHVpdVRSNGJxbk9tcFRKNVFZcjZBZ3B3NlQwckRNTko5M2MyVXc4NkxrWFF4ckZVcnhUUHNxd3RLWHdrdVV1YnpKY09UOWlHbmNrTUF5dlJSVmRJQ1o0SENyRUFBeUxyaGVVUmFwWDdXdHg4VkhaaUpwcWFkRVhRRDZNU1lmdUFTSkV5WGJ1WUdGQUpSSVNuVUkyX0pJWmM0NTVTN0dtbzRhenlyYUJXSDh5RnJoTXJBcHVVOTJBQW1PZWZlRmhBWS0tNDRpclpkNXhKMFZLbU5iYzh1NFkxOHFabFlOamhYVnd4dW1UM2U5WFc2ZE9tXzRMMGtlaklaUkVxV2NzVXlqVkVmTks5SGtsd0JwNjlhQzZNdW5Yd1F3ampRSlk0Y1RfQWR2RE9ocFhzdDFlZEZhYkFiQjVwem1jUVNxdkV4YUVGUnVBa18yOFNGUVdCNFRGdDJFeWpOc1k3ZnJNMG5rX3c1N1gxeEt5RFQ3T2ZWU1RwN1Y2TXlyd3RDY2t4UklZT0JTOE1BdXNYalM5Z1REMVJ3eExjOFFOTUdUdUdTemF6dURuanR0X0xVQjdyQUhTc0s0Q29RaUdQQ3dSVXJzRmRRNjJwMHdOUDhuTjBjaEpfT1JaMU1DM2JyNjJhZWJnam10eDk1UURYOHVrTjA3Vzh1NlNDT0xZdHpUX2Yyc1RNNG1KV0E1cEx2N2drNWpfSTQ1Qm1ybXZpSVZqWW9Ga3huN3FOOElGc25KV2pXWmdhOTQ0Wi1UckpfNEtwN093LVRtREhPVVRrRXByREVGdVMzNThLTVNTanFPa2FOY3RwZjdpQVJCeFJGcG1fT2l6dHFRS0VLMFpQaEhqdkpTN0FSNXo?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-05T06:22:45.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      }
+    ],
     "헤리티지플로스": [],
     "에잇디비젼": [
       {
