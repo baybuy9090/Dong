@@ -1,7 +1,39 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-05T08:57:44.369Z",
+  "lastUpdated": "2026-12-06T08:43:53.736Z",
   "events": [
+    {
+      "detectedAt": "2026-12-06T08:43:53.736Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "12F"
+    },
+    {
+      "detectedAt": "2026-12-06T08:43:53.736Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "11F"
+    },
+    {
+      "detectedAt": "2026-12-06T08:43:53.736Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "10F"
+    },
+    {
+      "detectedAt": "2026-12-06T08:43:53.736Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "본점",
+      "storeId": "롯데-0001",
+      "floor": "09F"
+    },
     {
       "detectedAt": "2026-12-05T08:57:44.369Z",
       "type": "도면 변경",
@@ -3997,38 +4029,6 @@
       "store": "광주",
       "storeId": "신세계-SC00006",
       "floor": "2F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "마산",
-      "storeId": "신세계-SC00005",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "센텀",
-      "storeId": "신세계-SC00008",
-      "floor": "8F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "의정부",
-      "storeId": "신세계-SC00010",
-      "floor": "3F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "경기",
-      "storeId": "신세계-SC00007",
-      "floor": "B1F"
     }
   ],
   "current": {
@@ -4824,7 +4824,7 @@
       "label": "12F 롯데면세점",
       "url": "floor-maps/lotte/0001/12F.svg",
       "brands": [],
-      "signature": "0e2a2bc2ff66d82c5a68306f6281e585b01b66e55d22d9ff800a7cc555e7b3bb"
+      "signature": "576f7dfbf25601c505733415f45e3c4095cd4a6502b7382e1a43cc0c7b7287cf"
     },
     "롯데-0001|11F|11F 롯데면세점": {
       "company": "롯데",
@@ -4834,7 +4834,7 @@
       "label": "11F 롯데면세점",
       "url": "floor-maps/lotte/0001/11F.svg",
       "brands": [],
-      "signature": "ae569c54f6c509d112c2570497052ae1c0d73675229ecc485bdc4ce5e8b61fdd"
+      "signature": "0d8234403276d03b38013d31356c3e58401f24de44413ff9f1d077517e6293c1"
     },
     "롯데-0001|10F|10F 롯데면세점": {
       "company": "롯데",
@@ -4844,7 +4844,7 @@
       "label": "10F 롯데면세점",
       "url": "floor-maps/lotte/0001/10F.svg",
       "brands": [],
-      "signature": "45db7e66725ab5fb9a2078715b80d1c5a855916848564c137289d73d4d136520"
+      "signature": "4cca24eee7bcc740123874e69e6d1ff632d562a3358d43f0fa4c969d1dd762d1"
     },
     "롯데-0001|09F|9F 면세점 l 키네틱 그라운드(K-패션 전문관)": {
       "company": "롯데",
@@ -4854,7 +4854,7 @@
       "label": "9F 면세점 l 키네틱 그라운드(K-패션 전문관)",
       "url": "floor-maps/lotte/0001/09F.svg",
       "brands": [],
-      "signature": "56e07f5a15590c8b18e8b518109fdbd9ab974d12d83d17a778132f1857e3092a"
+      "signature": "d110f5df022962e3090dc3c8ded03ed84f44423945a6e93a20a0183598ef4a27"
     },
     "롯데-0001|08F|8F 가전ㆍ가구ㅣ주방식기ㅣ홈데코ㅣ홈패션": {
       "company": "롯데",
