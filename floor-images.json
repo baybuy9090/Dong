@@ -331,7 +331,37 @@
         "brands": [
           "에잇디비젼",
           "POTTERY"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "bb9cc2b7f81003f836571abb02abeae29f0c63e252e35752562adae2c7dd1f4a",
+          "sourceHash": "bf740b0b19543ffe4127ee6bfda34b07b01ba6567b92b11b376e00cad324f542",
+          "matchedBrands": [
+            "POTTERY",
+            "에잇디비젼"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "에잇디비젼",
+              "left": 871,
+              "top": 901,
+              "width": 102,
+              "height": 195,
+              "confidence": 94
+            },
+            {
+              "brand": "POTTERY",
+              "left": 975,
+              "top": 902,
+              "width": 68,
+              "height": 119,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00002/bb9cc2b7f81003f83657-managed.svg"
       },
       {
         "floor": "7F",
@@ -361,7 +391,179 @@
           "CP컴퍼니",
           "DKNY맨",
           "PAF"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "c89252f8fb87d19ecad69f7737d0fdb70810fb8e699ae774d2ff5319d6bf935e",
+          "sourceHash": "3701729cddd90750c7e8d59b1cc6f20a064dc56d085f211012ba9a1391b6cfd1",
+          "matchedBrands": [
+            "DKNY맨",
+            "PAF",
+            "띠어리맨",
+            "맨온더분",
+            "바버",
+            "솔리드옴므",
+            "송지오옴므",
+            "스톤아일랜드",
+            "시스템옴므",
+            "알레그리",
+            "이로맨",
+            "이스트로그(프레이트)",
+            "준지",
+            "캡틴선샤인",
+            "클럽모나코",
+            "타임옴므",
+            "헤리티지플로스"
+          ],
+          "unmatchedBrands": [
+            "CP컴퍼니",
+            "비이커",
+            "수트서플라이",
+            "슬로웨어",
+            "아페쎄맨",
+            "질스튜어트뉴욕"
+          ],
+          "regions": [
+            {
+              "brand": "타임옴므",
+              "left": 1252,
+              "top": 490,
+              "width": 83,
+              "height": 104,
+              "confidence": 86
+            },
+            {
+              "brand": "PAF",
+              "left": 1415,
+              "top": 490,
+              "width": 76,
+              "height": 104,
+              "confidence": 94
+            },
+            {
+              "brand": "DKNY맨",
+              "left": 1581,
+              "top": 490,
+              "width": 77,
+              "height": 104,
+              "confidence": 92
+            },
+            {
+              "brand": "알레그리",
+              "left": 1660,
+              "top": 490,
+              "width": 84,
+              "height": 104,
+              "confidence": 93
+            },
+            {
+              "brand": "이로맨",
+              "left": 1302,
+              "top": 630,
+              "width": 110,
+              "height": 66,
+              "confidence": 96
+            },
+            {
+              "brand": "시스템옴므",
+              "left": 1431,
+              "top": 630,
+              "width": 140,
+              "height": 77,
+              "confidence": 93
+            },
+            {
+              "brand": "이스트로그(프레이트)",
+              "left": 1594,
+              "top": 630,
+              "width": 140,
+              "height": 77,
+              "confidence": 92
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 1165,
+              "top": 675,
+              "width": 103,
+              "height": 72,
+              "confidence": 93
+            },
+            {
+              "brand": "캡틴선샤인",
+              "left": 1302,
+              "top": 698,
+              "width": 54,
+              "height": 149,
+              "confidence": 96
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 1358,
+              "top": 698,
+              "width": 54,
+              "height": 149,
+              "confidence": 96
+            },
+            {
+              "brand": "준지",
+              "left": 1431,
+              "top": 709,
+              "width": 140,
+              "height": 78,
+              "confidence": 97
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 1594,
+              "top": 709,
+              "width": 140,
+              "height": 78,
+              "confidence": 90
+            },
+            {
+              "brand": "맨온더분",
+              "left": 940,
+              "top": 716,
+              "width": 119,
+              "height": 118,
+              "confidence": 88
+            },
+            {
+              "brand": "헤리티지플로스",
+              "left": 882,
+              "top": 747,
+              "width": 56,
+              "height": 87,
+              "confidence": 94
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 1165,
+              "top": 749,
+              "width": 103,
+              "height": 83,
+              "confidence": 93
+            },
+            {
+              "brand": "스톤아일랜드",
+              "left": 1450,
+              "top": 807,
+              "width": 89,
+              "height": 115,
+              "confidence": 97
+            },
+            {
+              "brand": "바버",
+              "left": 1432,
+              "top": 1028,
+              "width": 115,
+              "height": 74,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00002/c89252f8fb87d19ecad6-managed.svg"
       },
       {
         "floor": "6F",
@@ -369,7 +571,28 @@
         "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/22/ogKqbBuYpuah.png",
         "brands": [
           "우영미"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "804733b367540624a6c7bcb3d632e775a726ed445a37fd5cc2b24694749af3bd",
+          "sourceHash": "cba5d896bab8457cbd7e38cd21b2f884634b4d4760dbcd9953ffe4a0375ffc73",
+          "matchedBrands": [
+            "우영미"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "우영미",
+              "left": 1461,
+              "top": 1078,
+              "width": 81,
+              "height": 169,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00002/804733b367540624a6c7-managed.svg"
       },
       {
         "floor": "5F",
@@ -444,7 +667,127 @@
           "타임옴므",
           "CP컴퍼니",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "03b8f954846eaa68221f34c6b0e750eb7c7887204673bf79d6a515f2e65df479",
+          "sourceHash": "06985d7418473f2c7d3be32b28e8f62db73c7a046750991cfc677eaaa157c090",
+          "matchedBrands": [
+            "CP컴퍼니",
+            "DKNY맨",
+            "띠어리맨",
+            "바버",
+            "비이커",
+            "솔리드옴므",
+            "송지오옴므",
+            "스톤아일랜드",
+            "시스템옴므",
+            "알레그리",
+            "준지",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "타임옴므",
+              "left": 611,
+              "top": 119,
+              "width": 203,
+              "height": 207,
+              "confidence": 94
+            },
+            {
+              "brand": "준지",
+              "left": 871,
+              "top": 119,
+              "width": 210,
+              "height": 128,
+              "confidence": 97
+            },
+            {
+              "brand": "스톤아일랜드",
+              "left": 611,
+              "top": 326,
+              "width": 204,
+              "height": 209,
+              "confidence": 94
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 611,
+              "top": 538,
+              "width": 203,
+              "height": 206,
+              "confidence": 93
+            },
+            {
+              "brand": "DKNY맨",
+              "left": 611,
+              "top": 747,
+              "width": 203,
+              "height": 207,
+              "confidence": 76
+            },
+            {
+              "brand": "비이커",
+              "left": 870,
+              "top": 790,
+              "width": 152,
+              "height": 252,
+              "confidence": 94
+            },
+            {
+              "brand": "바버",
+              "left": 1228,
+              "top": 859,
+              "width": 151,
+              "height": 91,
+              "confidence": 96
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 1382,
+              "top": 859,
+              "width": 146,
+              "height": 183,
+              "confidence": 89
+            },
+            {
+              "brand": "알레그리",
+              "left": 1228,
+              "top": 953,
+              "width": 151,
+              "height": 89,
+              "confidence": 93
+            },
+            {
+              "brand": "시스템옴므",
+              "left": 611,
+              "top": 954,
+              "width": 204,
+              "height": 209,
+              "confidence": 96
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 943,
+              "top": 1164,
+              "width": 139,
+              "height": 281,
+              "confidence": 96
+            },
+            {
+              "brand": "CP컴퍼니",
+              "left": 1084,
+              "top": 1164,
+              "width": 139,
+              "height": 281,
+              "confidence": 81
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00006/03b8f954846eaa68221f-managed.svg"
       },
       {
         "floor": "6F",
@@ -516,7 +859,20 @@
           "지오송지오",
           "클럽모나코",
           "CP컴퍼니"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "unmatched",
+          "version": 2,
+          "cacheKey": "a44d8d59710833b287e394ef2662577644714ec96962de457da84183046c55a5",
+          "sourceHash": "718091cf09f6b09cccc87d4e50212fac623d51c8176444a2765569a98daca6ff",
+          "matchedBrands": [],
+          "unmatchedBrands": [
+            "CP컴퍼니",
+            "지오송지오",
+            "클럽모나코"
+          ],
+          "regions": []
+        }
       },
       {
         "floor": "2F",
@@ -603,7 +959,142 @@
           "클럽모나코",
           "타임옴므",
           "CP컴퍼니"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "806cc0b572b4e48a6921c15266927a4cb3327008d30fb43987c868c19d721d7d",
+          "sourceHash": "5064de4380a42ffcc8156c149e4b37931f8bd714b0a6708c7042d87e48168951",
+          "matchedBrands": [
+            "띠어리맨",
+            "맨온더분",
+            "바버",
+            "비이커",
+            "스톤아일랜드",
+            "슬로웨어",
+            "아페쎄맨",
+            "알레그리",
+            "이로맨",
+            "준지",
+            "질스튜어트뉴욕",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "CP컴퍼니",
+            "산드로옴므",
+            "솔리드옴므",
+            "송지오옴므",
+            "시스템옴므"
+          ],
+          "regions": [
+            {
+              "brand": "스톤아일랜드",
+              "left": 616,
+              "top": 278,
+              "width": 112,
+              "height": 188,
+              "confidence": 96
+            },
+            {
+              "brand": "맨온더분",
+              "left": 730,
+              "top": 278,
+              "width": 102,
+              "height": 188,
+              "confidence": 93
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 834,
+              "top": 278,
+              "width": 106,
+              "height": 188,
+              "confidence": 74
+            },
+            {
+              "brand": "타임옴므",
+              "left": 1052,
+              "top": 278,
+              "width": 138,
+              "height": 188,
+              "confidence": 81
+            },
+            {
+              "brand": "슬로웨어",
+              "left": 1630,
+              "top": 431,
+              "width": 172,
+              "height": 104,
+              "confidence": 89
+            },
+            {
+              "brand": "준지",
+              "left": 607,
+              "top": 502,
+              "width": 126,
+              "height": 90,
+              "confidence": 96
+            },
+            {
+              "brand": "아페쎄맨",
+              "left": 1098,
+              "top": 516,
+              "width": 131,
+              "height": 176,
+              "confidence": 79
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 1273,
+              "top": 516,
+              "width": 153,
+              "height": 77,
+              "confidence": 91
+            },
+            {
+              "brand": "알레그리",
+              "left": 1631,
+              "top": 537,
+              "width": 171,
+              "height": 103,
+              "confidence": 93
+            },
+            {
+              "brand": "비이커",
+              "left": 196,
+              "top": 554,
+              "width": 241,
+              "height": 170,
+              "confidence": 93
+            },
+            {
+              "brand": "이로맨",
+              "left": 607,
+              "top": 594,
+              "width": 126,
+              "height": 90,
+              "confidence": 97
+            },
+            {
+              "brand": "질스튜어트뉴욕",
+              "left": 1273,
+              "top": 596,
+              "width": 153,
+              "height": 77,
+              "confidence": 95
+            },
+            {
+              "brand": "바버",
+              "left": 1273,
+              "top": 714,
+              "width": 153,
+              "height": 77,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00013/806cc0b572b4e48a6921-managed.svg"
       },
       {
         "floor": "1F",
@@ -674,7 +1165,106 @@
           "타임옴므",
           "CP컴퍼니",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "fdaed23c369713f974b957f6b04228b547866739ddc5632a370c0db0281b5d2b",
+          "sourceHash": "3b0337d410351d0737a9b0f21aaba361a8f3b473461c0b38936bc0590881f65e",
+          "matchedBrands": [
+            "DKNY맨",
+            "바버",
+            "송지오옴므",
+            "수트서플라이",
+            "알레그리",
+            "준지",
+            "질스튜어트뉴욕",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "CP컴퍼니",
+            "띠어리맨",
+            "맨온더분",
+            "비이커",
+            "솔리드옴므"
+          ],
+          "regions": [
+            {
+              "brand": "타임옴므",
+              "left": 1502,
+              "top": 286,
+              "width": 59,
+              "height": 138,
+              "confidence": 94
+            },
+            {
+              "brand": "준지",
+              "left": 1441,
+              "top": 307,
+              "width": 59,
+              "height": 118,
+              "confidence": 95
+            },
+            {
+              "brand": "알레그리",
+              "left": 1488,
+              "top": 504,
+              "width": 58,
+              "height": 121,
+              "confidence": 96
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 1548,
+              "top": 504,
+              "width": 61,
+              "height": 121,
+              "confidence": 93
+            },
+            {
+              "brand": "바버",
+              "left": 1241,
+              "top": 664,
+              "width": 57,
+              "height": 132,
+              "confidence": 96
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 1300,
+              "top": 664,
+              "width": 57,
+              "height": 132,
+              "confidence": 95
+            },
+            {
+              "brand": "DKNY맨",
+              "left": 1689,
+              "top": 758,
+              "width": 79,
+              "height": 116,
+              "confidence": 89
+            },
+            {
+              "brand": "수트서플라이",
+              "left": 1546,
+              "top": 808,
+              "width": 70,
+              "height": 181,
+              "confidence": 96
+            },
+            {
+              "brand": "질스튜어트뉴욕",
+              "left": 1689,
+              "top": 876,
+              "width": 79,
+              "height": 114,
+              "confidence": 95
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00060/fdaed23c369713f974b9-managed.svg"
       },
       {
         "floor": "2F",
@@ -683,7 +1273,37 @@
         "brands": [
           "스톤아일랜드",
           "우영미"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "ee3ea285a409828bf24849236ee9e18492b56eacc8a23f02512f6c7ed996692a",
+          "sourceHash": "de97f174fb46ea0d7901902804fe13d55dd17226dce51503ce212e8ff18cab7c",
+          "matchedBrands": [
+            "스톤아일랜드",
+            "우영미"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "우영미",
+              "left": 1491,
+              "top": 267,
+              "width": 70,
+              "height": 229,
+              "confidence": 93
+            },
+            {
+              "brand": "스톤아일랜드",
+              "left": 1676,
+              "top": 1030,
+              "width": 72,
+              "height": 162,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00060/ee3ea285a409828bf248-managed.svg"
       },
       {
         "floor": "1F",
@@ -724,7 +1344,37 @@
         "brands": [
           "맨온더분",
           "바버"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "a9bac24df968e8a492fe8c4265692a97157237e8d846a7518850662d8ec63676",
+          "sourceHash": "33371337fde560f3b02a3097fa2a35ae42e8c8dcb24d6ea7216cbb98e9f99bf4",
+          "matchedBrands": [
+            "맨온더분",
+            "바버"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "바버",
+              "left": 1452,
+              "top": 541,
+              "width": 113,
+              "height": 171,
+              "confidence": 96
+            },
+            {
+              "brand": "맨온더분",
+              "left": 1164,
+              "top": 1164,
+              "width": 188,
+              "height": 129,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00005/a9bac24df968e8a492fe-managed.svg"
       },
       {
         "floor": "4F",
@@ -813,7 +1463,37 @@
         "brands": [
           "스톤아일랜드",
           "우영미"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "891f81aaec0650677f64a36703a07c7385e2e10dd0b1f49475a2324e2af6b8e0",
+          "sourceHash": "5c6bd8a1a49044a06316b8179aff546714e86d9f597f4cd2a170cb3233a3a375",
+          "matchedBrands": [
+            "스톤아일랜드",
+            "우영미"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "스톤아일랜드",
+              "left": 1226,
+              "top": 392,
+              "width": 190,
+              "height": 106,
+              "confidence": 94
+            },
+            {
+              "brand": "우영미",
+              "left": 1408,
+              "top": 895,
+              "width": 195,
+              "height": 366,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00001/891f81aaec0650677f64-managed.svg"
       },
       {
         "floor": "5F",
@@ -830,7 +1510,109 @@
           "아페쎄맨",
           "준지",
           "타임옴므"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "ac95d4df6dffdc9e65239acafcc8b48832d1a4dcc8125740c04d3b58df5a7ef0",
+          "sourceHash": "0310693634880273bcfdf817dd218a38f533c7c45cdcfe8686c14d765d5ac2dd",
+          "matchedBrands": [
+            "띠어리맨",
+            "맨온더분",
+            "바버",
+            "비이커",
+            "산드로옴므",
+            "솔리드옴므",
+            "송지오옴므",
+            "아페쎄맨",
+            "준지",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "비이커",
+              "left": 1576,
+              "top": 538,
+              "width": 147,
+              "height": 141,
+              "confidence": 88
+            },
+            {
+              "brand": "바버",
+              "left": 1080,
+              "top": 587,
+              "width": 376,
+              "height": 33,
+              "confidence": 94
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 1080,
+              "top": 747,
+              "width": 192,
+              "height": 104,
+              "confidence": 93
+            },
+            {
+              "brand": "산드로옴므",
+              "left": 1080,
+              "top": 853,
+              "width": 192,
+              "height": 99,
+              "confidence": 88
+            },
+            {
+              "brand": "맨온더분",
+              "left": 1274,
+              "top": 853,
+              "width": 182,
+              "height": 99,
+              "confidence": 90
+            },
+            {
+              "brand": "타임옴므",
+              "left": 1517,
+              "top": 955,
+              "width": 122,
+              "height": 255,
+              "confidence": 89
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 1080,
+              "top": 1015,
+              "width": 108,
+              "height": 188,
+              "confidence": 93
+            },
+            {
+              "brand": "준지",
+              "left": 1192,
+              "top": 1015,
+              "width": 101,
+              "height": 188,
+              "confidence": 97
+            },
+            {
+              "brand": "아페쎄맨",
+              "left": 1296,
+              "top": 1015,
+              "width": 105,
+              "height": 327,
+              "confidence": 41
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 1404,
+              "top": 1015,
+              "width": 110,
+              "height": 262,
+              "confidence": 88
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00001/ac95d4df6dffdc9e6523-managed.svg"
       },
       {
         "floor": "4F",
@@ -926,7 +1708,137 @@
           "헤리티지플로스",
           "CP컴퍼니",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "5d221be6a10ecaecc05f710fe11d9d2ecb3835dea9f8a7ecc74a90e89dd0ba84",
+          "sourceHash": "4bacadffabee1cbf0dd65dddc01a16a821e302a158734a74b78a84fa4d3b434d",
+          "matchedBrands": [
+            "CP컴퍼니",
+            "띠어리맨",
+            "맨온더분",
+            "비이커",
+            "송지오옴므",
+            "수트서플라이",
+            "스톤아일랜드",
+            "슬로웨어",
+            "우영미",
+            "이로맨",
+            "준지",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "DKNY맨",
+            "바버",
+            "산드로옴므",
+            "아이엠샵",
+            "아페쎄맨",
+            "알레그리",
+            "지오송지오",
+            "질스튜어트뉴욕",
+            "헤리티지플로스"
+          ],
+          "regions": [
+            {
+              "brand": "우영미",
+              "left": 2105,
+              "top": 1065,
+              "width": 158,
+              "height": 116,
+              "confidence": 92
+            },
+            {
+              "brand": "수트서플라이",
+              "left": 2308,
+              "top": 1100,
+              "width": 164,
+              "height": 108,
+              "confidence": 94
+            },
+            {
+              "brand": "스톤아일랜드",
+              "left": 2105,
+              "top": 1371,
+              "width": 158,
+              "height": 55,
+              "confidence": 94
+            },
+            {
+              "brand": "준지",
+              "left": 1933,
+              "top": 1404,
+              "width": 65,
+              "height": 83,
+              "confidence": 95
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 2004,
+              "top": 1404,
+              "width": 68,
+              "height": 83,
+              "confidence": 92
+            },
+            {
+              "brand": "이로맨",
+              "left": 2105,
+              "top": 1432,
+              "width": 158,
+              "height": 55,
+              "confidence": 96
+            },
+            {
+              "brand": "타임옴므",
+              "left": 1649,
+              "top": 1524,
+              "width": 94,
+              "height": 131,
+              "confidence": 96
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 1747,
+              "top": 1524,
+              "width": 89,
+              "height": 131,
+              "confidence": 93
+            },
+            {
+              "brand": "비이커",
+              "left": 1840,
+              "top": 1524,
+              "width": 88,
+              "height": 131,
+              "confidence": 93
+            },
+            {
+              "brand": "맨온더분",
+              "left": 1932,
+              "top": 1524,
+              "width": 84,
+              "height": 131,
+              "confidence": 93
+            },
+            {
+              "brand": "CP컴퍼니",
+              "left": 2020,
+              "top": 1524,
+              "width": 94,
+              "height": 131,
+              "confidence": 74
+            },
+            {
+              "brand": "슬로웨어",
+              "left": 2118,
+              "top": 1524,
+              "width": 91,
+              "height": 131,
+              "confidence": 94
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00008/5d221be6a10ecaecc05f-managed.svg"
       },
       {
         "floor": "4F",
@@ -964,7 +1876,18 @@
         "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/09/11/B2-260911-20260911095742-20260911095744.jpg",
         "brands": [
           "POTTERY"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "unmatched",
+          "version": 2,
+          "cacheKey": "9597c2dd527cd689e164573e0600cfb4755c0ed90a03f1814ba3efd07e7be057",
+          "sourceHash": "75f175853052e41a1971d340b1cfda790fba3fceef68f7052db124d3d543c437",
+          "matchedBrands": [],
+          "unmatchedBrands": [
+            "POTTERY"
+          ],
+          "regions": []
+        }
       }
     ],
     "SC00010": [
@@ -991,7 +1914,66 @@
           "클럽모나코",
           "타임옴므",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "e8065d37ea93241b89f477f321f3048bc09beda0f0c51ad4b3e032d16461839b",
+          "sourceHash": "ffc6cd6e228f22c723da0e5042d9fa73ad2cd011b073f3402f62a1eecad5f43b",
+          "matchedBrands": [
+            "띠어리맨",
+            "바버",
+            "시스템옴므",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "DKNY맨"
+          ],
+          "regions": [
+            {
+              "brand": "바버",
+              "left": 862,
+              "top": 314,
+              "width": 143,
+              "height": 133,
+              "confidence": 97
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 862,
+              "top": 450,
+              "width": 143,
+              "height": 135,
+              "confidence": 90
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 662,
+              "top": 468,
+              "width": 140,
+              "height": 152,
+              "confidence": 94
+            },
+            {
+              "brand": "시스템옴므",
+              "left": 662,
+              "top": 623,
+              "width": 140,
+              "height": 163,
+              "confidence": 92
+            },
+            {
+              "brand": "타임옴므",
+              "left": 662,
+              "top": 788,
+              "width": 140,
+              "height": 200,
+              "confidence": 91
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00010/e8065d37ea93241b89f4-managed.svg"
       },
       {
         "floor": "6F",
@@ -1017,7 +1999,28 @@
         "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/30/11.10_3f-20261110095249-20261110095251.png",
         "brands": [
           "스톤아일랜드"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "6ad1adc77f5beb607ab6c75407cd66a23e1c11b5eac532b66e83a063ed16a75b",
+          "sourceHash": "dcf75b3a4bf761328543af292199bd518e969d486e3c7a30b962885886ec1d7f",
+          "matchedBrands": [
+            "스톤아일랜드"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "스톤아일랜드",
+              "left": 914,
+              "top": 596,
+              "width": 92,
+              "height": 77,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00010/6ad1adc77f5beb607ab6-managed.svg"
       },
       {
         "floor": "2F",
@@ -1062,7 +2065,58 @@
           "질스튜어트뉴욕",
           "클럽모나코",
           "타임옴므"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "1be5a159dbb673f09a6c338daf6441061c99fd17a060ff935a7c576daeb62e93",
+          "sourceHash": "d8047255359f3db2cd62556f04385ea94280bbe4ae1b5b9deeae72a1c40db908",
+          "matchedBrands": [
+            "띠어리맨",
+            "솔리드옴므",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "시스템옴므",
+            "질스튜어트뉴욕"
+          ],
+          "regions": [
+            {
+              "brand": "타임옴므",
+              "left": 1716,
+              "top": 919,
+              "width": 302,
+              "height": 323,
+              "confidence": 93
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 2024,
+              "top": 919,
+              "width": 287,
+              "height": 323,
+              "confidence": 92
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 2317,
+              "top": 919,
+              "width": 307,
+              "height": 323,
+              "confidence": 87
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 2314,
+              "top": 1711,
+              "width": 313,
+              "height": 173,
+              "confidence": 94
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00009/1be5a159dbb673f09a6c-managed.svg"
       },
       {
         "floor": "2F",
@@ -1130,7 +2184,103 @@
           "타임옴므",
           "CP컴퍼니",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "63f6ecfc4d4df107ecc587e74eda4ce82936ef3c8f1d7bae15685d5e601c2349",
+          "sourceHash": "1a19e4404caa4ff853f60e96b136a362ed477985cc445880f896ef59fcd047ad",
+          "matchedBrands": [
+            "CP컴퍼니",
+            "DKNY맨",
+            "띠어리맨",
+            "바버",
+            "송지오옴므",
+            "시스템옴므",
+            "질스튜어트뉴욕",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "솔리드옴므",
+            "준지"
+          ],
+          "regions": [
+            {
+              "brand": "띠어리맨",
+              "left": 1126,
+              "top": 193,
+              "width": 151,
+              "height": 172,
+              "confidence": 93
+            },
+            {
+              "brand": "DKNY맨",
+              "left": 1279,
+              "top": 193,
+              "width": 150,
+              "height": 172,
+              "confidence": 91
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 884,
+              "top": 434,
+              "width": 154,
+              "height": 159,
+              "confidence": 93
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 631,
+              "top": 558,
+              "width": 188,
+              "height": 242,
+              "confidence": 93
+            },
+            {
+              "brand": "질스튜어트뉴욕",
+              "left": 884,
+              "top": 691,
+              "width": 154,
+              "height": 155,
+              "confidence": 95
+            },
+            {
+              "brand": "시스템옴므",
+              "left": 1041,
+              "top": 691,
+              "width": 155,
+              "height": 155,
+              "confidence": 96
+            },
+            {
+              "brand": "CP컴퍼니",
+              "left": 884,
+              "top": 849,
+              "width": 154,
+              "height": 154,
+              "confidence": 88
+            },
+            {
+              "brand": "바버",
+              "left": 1041,
+              "top": 849,
+              "width": 155,
+              "height": 154,
+              "confidence": 97
+            },
+            {
+              "brand": "타임옴므",
+              "left": 632,
+              "top": 910,
+              "width": 187,
+              "height": 332,
+              "confidence": 82
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00003/63f6ecfc4d4df107ecc5-managed.svg"
       },
       {
         "floor": "4F",
@@ -1182,7 +2332,75 @@
           "알레그리",
           "준지",
           "클럽모나코"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "24acebe487b3fa74f710ec1f2ac9dae04e0aa53212e7cbaaedd044c69341dd6f",
+          "sourceHash": "e1117c9a0a4a73a6d150c86b4653c7fbc16c1e33ab3d324f58b4b22af5da613a",
+          "matchedBrands": [
+            "띠어리맨",
+            "바버",
+            "솔리드옴므",
+            "송지오옴므",
+            "알레그리",
+            "준지"
+          ],
+          "unmatchedBrands": [
+            "클럽모나코"
+          ],
+          "regions": [
+            {
+              "brand": "알레그리",
+              "left": 1265,
+              "top": 1200,
+              "width": 105,
+              "height": 63,
+              "confidence": 92
+            },
+            {
+              "brand": "바버",
+              "left": 1372,
+              "top": 1200,
+              "width": 84,
+              "height": 63,
+              "confidence": 96
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 1245,
+              "top": 1298,
+              "width": 74,
+              "height": 102,
+              "confidence": 93
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 1380,
+              "top": 1298,
+              "width": 69,
+              "height": 102,
+              "confidence": 93
+            },
+            {
+              "brand": "준지",
+              "left": 1322,
+              "top": 1299,
+              "width": 58,
+              "height": 101,
+              "confidence": 96
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 1452,
+              "top": 1299,
+              "width": 67,
+              "height": 101,
+              "confidence": 95
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00012/24acebe487b3fa74f710-managed.svg"
       },
       {
         "floor": "2F",
@@ -1259,7 +2477,136 @@
           "타임옴므",
           "CP컴퍼니",
           "DKNY맨"
-        ]
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "ca05c238632f46354703ce0a696c5a12a25dba14cae7e5f0d81822f40b8d0f12",
+          "sourceHash": "c423077a3510f0c65a0184315c3554faea565e15b1ac6f5cfd2296a888ee49a5",
+          "matchedBrands": [
+            "DKNY맨",
+            "띠어리맨",
+            "바버",
+            "솔리드옴므",
+            "송지오옴므",
+            "스컬프스토어",
+            "슬로웨어",
+            "이스트로그(프레이트)",
+            "준지",
+            "지오송지오",
+            "클럽모나코",
+            "타임옴므"
+          ],
+          "unmatchedBrands": [
+            "CP컴퍼니",
+            "맨메이드카페",
+            "맨온더분",
+            "비이커",
+            "시스템옴므",
+            "아페쎄맨",
+            "알레그리",
+            "질스튜어트뉴욕"
+          ],
+          "regions": [
+            {
+              "brand": "슬로웨어",
+              "left": 1579,
+              "top": 419,
+              "width": 208,
+              "height": 141,
+              "confidence": 94
+            },
+            {
+              "brand": "스컬프스토어",
+              "left": 786,
+              "top": 564,
+              "width": 123,
+              "height": 162,
+              "confidence": 94
+            },
+            {
+              "brand": "지오송지오",
+              "left": 324,
+              "top": 617,
+              "width": 196,
+              "height": 154,
+              "confidence": 93
+            },
+            {
+              "brand": "솔리드옴므",
+              "left": 588,
+              "top": 774,
+              "width": 157,
+              "height": 194,
+              "confidence": 78
+            },
+            {
+              "brand": "클럽모나코",
+              "left": 786,
+              "top": 1010,
+              "width": 122,
+              "height": 162,
+              "confidence": 96
+            },
+            {
+              "brand": "이스트로그(프레이트)",
+              "left": 1292,
+              "top": 1037,
+              "width": 97,
+              "height": 138,
+              "confidence": 91
+            },
+            {
+              "brand": "바버",
+              "left": 1392,
+              "top": 1037,
+              "width": 127,
+              "height": 67,
+              "confidence": 97
+            },
+            {
+              "brand": "DKNY맨",
+              "left": 944,
+              "top": 1051,
+              "width": 157,
+              "height": 121,
+              "confidence": 91
+            },
+            {
+              "brand": "띠어리맨",
+              "left": 1104,
+              "top": 1051,
+              "width": 151,
+              "height": 121,
+              "confidence": 93
+            },
+            {
+              "brand": "송지오옴므",
+              "left": 589,
+              "top": 1218,
+              "width": 194,
+              "height": 116,
+              "confidence": 90
+            },
+            {
+              "brand": "준지",
+              "left": 1120,
+              "top": 1218,
+              "width": 129,
+              "height": 116,
+              "confidence": 96
+            },
+            {
+              "brand": "타임옴므",
+              "left": 1288,
+              "top": 1218,
+              "width": 142,
+              "height": 161,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00007/ca05c238632f46354703-managed.svg"
       },
       {
         "floor": "4F",

@@ -575,4 +575,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { matchBrands, parsePotteryStores, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };
+module.exports = { BRAND_PATTERNS, matchBrands, parsePotteryStores, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };

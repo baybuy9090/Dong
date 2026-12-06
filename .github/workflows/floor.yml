@@ -24,6 +24,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: OCR 의존성 설치
+        run: npm ci
+
       - name: 회귀 테스트
         run: npm test
 

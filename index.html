@@ -522,15 +522,6 @@
       .news-card h4 { font-size: 13.5px; }
       .news-card a { font-size: 13px; }
     }
-    .floor-annotation-controls { display:flex; gap:6px; flex-wrap:wrap; padding:8px 0; }
-    .floor-annotation-controls input { padding:6px; max-width:180px; border:1px solid #ccc; border-radius:6px; }
-    .floor-annotation-controls small { flex-basis:100%; color:#7a5800; line-height:1.5; }
-    .floor-annotation-stage { position:relative; width:100%; }
-    .floor-annotation-stage img { display:block; width:100%; }
-    .floor-annotation-stage.editing { touch-action:none; cursor:crosshair; user-select:none; }
-    .floor-annotation-layer { position:absolute; inset:0; pointer-events:none; }
-    .floor-annotation-box { position:absolute; box-sizing:border-box; border:2px solid #d97706; background:rgba(255,196,0,.28); }
-    .floor-annotation-box span { position:absolute; left:0; top:0; color:#633800; background:#fff3b0; font-size:11px; font-weight:700; max-width:100%; overflow:hidden; white-space:nowrap; }
   </style>
   <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=8bd8d20b20b6e21a2865e280d779164e"></script>
   <link rel="stylesheet" href="market.css">
@@ -1466,7 +1457,8 @@
                 ${floors.map(f => {
                   const ext = (f.url.match(/\.(svg|jpg|jpeg|png|gif|webp)(?:\?.*)?$/i) || ['', 'jpg'])[1];
                   const filename = `${e.company}_${e.store}_${f.floor || f.label}.${ext}`.replace(/[\\/:*?"<>|]/g, '');
-                  const brandChips = f.highlightUrl ? (f.brands || []).map(brand => `<span class="managed-brand-chip">★ ${brand}</span>`).join('') : '';
+                  const highlightedBrands = f.autoHighlight ? f.autoHighlight.matchedBrands : f.brands;
+                  const brandChips = f.highlightUrl ? (highlightedBrands || []).map(brand => `<span class="managed-brand-chip">★ ${brand}</span>`).join('') : '';
                   const imageUrl = floorHighlightsOn && f.highlightUrl ? f.highlightUrl : f.url;
                   return `
                   <div class="floor-item" id="floorItem-${code}-${floorDomId(`${f.floor}|${f.label}`)}">
@@ -1475,6 +1467,7 @@
                       <button class="btn btn-primary btn-sm" onclick="downloadFloorImage('${f.url}', '${filename}')">다운로드</button>
                     </div>
                     ${brandChips ? `<div class="managed-brand-list" aria-label="이 층의 관리 브랜드" style="display:${floorHighlightsOn ? 'flex' : 'none'};">${brandChips}</div>` : ''}
+                    ${f.autoHighlight ? `<div style="font-size:11px;color:#777;margin:4px 0;">컨템 브랜드 자동 강조 ${f.autoHighlight.matchedBrands.length}/${(f.brands || []).length}개 · 도면에서 위치가 확인된 브랜드만 표시${f.autoHighlight.status === 'error' ? ' · 이미지 분석 재확인 필요' : ''}</div>` : ''}
                     <div class="floor-map-frame">
                       <img class="floor-map-image" src="${imageUrl}" data-normal-url="${f.url}" data-highlight-url="${f.highlightUrl || ''}" alt="${f.label}" loading="lazy">
                     </div>
@@ -2787,6 +2780,5 @@
     loadFloorHistory();
     if (location.hash === '#market') switchTab('market');
   </script>
-  <script src="floor-annotations.js"></script>
 </body>
 </html>

@@ -648,12 +648,14 @@ async function main() {
   } catch (e) { currentRows = []; }
   const activeBrandMap = activeBrandsByStore(currentRows);
   const diagnostics = [];
+  const highlighter = require('./shinsegae-highlights').createHighlighter(__dirname);
 
   for (const [store, code] of Object.entries(SHINSEGAE_STORES)) {
     process.stdout.write(`수집 중: 신세계 ${store} ... `);
     try {
       const storeConfig = CONFIG.getStore('신세계', store);
       data[code] = verifyFloorEntries(storeConfig, await fetchShinsegaeFloors(code), activeBrandMap.get(storeConfig.id) || new Set());
+      data[code] = await highlighter.enrich(code, data[code], previous[code] || []);
       if (data[code].length === 0 && (previous[code] || []).length) throw new Error('0개 층 응답');
       diagnostics.push({ storeId: `신세계-${code}`, store, status: 'ok', floors: data[code].length });
       console.log(`${data[code].length}개 층`);
@@ -664,6 +666,8 @@ async function main() {
     }
     await sleep(400);
   }
+
+  await highlighter.close();
 
   for (const [store, code] of Object.entries(LOTTE_STORES)) {
     process.stdout.write(`수집 중: 롯데 ${store} ... `);

@@ -3,6 +3,10 @@
   "private": true,
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "check": "node --check crawler.js && node --check floor-crawler.js && node --check news-crawler.js && node --check monthly-archive.js && node --check market.js && node --check floor-annotations.js"
+    "check": "node --check crawler.js && node --check floor-crawler.js && node --check news-crawler.js && node --check monthly-archive.js && node --check market.js && node --check shinsegae-highlights.js && node --check scripts/highlight-shinsegae.js"
+  },
+  "dependencies": {
+    "sharp": "0.34.3",
+    "tesseract.js": "6.0.1"
   }
 }
