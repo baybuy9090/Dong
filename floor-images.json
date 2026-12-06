@@ -1,95 +1,82 @@
 {
-  "lastUpdated": "2026-12-06T08:43:53.736Z",
+  "lastUpdated": "2026-12-06T12:28:13.042Z",
   "diagnostics": [
     {
       "storeId": "신세계-SC00002",
       "store": "강남",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 13
     },
     {
       "storeId": "신세계-SC00006",
       "store": "광주",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 11
     },
     {
       "storeId": "신세계-SC00011",
       "store": "김해",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 6
     },
     {
       "storeId": "신세계-SC00013",
       "store": "대구",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 11
     },
     {
       "storeId": "신세계-SC00060",
       "store": "대전",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00005",
       "store": "마산",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00001",
       "store": "본점",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 15
     },
     {
       "storeId": "신세계-SC00008",
       "store": "센텀",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 13
     },
     {
       "storeId": "신세계-SC00010",
       "store": "의정부",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 9
     },
     {
       "storeId": "신세계-SC00009",
       "store": "천안아산",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 7
     },
     {
       "storeId": "신세계-SC00003",
       "store": "타임스퀘어",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 12
     },
     {
       "storeId": "신세계-SC00012",
       "store": "하남",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 4
     },
     {
       "storeId": "신세계-SC00007",
       "store": "경기",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 12
     },
     {
@@ -235,8 +222,7 @@
     {
       "storeId": "현대-B00122000",
       "store": "무역센터",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 15,
       "format": "svg"
     },
@@ -271,8 +257,7 @@
     {
       "storeId": "현대-B00129000",
       "store": "울산",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 20,
       "format": "svg"
     },
@@ -395,37 +380,37 @@
       {
         "floor": "4F",
         "label": "4F 해외 컨템포러리/슈즈 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/AyQtVlPkWMbm.png",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/01/cjBA2sVFqGTr.png",
         "brands": []
       },
       {
         "floor": "3F",
         "label": "3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/26/XgByI9HjyXqX.png",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/8GZEt98Wrw1Q.png",
         "brands": []
       },
       {
         "floor": "2F",
         "label": "2F 해외유명브랜드 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/16/1esU4Yqhl5TX.png",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/71jjh2Df6dB9.png",
         "brands": []
       },
       {
         "floor": "1F",
         "label": "1M 액세서리/여행/F&B  안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/07/23/yE3UuO1otYr8.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/04/7ERxN1ULhf15.png",
         "brands": []
       },
       {
         "floor": "1F",
         "label": "1F 화장품/해외유명브랜드/잡화  안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/06/DWUvdakUS5Xd.png",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/9FpT8dkycVeB.png",
         "brands": []
       },
       {
         "floor": "B1F",
         "label": "B1 신세계 마켓 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/GnV7UuBEdq7K.png",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/9JFWQJUeOOSe.png",
         "brands": []
       }
     ],
@@ -536,7 +521,7 @@
       {
         "floor": "2F",
         "label": "2F 여성/아동·유아/구두/라이프스타일 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/10/07/dOvbiNMB9Zex.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/03/VDarZc1GcHYY.jpg",
         "brands": []
       },
       {
@@ -562,7 +547,7 @@
       {
         "floor": "8F",
         "label": "8F 식당가(루앙스트리트)｜메가박스｜이케아 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/18/8F-20261118021309-20261118021314.png",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/01/8F-20261201100132-20261201100134.png",
         "brands": []
       },
       {
@@ -598,7 +583,7 @@
       {
         "floor": "2F",
         "label": "2F 남성 패션 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/02/2F-20261102101005-20261102101007.png",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/04/2F-20261204023938-20261204023941.png",
         "brands": [
           "띠어리맨",
           "맨온더분",
@@ -613,7 +598,6 @@
           "아페쎄맨",
           "알레그리",
           "이로맨",
-          "이스트로그(프레이트)",
           "준지",
           "질스튜어트뉴욕",
           "클럽모나코",
@@ -624,7 +608,7 @@
       {
         "floor": "1F",
         "label": "1F 화장품｜액세서리｜럭셔리 워치 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/10/08/1F-20261008014212-20261008014215.png",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-20261201100047-20261201100049.png",
         "brands": []
       },
       {
@@ -668,13 +652,13 @@
       {
         "floor": "4F",
         "label": "4F 스포츠/아웃도어 ｜골프｜리틀신세계(아동/유아)｜란제리 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/DjeHQQKoSykj.png",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/04/4F_261203-20261204101553-20261204101600.png",
         "brands": []
       },
       {
         "floor": "3F",
         "label": "3F 여성｜남성｜슈즈｜핸드백 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/vKTyWfJA9nGU.png",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/3F_261201-20261202095300-20261202095307.png",
         "brands": [
           "띠어리맨",
           "맨온더분",
@@ -704,7 +688,7 @@
       {
         "floor": "1F",
         "label": "1F 해외유명브랜드｜럭셔리워치&주얼리｜코스메틱｜액세서리 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/xGD13L7KVJtG.png",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/Bz8jNWlwFBoG.png",
         "brands": []
       },
       {
@@ -736,7 +720,7 @@
       {
         "floor": "5F",
         "label": "5F 골프/남성 캐주얼/남성 컨템포러리/신세계아카데미 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/08/25/ZszJmhM0Rov1.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/03/G9iMNPjiFuLA.png",
         "brands": [
           "맨온더분",
           "바버"
@@ -959,13 +943,13 @@
       {
         "floor": "2F",
         "label": "2F 해외유명브랜드/럭셔리 워치 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/30/2F-261130-20261130102709-20261130102711.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/2F-261201-20261201095337-20261201095340.jpg",
         "brands": []
       },
       {
         "floor": "1F",
         "label": "1F 해외유명브랜드/화장품/스파랜드 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/01/1F-261001-20261001111738-20261001111739.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-261201-20261201095311-20261201095314.jpg",
         "brands": []
       },
       {
@@ -1038,7 +1022,7 @@
       {
         "floor": "2F",
         "label": "2F 푸드홀/신세계 팩토리스토어 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/09/18/FN050sTWe6vC.png",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/01/1201_2f-20261201095421-20261201095424.png",
         "brands": []
       },
       {
@@ -1209,7 +1193,7 @@
       {
         "floor": "1F",
         "label": "1F 여성패션 I 여성캐주얼 I 아동·유아 (리틀신세계) 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/11/12/qZk7AqNAFA0Z.png",
+        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/04/JasJWMnRoYsr.png",
         "brands": []
       },
       {
@@ -1235,7 +1219,7 @@
       {
         "floor": "8F",
         "label": "8F 아동 · 골프 · 아카데미 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/10/26/oZI3H5AKiZAZ.png",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/04/8F_261204(261205)-20261204051158-20261204051205.png",
         "brands": []
       },
       {
@@ -1247,7 +1231,7 @@
       {
         "floor": "6F",
         "label": "6F 생활 <------> 스포츠 [주차동8F] 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/11/18/6F_261118-20261118013620-20261118013807.png",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/6F_261201-20261201100055-20261201100058.png",
         "brands": []
       },
       {
@@ -1280,7 +1264,7 @@
       {
         "floor": "4F",
         "label": "4F 스트리트패션 · 스포츠 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/10/30/4F_261028(261030)-20261030101803-20261030101807.png",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/4F_261201-20261201100029-20261201100032.png",
         "brands": []
       },
       {

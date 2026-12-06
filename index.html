@@ -522,6 +522,15 @@
       .news-card h4 { font-size: 13.5px; }
       .news-card a { font-size: 13px; }
     }
+    .floor-annotation-controls { display:flex; gap:6px; flex-wrap:wrap; padding:8px 0; }
+    .floor-annotation-controls input { padding:6px; max-width:180px; border:1px solid #ccc; border-radius:6px; }
+    .floor-annotation-controls small { flex-basis:100%; color:#7a5800; line-height:1.5; }
+    .floor-annotation-stage { position:relative; width:100%; }
+    .floor-annotation-stage img { display:block; width:100%; }
+    .floor-annotation-stage.editing { touch-action:none; cursor:crosshair; user-select:none; }
+    .floor-annotation-layer { position:absolute; inset:0; pointer-events:none; }
+    .floor-annotation-box { position:absolute; box-sizing:border-box; border:2px solid #d97706; background:rgba(255,196,0,.28); }
+    .floor-annotation-box span { position:absolute; left:0; top:0; color:#633800; background:#fff3b0; font-size:11px; font-weight:700; max-width:100%; overflow:hidden; white-space:nowrap; }
   </style>
   <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=8bd8d20b20b6e21a2865e280d779164e"></script>
   <link rel="stylesheet" href="market.css">
@@ -2778,5 +2787,6 @@
     loadFloorHistory();
     if (location.hash === '#market') switchTab('market');
   </script>
+  <script src="floor-annotations.js"></script>
 </body>
 </html>

@@ -1,7 +1,182 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-06T08:43:53.736Z",
+  "lastUpdated": "2026-12-06T12:28:13.042Z",
   "events": [
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "4F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "3F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "2F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "B1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "2F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "8F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "4F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "3F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "5F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "2F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "2F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "하남",
+      "storeId": "신세계-SC00012",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "8F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "6F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "4F"
+    },
+    {
+      "detectedAt": "2026-12-06T12:28:13.042Z",
+      "type": "브랜드 삭제",
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "brand": "이스트로그(프레이트)",
+      "floors": [
+        "2F"
+      ],
+      "before": [
+        "2F"
+      ],
+      "after": []
+    },
     {
       "detectedAt": "2026-12-06T08:43:53.736Z",
       "type": "도면 변경",
@@ -3861,174 +4036,6 @@
       "store": "잠실점",
       "storeId": "롯데-0002",
       "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "평촌점",
-      "storeId": "롯데-0341",
-      "floor": "04F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "목동",
-      "storeId": "현대-B00142000",
-      "floor": "B1"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "미아",
-      "storeId": "현대-B00141000",
-      "floor": "1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "본점",
-      "storeId": "현대-B00121000",
-      "floor": "3F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "여의도",
-      "storeId": "현대-B00140000",
-      "floor": "4F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "9F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "3F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "B1"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "WEST 9F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "WEST 3F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "중동",
-      "storeId": "현대-B00143000",
-      "floor": "WEST B1"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "천호",
-      "storeId": "현대-B00126000",
-      "floor": "1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "충청",
-      "storeId": "현대-B00147000",
-      "floor": "6F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "킨텍스",
-      "storeId": "현대-B00145000",
-      "floor": "6F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "킨텍스",
-      "storeId": "현대-B00145000",
-      "floor": "B1"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "대구",
-      "storeId": "현대-B00146000",
-      "floor": "1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "강남",
-      "storeId": "신세계-SC00002",
-      "floor": "5F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "강남",
-      "storeId": "신세계-SC00002",
-      "floor": "4F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "강남",
-      "storeId": "신세계-SC00002",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "광주",
-      "storeId": "신세계-SC00006",
-      "floor": "2F"
     }
   ],
   "current": {
@@ -8972,9 +8979,9 @@
       "storeId": "신세계-SC00002",
       "floor": "4F",
       "label": "4F 해외 컨템포러리/슈즈 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/AyQtVlPkWMbm.png",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/01/cjBA2sVFqGTr.png",
       "brands": [],
-      "signature": "7efc794718e3b22a6e8c9b516a0650616a1c314bc12d433850a47c2a0522da02"
+      "signature": "25a5f0920f69fbd837f29983619535d22149b8ac93126d537ad850a55b2093b2"
     },
     "신세계-SC00002|3F|3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도": {
       "company": "신세계",
@@ -8982,9 +8989,9 @@
       "storeId": "신세계-SC00002",
       "floor": "3F",
       "label": "3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/26/XgByI9HjyXqX.png",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/8GZEt98Wrw1Q.png",
       "brands": [],
-      "signature": "c2ab86ff594b2654f080a425c9a1d8dd5d08d57f6c04a7fb9da81665b0215d0f"
+      "signature": "2ba4ce423f6c20b41f5eb263101a06fae9269f12c345fe7f5484b608a06f37e0"
     },
     "신세계-SC00002|2F|2F 해외유명브랜드 안내도": {
       "company": "신세계",
@@ -8992,9 +8999,9 @@
       "storeId": "신세계-SC00002",
       "floor": "2F",
       "label": "2F 해외유명브랜드 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/16/1esU4Yqhl5TX.png",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/71jjh2Df6dB9.png",
       "brands": [],
-      "signature": "a271d8253ad0cae201174acbc17441917bf609e823d9f883766494eb32bb67c1"
+      "signature": "e6dcb94ccd4dff021988539c3303fa1e5415849367e37a87fb395db870b1928c"
     },
     "신세계-SC00002|1F|1M 액세서리/여행/F&B  안내도": {
       "company": "신세계",
@@ -9002,9 +9009,9 @@
       "storeId": "신세계-SC00002",
       "floor": "1F",
       "label": "1M 액세서리/여행/F&B  안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/07/23/yE3UuO1otYr8.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/04/7ERxN1ULhf15.png",
       "brands": [],
-      "signature": "9e06635abb5070bda03833a6c1eb5516b04f2767e01a5b50d002a259ce74c71c"
+      "signature": "27c7bb3cefa75f62e1b75b3c8fdc498fda11a5f80864933064575166606c2afd"
     },
     "신세계-SC00002|1F|1F 화장품/해외유명브랜드/잡화  안내도": {
       "company": "신세계",
@@ -9012,9 +9019,9 @@
       "storeId": "신세계-SC00002",
       "floor": "1F",
       "label": "1F 화장품/해외유명브랜드/잡화  안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/06/DWUvdakUS5Xd.png",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/9FpT8dkycVeB.png",
       "brands": [],
-      "signature": "e8853f75d242067edc0a0f1603428e4f6b846af013ee47d95d6cb3c35c3535f5"
+      "signature": "7e1660aaa414d60eb1c1518028949eed4d86619b98528d20cbcdca784e76079e"
     },
     "신세계-SC00002|B1F|B1 신세계 마켓 안내도": {
       "company": "신세계",
@@ -9022,9 +9029,9 @@
       "storeId": "신세계-SC00002",
       "floor": "B1F",
       "label": "B1 신세계 마켓 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/GnV7UuBEdq7K.png",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/9JFWQJUeOOSe.png",
       "brands": [],
-      "signature": "c8e3a1758971872877880b53154033fd54df6821a99b676c20a5a9b4ca2572d8"
+      "signature": "cf7ea4488a075bddf7dbb0d3e8d409ded0d7a0f2b7a44684c8521397c0ce9fbf"
     },
     "신세계-SC00006|9F|9F VIP서비스시설 안내도": {
       "company": "신세계",
@@ -9189,9 +9196,9 @@
       "storeId": "신세계-SC00011",
       "floor": "2F",
       "label": "2F 여성/아동·유아/구두/라이프스타일 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/10/07/dOvbiNMB9Zex.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/03/VDarZc1GcHYY.jpg",
       "brands": [],
-      "signature": "5322c03a034113526a3e66bf69f76bb6772b517e3d51e20c5dc8e99598a87629"
+      "signature": "f27985aa7052c946f2d49341620c1c16f7afbb505eef3658c6a4065024b77e68"
     },
     "신세계-SC00011|1F|1F 화장품/패션잡화/해외유명브랜드/스위트·카페 안내도": {
       "company": "신세계",
@@ -9229,9 +9236,9 @@
       "storeId": "신세계-SC00013",
       "floor": "8F",
       "label": "8F 식당가(루앙스트리트)｜메가박스｜이케아 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/18/8F-20261118021309-20261118021314.png",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/01/8F-20261201100132-20261201100134.png",
       "brands": [],
-      "signature": "e8583e67396760749278b59376c6194ed4f05517c4b42c5891eac38e508815e5"
+      "signature": "8081ab7889e07cc92b71755cfa55da0fb67195535acf627ba23fb67244757f4f"
     },
     "신세계-SC00013|7F|7F 생활｜아동｜영캐주얼｜란제리｜슈즈｜핸드백 안내도": {
       "company": "신세계",
@@ -9289,7 +9296,7 @@
       "storeId": "신세계-SC00013",
       "floor": "2F",
       "label": "2F 남성 패션 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/02/2F-20261102101005-20261102101007.png",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/04/2F-20261204023938-20261204023941.png",
       "brands": [
         "띠어리맨",
         "맨온더분",
@@ -9304,14 +9311,13 @@
         "아페쎄맨",
         "알레그리",
         "이로맨",
-        "이스트로그(프레이트)",
         "준지",
         "질스튜어트뉴욕",
         "클럽모나코",
         "타임옴므",
         "CP컴퍼니"
       ],
-      "signature": "f1bc6be087d28956c413d51197add72c366e8ea5782303ba4b57f5f488055583"
+      "signature": "314eb750eedc281802d26a23fedf6a8f1872e18ae4786418fd46ac57f12279c7"
     },
     "신세계-SC00013|1F|1F 화장품｜액세서리｜럭셔리 워치 안내도": {
       "company": "신세계",
@@ -9319,9 +9325,9 @@
       "storeId": "신세계-SC00013",
       "floor": "1F",
       "label": "1F 화장품｜액세서리｜럭셔리 워치 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/10/08/1F-20261008014212-20261008014215.png",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-20261201100047-20261201100049.png",
       "brands": [],
-      "signature": "a90f4853f3d286c8ac305563dd349697539d299b4c24c5407c38387fac70110d"
+      "signature": "f0fc9816d02e9f19eba99f2f45fdebfbe3d7404f01eed92645bb0acde4e0feb2"
     },
     "신세계-SC00013|B1F|B1 스위트파크｜푸드마켓｜푸드플라자 안내도": {
       "company": "신세계",
@@ -9389,9 +9395,9 @@
       "storeId": "신세계-SC00060",
       "floor": "4F",
       "label": "4F 스포츠/아웃도어 ｜골프｜리틀신세계(아동/유아)｜란제리 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/DjeHQQKoSykj.png",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/04/4F_261203-20261204101553-20261204101600.png",
       "brands": [],
-      "signature": "36fa5954395087f50212c2d889ce3c68775739736f9111a914ebe93b5593ffbd"
+      "signature": "f35aaf8c11b9eb9baf1eeb3375a5cab265b94e2dbe6222a64b660b4d77da6622"
     },
     "신세계-SC00060|3F|3F 여성｜남성｜슈즈｜핸드백 안내도": {
       "company": "신세계",
@@ -9399,7 +9405,7 @@
       "storeId": "신세계-SC00060",
       "floor": "3F",
       "label": "3F 여성｜남성｜슈즈｜핸드백 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/vKTyWfJA9nGU.png",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/3F_261201-20261202095300-20261202095307.png",
       "brands": [
         "띠어리맨",
         "맨온더분",
@@ -9416,7 +9422,7 @@
         "CP컴퍼니",
         "DKNY맨"
       ],
-      "signature": "ef3155407d8ec4022005d42f90163b6ea64f776612978032db251c94e92c0d31"
+      "signature": "d06a1d6fea938a04a04f29d9527db355660eaeda4abba860eddbfcf646d8a015"
     },
     "신세계-SC00060|2F|2F 해외패션｜멘즈 럭셔리 안내도": {
       "company": "신세계",
@@ -9437,9 +9443,9 @@
       "storeId": "신세계-SC00060",
       "floor": "1F",
       "label": "1F 해외유명브랜드｜럭셔리워치&주얼리｜코스메틱｜액세서리 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/xGD13L7KVJtG.png",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/Bz8jNWlwFBoG.png",
       "brands": [],
-      "signature": "cb115b4883083d8a8cf55c74b32f05a978b1ec37465d8788f47c1c2757d1695a"
+      "signature": "23a68333f6058d050995335c765e7d9cf18620ef03f664e37140896bd6267626"
     },
     "신세계-SC00060|B1F|B1 푸드마켓｜푸드홀｜델리｜생활 안내도": {
       "company": "신세계",
@@ -9487,12 +9493,12 @@
       "storeId": "신세계-SC00005",
       "floor": "5F",
       "label": "5F 골프/남성 캐주얼/남성 컨템포러리/신세계아카데미 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/08/25/ZszJmhM0Rov1.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/03/G9iMNPjiFuLA.png",
       "brands": [
         "맨온더분",
         "바버"
       ],
-      "signature": "01458f0c2ecfd159b061587b41e3c31d570efb458d7068285a49b332c709eb8a"
+      "signature": "a1f0993158dc7faaa56b085a9cfdbe2a9a5192fc5758aa947619d0fd1d0f3af1"
     },
     "신세계-SC00005|4F|4F 여성 클래식/슈즈 안내도": {
       "company": "신세계",
@@ -9826,9 +9832,9 @@
       "storeId": "신세계-SC00008",
       "floor": "2F",
       "label": "2F 해외유명브랜드/럭셔리 워치 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/30/2F-261130-20261130102709-20261130102711.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/2F-261201-20261201095337-20261201095340.jpg",
       "brands": [],
-      "signature": "ee08e67ff3a0bd08ad96624f94e22892a654c15521f141a55fa223dd024d5c12"
+      "signature": "2895f6586cac6b9b08e77c1900544b92301ec3f76dbf84f223c1583a68329a76"
     },
     "신세계-SC00008|1F|1F 해외유명브랜드/화장품/스파랜드 안내도": {
       "company": "신세계",
@@ -9836,9 +9842,9 @@
       "storeId": "신세계-SC00008",
       "floor": "1F",
       "label": "1F 해외유명브랜드/화장품/스파랜드 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/01/1F-261001-20261001111738-20261001111739.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-261201-20261201095311-20261201095314.jpg",
       "brands": [],
-      "signature": "89603f78e3ffd149327acd88419ad8f03adcdcbe96510cab74b39eb77638059a"
+      "signature": "19cae8392e289c90f5e2d21deea5ac26ce2fa85f0bf7931a3e133a00f947ab7f"
     },
     "신세계-SC00008|B1F|B1 푸드마켓/패션잡화/핸드백/이벤트홀 안내도": {
       "company": "신세계",
@@ -9947,9 +9953,9 @@
       "storeId": "신세계-SC00010",
       "floor": "2F",
       "label": "2F 푸드홀/신세계 팩토리스토어 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/09/18/FN050sTWe6vC.png",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/01/1201_2f-20261201095421-20261201095424.png",
       "brands": [],
-      "signature": "28cf5b8b78daba9233d91474ca57b4e83fe198e3ad7d5fe29e859f94e1297815"
+      "signature": "7288609df4dd72e8b1242b7add5af21ff76660e13764901214e2399ac84d5fb8"
     },
     "신세계-SC00010|1F|1F 영풍문고 안내도": {
       "company": "신세계",
@@ -10204,9 +10210,9 @@
       "storeId": "신세계-SC00012",
       "floor": "1F",
       "label": "1F 여성패션 I 여성캐주얼 I 아동·유아 (리틀신세계) 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/11/12/qZk7AqNAFA0Z.png",
+      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/04/JasJWMnRoYsr.png",
       "brands": [],
-      "signature": "5604f90e5f236b6c85874e22dc124bcf3a05c2d1f7a6743b086c03665228166c"
+      "signature": "cd1b27a4bf0b4c430659475fab458e337b99c1d9b884664421f0240e33a9a498"
     },
     "신세계-SC00012|B1F|B1  푸드홀·식당가 (고메가든) I 생활 안내도": {
       "company": "신세계",
@@ -10244,9 +10250,9 @@
       "storeId": "신세계-SC00007",
       "floor": "8F",
       "label": "8F 아동 · 골프 · 아카데미 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/10/26/oZI3H5AKiZAZ.png",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/04/8F_261204(261205)-20261204051158-20261204051205.png",
       "brands": [],
-      "signature": "2c7c30f85afb4b02ea0e9a09f204d68b13e7f7c62bc5b4ddc6349a1861de1e6f"
+      "signature": "8603f11134b78aaadd5a2e60521a74d8fde41ca169446ebfa0f0200431e83745"
     },
     "신세계-SC00007|7F|7F 전문식당가 · 고객서비스센터 안내도": {
       "company": "신세계",
@@ -10264,9 +10270,9 @@
       "storeId": "신세계-SC00007",
       "floor": "6F",
       "label": "6F 생활 <------> 스포츠 [주차동8F] 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/11/18/6F_261118-20261118013620-20261118013807.png",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/6F_261201-20261201100055-20261201100058.png",
       "brands": [],
-      "signature": "eda8b2807ee759588d171866828be96401f89accae6cebcd47fe418e7fe1532b"
+      "signature": "9b8d8ac18794fecdca78dddce2c1718bf4c3b52a1274321a5afe1456d17744ab"
     },
     "신세계-SC00007|5F|5F 남성패션 안내도": {
       "company": "신세계",
@@ -10305,9 +10311,9 @@
       "storeId": "신세계-SC00007",
       "floor": "4F",
       "label": "4F 스트리트패션 · 스포츠 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/10/30/4F_261028(261030)-20261030101803-20261030101807.png",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/4F_261201-20261201100029-20261201100032.png",
       "brands": [],
-      "signature": "f3701b1ca089230d9c5374a264ceea61b20325703c62e05141d99da0763c2ea4"
+      "signature": "b090131ed61b88addef501176b2b43b57c27769632d9ff6baacde1ce3e0286d3"
     },
     "신세계-SC00007|3F|3F 여성 캐주얼 · 슈즈 · 핸드백 · 란제리 안내도": {
       "company": "신세계",
