@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T03:44:42.255Z",
+  "lastUpdated": "2026-12-07T04:05:43.913Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -25,7 +25,7 @@
         "띠어리 옴믴 패션",
         "Theory 남성 패션"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -143,7 +143,7 @@
       "queries": [
         "톰그레이하운드 패션"
       ],
-      "candidates": 1,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 7,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 4,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,14 @@
   ],
   "industry": [
     {
+      "title": "[똑똑한쇼핑] 롯데마트, 신세계몰, G마켓, 11번가, 에이블리, 지그재그,...",
+      "link": "https://www.ekn.kr/web/view.php?key=20261207026309499",
+      "source": "ekn.kr",
+      "pubDate": "2026-12-07T01:00:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "\"일상과 특별함의 경계를 허물다\"... 올 겨울 패션 키워드는 '취향' [최...",
       "link": "https://www.meconomynews.com/news/articleView.html?idxno=204549",
       "source": "meconomynews.com",
@@ -546,14 +554,6 @@
       "pubDate": "2026-11-30T02:09:10.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "미스토홀딩스, 강남으로 본사 이전…아쿠쉬네트코리아도 한 지붕",
-      "link": "https://www.kukinews.com/article/view/kuk202611300059",
-      "source": "kukinews.com",
-      "pubDate": "2026-11-30T01:48:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
@@ -577,14 +577,6 @@
         "events": [
           "리뉴얼·확장"
         ]
-      },
-      {
-        "title": "진짜 문제는 옷이 아니다…ABC로 풀어본 '영포티 논쟁' [더 라이프이스...",
-        "link": "https://www.hankyung.com/article/202611096066Q",
-        "source": "hankyung.com",
-        "pubDate": "2026-11-23T02:19:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "솔리드옴므": [],
@@ -601,10 +593,28 @@
     ],
     "준지": [
       {
-        "title": "안효섭, ‘AAA 2026’ 베스트 아티스트상 수상…드라마·음악·애니메이...",
-        "link": "https://sports.donga.com/ent/article/all/20261206/135148747/1",
-        "source": "sports.donga.com",
-        "pubDate": "2026-12-06T00:32:00.000Z",
+        "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
+        "link": "https://www.fashionbiz.co.kr/article/231581",
+        "source": "fashionbiz.co.kr",
+        "pubDate": "2026-12-07T00:28:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "[현장 인터뷰] '스타일 워즈' PD \"패션에 정답 없어, 시청자도 5번째 심...",
+        "link": "https://www.newspim.com/news/view/20261204000743",
+        "source": "newspim.com",
+        "pubDate": "2026-12-06T20:10:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "안효섭, 'AAA 2026' 베스트 아티스트상 수상",
+        "link": "http://enews.imbc.com/News/RetrieveNewsInfo/527231",
+        "source": "enews.imbc.com",
+        "pubDate": "2026-12-06T07:30:00.000Z",
         "sentiment": "positive",
         "events": []
       },
@@ -652,22 +662,6 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "‘스타일 워즈’ 혜리, 안티남친룩에 “너무 좋아요”…세미파이널 심...",
-        "link": "https://www.wikitree.co.kr/articles/1180097",
-        "source": "wikitree.co.kr",
-        "pubDate": "2026-12-03T04:58:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "안효섭, 1%대 자체 최저 시청률로 종영 후에도 경사 터졌다…\"굉장히 영...",
-        "link": "https://www.tenasia.co.kr/article/2026120235374",
-        "source": "tenasia.co.kr",
-        "pubDate": "2026-12-02T21:30:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "송지오옴므": [],
@@ -693,6 +687,16 @@
         ]
       },
       {
+        "title": "40대는 젊은척 하지 마라?…“후드티에 아이폰도, 성수동도 금지”",
+        "link": "https://www.etnews.com/20261130000332",
+        "source": "etnews.com",
+        "pubDate": "2026-11-30T05:13:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
         "title": "\"40대 되면 후드티도 압수?\"…'영포티 금지 목록' 대체 뭐길래",
         "link": "http://www.yonhapnewstv.co.kr/news/AKR20261130114903VMu",
         "source": "yonhapnewstv.co.kr",
@@ -701,14 +705,6 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "\"40대는 후드티·아이폰·성수동 금지\"…'영포티' 조롱 확산",
-        "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090062.html",
-        "source": "news.tvchosun.com",
-        "pubDate": "2026-11-29T22:31:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "CP컴퍼니": [
@@ -795,6 +791,26 @@
     ],
     "톰그레이하운드맨": [
       {
+        "title": "'지드래곤 운동화' 국내 상륙…한섬, 미하라 야스히로 독점 계약",
+        "link": "http://www.inews24.com/view/2034574",
+        "source": "inews24.com",
+        "pubDate": "2026-12-07T03:25:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "편집숍 매출 1위 찍고 매장 연다…한섬, ‘메종 미하라 야스히로’ 계약...",
+        "link": "https://www.ddaily.co.kr/page/view/2026120710060770121",
+        "source": "ddaily.co.kr",
+        "pubDate": "2026-12-07T02:23:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "[인물+] 한섬 유태영의 투트랙 전략 'K패션과 유망 포트폴리오 발굴'",
         "link": "https://www.econovill.com/news/articleView.html?idxno=758226",
         "source": "econovill.com",
@@ -819,6 +835,16 @@
       }
     ],
     "바버": [
+      {
+        "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OX3VmcFNjQ2N5Mk1uQW84RzV6T1VPcmtuS3hncGZzUkh4eF9nWWZJYlBMYXFiNjYyRmhtWmJHSHVIY3UxSF9ybnlXbjF0eGppVTZ2QXQtbGhOQ0Yz?oc=5",
+        "source": "부산파이낸셜뉴스",
+        "pubDate": "2026-12-06T09:37:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
       {
         "title": "LF 바버, '월레스와 그로밋'과 크리",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tcVVVQ2RlMHpNbTBkVTZJTTNrZktZUWJhVG80RldWZHpjYjFqZnpHOGR3ZzZyUFpmVDFDLWp5Q1d1dUo0LWVQY2R2QUJNY2ZsSkoxa2NVMWtRMk5TNUt0TDk3NWhCOTN1?oc=5",
@@ -884,14 +910,6 @@
     ],
     "산드로옴므": [],
     "알레그리": [
-      {
-        "title": "롱고: 무사, 알레그리 체제 밀란에서 핵심 선수로 자리매김",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZaHh2U2dmYmpPQm1VSFJOMkdfSy1HX19GcWtianVHMERzN2c1dGZabXZvOWt6bTdsYUYyRkhGSTJqZzJvYkdSNmxROFh4VVlhZTNyejBVd2lYekNGYlo0?oc=5",
-        "source": "AllFootball",
-        "pubDate": "2026-11-30T23:54:31.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
       {
         "title": "외국인 매출 44% 뛴 LF, 글로벌 통신망 타고 K패션 고객 넓힌다",
         "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215035",
@@ -1070,9 +1088,9 @@
     "POTTERY": [
       {
         "title": "포터리, 11월 누계 매출 30% 신장",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VYmZFT2J5ZFZ6TGxIakZoSHJZTjlKNHRvVVdBVkpsZGlQMXY4UWJSVFQyMW9MTFd3ZUNBSWRNRTFla0UzaC1JZ2x5RnE2Ynp4X2xfTkxxQWJxcUtydEhGZWxHTldnYS1kMmJ4UHh0UTVKYVU?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCVHROUm83REItTVBmMjJrY2ljR0p6a2l4dkhremtyNFFPeGhKZmhZd09fRnJCcDBTNDFJcC1JTTlCNVkwcDF4cmc4ekFtTV9QRTFSUG9iR2dQcEt2aGdUY282QzVDTVc0b0pEUnk1ZHlXbVprOUE?oc=5",
         "source": "어패럴뉴스",
-        "pubDate": "2026-12-03T03:03:22.000Z",
+        "pubDate": "2026-12-02T15:00:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1105,17 +1123,6 @@
         "pubDate": "2026-11-27T08:34:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "포스트 아카이브 팩션(PAF), 26 FW 컬렉션 드롭과 함께 서울 한남 플래그십 스토어 오픈",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemJRai1PVU9Jb3hveGJoSkxBcUNXcE1fazNVSk4yLWlUVjRJblA1SXRwUmVpVWdoS0o4Sm14Qld4Z25tQzN5ZlFfWWs3Q1piRDh0eTdjZEtrVkpCdXRkVFBjUGZnMzdFM3dWWDd3M0pRVDNIQjRUNHNtRFA4bV9QYkNyeE9ON1Q0dVBzak5LMUV5YnJ2am5LSTctYk9zRGRYRmZHNTlMNHhoV3M?oc=5",
-        "source": "Hypebeast.KR",
-        "pubDate": "2026-11-22T08:00:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업",
-          "협업·신제품"
-        ]
       }
     ],
     "TEN-C": [],
