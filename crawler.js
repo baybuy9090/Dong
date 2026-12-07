@@ -6,6 +6,9 @@
 
 const fs = require('fs');
 const path = require('path');
+const { execFile } = require('node:child_process');
+const { promisify } = require('node:util');
+const execFileAsync = promisify(execFile);
 const CONFIG = require('./config');
 const { writeMonthlyArchive, isReliable, previousMonthKey } = require('./monthly-archive');
 
@@ -201,11 +204,36 @@ async function fetchWithRetry(url, maxRetries) {
       return res;
     } catch (e) {
       lastError = e;
-      console.log(`  재시도 ${attempt}/${maxRetries} (${url}): ${e.message}`);
+      console.log(`  재시도 ${attempt}/${maxRetries} (${url}): ${requestError(e)}`);
       if (attempt < maxRetries) await sleep(1500 * attempt);
     }
   }
-  throw lastError;
+  throw new Error(requestError(lastError), { cause: lastError });
+}
+
+function requestError(error) {
+  return [error.message, error.cause?.code, error.cause?.message].filter(Boolean).join(' · ');
+}
+
+async function fetchShinsegaeText(url, request = fetchWithRetry, run = execFileAsync) {
+  try {
+    const response = await request(url, 3);
+    return await response.text();
+  } catch (error) {
+    console.log(`  신세계 IPv4 대체 요청: ${requestError(error)}`);
+    try {
+      const { stdout } = await run('curl', [
+        '--ipv4', '--fail', '--silent', '--show-error', '--location',
+        '--proto', '=https', '--proto-redir', '=https',
+        '--connect-timeout', '15', '--max-time', '45', '--retry', '2', '--retry-delay', '2',
+        '--user-agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36', url,
+      ], { timeout: 150000, maxBuffer: 32 * 1024 * 1024 });
+      if (!stdout.includes('arrFloor')) throw new Error('층별 브랜드 데이터 없는 응답');
+      return stdout;
+    } catch (fallbackError) {
+      throw new Error(`신세계 요청 실패: ${requestError(error)} / IPv4 대체 요청 실패: ${requestError(fallbackError)}`);
+    }
+  }
 }
 
 async function fetchLotteBrands(cstrCd, storeName) {
@@ -274,8 +302,7 @@ async function fetchHyundaiBrands(storeName, branchCd) {
 
 async function fetchShinsegaeBrands(storeCd) {
   const url = `https://www.shinsegae.com/store/floor.do?storeCd=${storeCd}`;
-  const res = await fetchWithRetry(url, 3);
-  const text = await res.text();
+  const text = await fetchShinsegaeText(url);
   return { found: matchBrands(text), successfulPages: 1, failedPages: 0, expectedPages: 1 };
 }
 
@@ -575,4 +602,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { BRAND_PATTERNS, matchBrands, parsePotteryStores, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };
+module.exports = { BRAND_PATTERNS, fetchShinsegaeText, requestError, matchBrands, parsePotteryStores, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };
