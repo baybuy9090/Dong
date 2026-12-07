@@ -636,9 +636,18 @@ function detectFloorChanges(previous, current, detectedAt = new Date().toISOStri
 }
 
 async function main() {
+  const companyIndex = process.argv.indexOf('--company');
+  const selectedCompany = companyIndex >= 0 ? process.argv[companyIndex + 1] : null;
+  if (companyIndex >= 0 && !['롯데', '현대', '신세계'].includes(selectedCompany)) throw new Error('--company는 롯데, 현대, 신세계 중 하나여야 합니다');
   const data = {};
   let previous = {};
-  try { previous = JSON.parse(fs.readFileSync(path.join(__dirname, 'floor-images.json'), 'utf8')).data || {}; } catch (e) { previous = {}; }
+  let previousDiagnostics = [];
+  try {
+    const payload = JSON.parse(fs.readFileSync(path.join(__dirname, 'floor-images.json'), 'utf8'));
+    previous = payload.data || {};
+    previousDiagnostics = payload.diagnostics || [];
+  } catch (e) { previous = {}; }
+  if (selectedCompany) Object.assign(data, previous);
   let previousHistory = {};
   try { previousHistory = JSON.parse(fs.readFileSync(path.join(__dirname, 'floor-history.json'), 'utf8')); } catch (e) { previousHistory = {}; }
   let currentRows = [];
@@ -647,10 +656,11 @@ async function main() {
     currentRows = currentPayload.data || currentPayload;
   } catch (e) { currentRows = []; }
   const activeBrandMap = activeBrandsByStore(currentRows);
-  const diagnostics = [];
+  const diagnostics = selectedCompany ? previousDiagnostics.filter(item => !item.storeId.startsWith(`${selectedCompany}-`)) : [];
   const highlighter = require('./shinsegae-highlights').createHighlighter(__dirname);
 
   for (const [store, code] of Object.entries(SHINSEGAE_STORES)) {
+    if (selectedCompany && selectedCompany !== '신세계') continue;
     process.stdout.write(`수집 중: 신세계 ${store} ... `);
     try {
       const storeConfig = CONFIG.getStore('신세계', store);
@@ -670,6 +680,7 @@ async function main() {
   await highlighter.close();
 
   for (const [store, code] of Object.entries(LOTTE_STORES)) {
+    if (selectedCompany && selectedCompany !== '롯데') continue;
     process.stdout.write(`수집 중: 롯데 ${store} ... `);
     try {
       const storeConfig = CONFIG.getStore('롯데', store);
@@ -688,6 +699,7 @@ async function main() {
   }
 
   for (const [store, code] of Object.entries(HYUNDAI_STORES)) {
+    if (selectedCompany && selectedCompany !== '현대') continue;
     process.stdout.write(`수집 중: 현대 ${store} ... `);
     try {
       const storeConfig = CONFIG.getStore('현대', store);

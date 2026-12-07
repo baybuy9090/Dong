@@ -1,7 +1,23 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-07T09:41:55.301Z",
+  "lastUpdated": "2026-12-07T12:55:19.408Z",
   "events": [
+    {
+      "detectedAt": "2026-12-07T12:55:19.408Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "8F"
+    },
+    {
+      "detectedAt": "2026-12-07T12:55:19.408Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "8F"
+    },
     {
       "detectedAt": "2026-12-07T09:41:55.301Z",
       "type": "도면 변경",
@@ -4020,22 +4036,6 @@
       "store": "본점",
       "storeId": "롯데-0001",
       "floor": "09F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "본점",
-      "storeId": "롯데-0001",
-      "floor": "07F"
-    },
-    {
-      "detectedAt": "2026-11-10T08:09:47.696Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "부산본점",
-      "storeId": "롯데-0005",
-      "floor": "08F"
     }
   ],
   "current": {
@@ -10070,9 +10070,9 @@
       "storeId": "신세계-SC00003",
       "floor": "8F",
       "label": "8F 아동 l 유아 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/07/31/Q09gCfYueXCg.png",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/12/07/fXlZSACVxA5P.png",
       "brands": [],
-      "signature": "ba273bf7fc7c8bf140c1d77bc70eeb8d8577495239de174f51d4648d0563f08b"
+      "signature": "78a484bac8535ca063a93a0a73980f15ed3b98059f7c37a9b66fa19aabbba1c4"
     },
     "신세계-SC00003|7F|7F 골프 l 아웃도어 안내도": {
       "company": "신세계",
@@ -10250,9 +10250,9 @@
       "storeId": "신세계-SC00007",
       "floor": "8F",
       "label": "8F 아동 · 골프 · 아카데미 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/04/8F_261204(261205)-20261204051158-20261204051205.png",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/07/8F_261204(261205)-20261207101852-20261207101856.png",
       "brands": [],
-      "signature": "8603f11134b78aaadd5a2e60521a74d8fde41ca169446ebfa0f0200431e83745"
+      "signature": "666d40175a5477e79a801e67529607e27101933520907663d19a8b63315a9f92"
     },
     "신세계-SC00007|7F|7F 전문식당가 · 고객서비스센터 안내도": {
       "company": "신세계",

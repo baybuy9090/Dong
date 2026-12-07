@@ -1,97 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T09:41:55.301Z",
+  "lastUpdated": "2026-12-07T12:55:19.408Z",
   "diagnostics": [
-    {
-      "storeId": "신세계-SC00002",
-      "store": "강남",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00006",
-      "store": "광주",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00011",
-      "store": "김해",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 6
-    },
-    {
-      "storeId": "신세계-SC00013",
-      "store": "대구",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00060",
-      "store": "대전",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00005",
-      "store": "마산",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00001",
-      "store": "본점",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 15
-    },
-    {
-      "storeId": "신세계-SC00008",
-      "store": "센텀",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00010",
-      "store": "의정부",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00009",
-      "store": "천안아산",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 7
-    },
-    {
-      "storeId": "신세계-SC00003",
-      "store": "타임스퀘어",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 12
-    },
-    {
-      "storeId": "신세계-SC00012",
-      "store": "하남",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 4
-    },
-    {
-      "storeId": "신세계-SC00007",
-      "store": "경기",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 12
-    },
     {
       "storeId": "롯데-0013",
       "store": "강남점",
@@ -318,6 +227,84 @@
       "status": "ok",
       "floors": 15,
       "format": "svg"
+    },
+    {
+      "storeId": "신세계-SC00002",
+      "store": "강남",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00006",
+      "store": "광주",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00011",
+      "store": "김해",
+      "status": "ok",
+      "floors": 6
+    },
+    {
+      "storeId": "신세계-SC00013",
+      "store": "대구",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00060",
+      "store": "대전",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00005",
+      "store": "마산",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00001",
+      "store": "본점",
+      "status": "ok",
+      "floors": 15
+    },
+    {
+      "storeId": "신세계-SC00008",
+      "store": "센텀",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00010",
+      "store": "의정부",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00009",
+      "store": "천안아산",
+      "status": "ok",
+      "floors": 7
+    },
+    {
+      "storeId": "신세계-SC00003",
+      "store": "타임스퀘어",
+      "status": "ok",
+      "floors": 12
+    },
+    {
+      "storeId": "신세계-SC00012",
+      "store": "하남",
+      "status": "ok",
+      "floors": 4
+    },
+    {
+      "storeId": "신세계-SC00007",
+      "store": "경기",
+      "status": "ok",
+      "floors": 12
     }
   ],
   "data": {
@@ -348,6 +335,7 @@
           "에잇디비젼",
           "POTTERY"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00002/bb9cc2b7f81003f83657-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -376,8 +364,7 @@
               "confidence": 93
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00002/bb9cc2b7f81003f83657-managed.svg"
+        }
       },
       {
         "floor": "7F",
@@ -408,6 +395,7 @@
           "DKNY맨",
           "PAF"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00002/c89252f8fb87d19ecad6-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -578,8 +566,7 @@
               "confidence": 96
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00002/c89252f8fb87d19ecad6-managed.svg"
+        }
       },
       {
         "floor": "6F",
@@ -588,6 +575,7 @@
         "brands": [
           "우영미"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00002/804733b367540624a6c7-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -607,8 +595,7 @@
               "confidence": 93
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00002/804733b367540624a6c7-managed.svg"
+        }
       },
       {
         "floor": "5F",
@@ -684,6 +671,7 @@
           "CP컴퍼니",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00006/03b8f954846eaa68221f-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -802,8 +790,7 @@
               "confidence": 81
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00006/03b8f954846eaa68221f-managed.svg"
+        }
       },
       {
         "floor": "6F",
@@ -976,6 +963,7 @@
           "타임옴므",
           "CP컴퍼니"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00013/806cc0b572b4e48a6921-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1109,8 +1097,7 @@
               "confidence": 96
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00013/806cc0b572b4e48a6921-managed.svg"
+        }
       },
       {
         "floor": "1F",
@@ -1182,6 +1169,7 @@
           "CP컴퍼니",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00060/fdaed23c369713f974b9-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1279,8 +1267,7 @@
               "confidence": 95
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00060/fdaed23c369713f974b9-managed.svg"
+        }
       },
       {
         "floor": "2F",
@@ -1290,6 +1277,7 @@
           "스톤아일랜드",
           "우영미"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00060/ee3ea285a409828bf248-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1318,8 +1306,7 @@
               "confidence": 96
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00060/ee3ea285a409828bf248-managed.svg"
+        }
       },
       {
         "floor": "1F",
@@ -1361,6 +1348,7 @@
           "맨온더분",
           "바버"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00005/a9bac24df968e8a492fe-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1389,8 +1377,7 @@
               "confidence": 93
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00005/a9bac24df968e8a492fe-managed.svg"
+        }
       },
       {
         "floor": "4F",
@@ -1480,6 +1467,7 @@
           "스톤아일랜드",
           "우영미"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00001/891f81aaec0650677f64-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1508,8 +1496,7 @@
               "confidence": 93
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00001/891f81aaec0650677f64-managed.svg"
+        }
       },
       {
         "floor": "5F",
@@ -1527,6 +1514,7 @@
           "준지",
           "타임옴므"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00001/ac95d4df6dffdc9e6523-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1627,8 +1615,7 @@
               "confidence": 88
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00001/ac95d4df6dffdc9e6523-managed.svg"
+        }
       },
       {
         "floor": "4F",
@@ -1725,6 +1712,7 @@
           "CP컴퍼니",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00008/5d221be6a10ecaecc05f-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1853,8 +1841,7 @@
               "confidence": 94
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00008/5d221be6a10ecaecc05f-managed.svg"
+        }
       },
       {
         "floor": "4F",
@@ -1931,6 +1918,7 @@
           "타임옴므",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00010/e8065d37ea93241b89f4-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -1988,8 +1976,7 @@
               "confidence": 91
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00010/e8065d37ea93241b89f4-managed.svg"
+        }
       },
       {
         "floor": "6F",
@@ -2016,6 +2003,7 @@
         "brands": [
           "스톤아일랜드"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00010/6ad1adc77f5beb607ab6-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -2035,8 +2023,7 @@
               "confidence": 96
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00010/6ad1adc77f5beb607ab6-managed.svg"
+        }
       },
       {
         "floor": "2F",
@@ -2082,6 +2069,7 @@
           "클럽모나코",
           "타임옴므"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00009/1be5a159dbb673f09a6c-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -2131,8 +2119,7 @@
               "confidence": 94
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00009/1be5a159dbb673f09a6c-managed.svg"
+        }
       },
       {
         "floor": "2F",
@@ -2169,7 +2156,7 @@
       {
         "floor": "8F",
         "label": "8F 아동 l 유아 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/07/31/Q09gCfYueXCg.png",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/12/07/fXlZSACVxA5P.png",
         "brands": []
       },
       {
@@ -2201,6 +2188,7 @@
           "CP컴퍼니",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00003/63f6ecfc4d4df107ecc5-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -2295,8 +2283,7 @@
               "confidence": 82
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00003/63f6ecfc4d4df107ecc5-managed.svg"
+        }
       },
       {
         "floor": "4F",
@@ -2349,6 +2336,7 @@
           "준지",
           "클럽모나코"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00012/24acebe487b3fa74f710-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -2415,8 +2403,7 @@
               "confidence": 95
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00012/24acebe487b3fa74f710-managed.svg"
+        }
       },
       {
         "floor": "2F",
@@ -2453,7 +2440,7 @@
       {
         "floor": "8F",
         "label": "8F 아동 · 골프 · 아카데미 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/04/8F_261204(261205)-20261204051158-20261204051205.png",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/07/8F_261204(261205)-20261207101852-20261207101856.png",
         "brands": []
       },
       {
@@ -2494,6 +2481,7 @@
           "CP컴퍼니",
           "DKNY맨"
         ],
+        "highlightUrl": "floor-maps/shinsegae/SC00007/ca05c238632f46354703-managed.svg",
         "autoHighlight": {
           "status": "ok",
           "version": 2,
@@ -2621,8 +2609,7 @@
               "confidence": 96
             }
           ]
-        },
-        "highlightUrl": "floor-maps/shinsegae/SC00007/ca05c238632f46354703-managed.svg"
+        }
       },
       {
         "floor": "4F",
