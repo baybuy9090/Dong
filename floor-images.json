@@ -1,6 +1,97 @@
 {
-  "lastUpdated": "2026-12-07T12:55:19.408Z",
+  "lastUpdated": "2026-12-08T11:49:14.298Z",
   "diagnostics": [
+    {
+      "storeId": "신세계-SC00002",
+      "store": "강남",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00006",
+      "store": "광주",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00011",
+      "store": "김해",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 6
+    },
+    {
+      "storeId": "신세계-SC00013",
+      "store": "대구",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00060",
+      "store": "대전",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00005",
+      "store": "마산",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00001",
+      "store": "본점",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 15
+    },
+    {
+      "storeId": "신세계-SC00008",
+      "store": "센텀",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00010",
+      "store": "의정부",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00009",
+      "store": "천안아산",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 7
+    },
+    {
+      "storeId": "신세계-SC00003",
+      "store": "타임스퀘어",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 12
+    },
+    {
+      "storeId": "신세계-SC00012",
+      "store": "하남",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 4
+    },
+    {
+      "storeId": "신세계-SC00007",
+      "store": "경기",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 12
+    },
     {
       "storeId": "롯데-0013",
       "store": "강남점",
@@ -144,8 +235,7 @@
     {
       "storeId": "현대-B00122000",
       "store": "무역센터",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 15,
       "format": "svg"
     },
@@ -159,8 +249,7 @@
     {
       "storeId": "현대-B00121000",
       "store": "본점",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 10,
       "format": "svg"
     },
@@ -188,8 +277,7 @@
     {
       "storeId": "현대-B00143000",
       "store": "중동",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 32,
       "format": "svg"
     },
@@ -227,84 +315,6 @@
       "status": "ok",
       "floors": 15,
       "format": "svg"
-    },
-    {
-      "storeId": "신세계-SC00002",
-      "store": "강남",
-      "status": "ok",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00006",
-      "store": "광주",
-      "status": "ok",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00011",
-      "store": "김해",
-      "status": "ok",
-      "floors": 6
-    },
-    {
-      "storeId": "신세계-SC00013",
-      "store": "대구",
-      "status": "ok",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00060",
-      "store": "대전",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00005",
-      "store": "마산",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00001",
-      "store": "본점",
-      "status": "ok",
-      "floors": 15
-    },
-    {
-      "storeId": "신세계-SC00008",
-      "store": "센텀",
-      "status": "ok",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00010",
-      "store": "의정부",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00009",
-      "store": "천안아산",
-      "status": "ok",
-      "floors": 7
-    },
-    {
-      "storeId": "신세계-SC00003",
-      "store": "타임스퀘어",
-      "status": "ok",
-      "floors": 12
-    },
-    {
-      "storeId": "신세계-SC00012",
-      "store": "하남",
-      "status": "ok",
-      "floors": 4
-    },
-    {
-      "storeId": "신세계-SC00007",
-      "store": "경기",
-      "status": "ok",
-      "floors": 12
     }
   ],
   "data": {
@@ -2707,7 +2717,7 @@
         "url": "floor-maps/lotte/0013/03F.svg",
         "highlightUrl": "floor-maps/lotte/0013/03F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e007fa2b-6558-4534-a147-6628496a6af6/1796621237346b2myE.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/e007fa2b-6558-4534-a147-6628496a6af6/1796722010472KY5JF.svg",
         "brands": []
       },
       {
@@ -2790,7 +2800,7 @@
         "url": "floor-maps/lotte/0333/08F.svg",
         "highlightUrl": "floor-maps/lotte/0333/08F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/351320c2-d0a6-4181-a73a-b8eb208d8255/1796292596677Obc8c.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/351320c2-d0a6-4181-a73a-b8eb208d8255/1796712041890zCBW0.svg",
         "brands": []
       },
       {
@@ -3283,7 +3293,7 @@
         "url": "floor-maps/lotte/0399/02F.svg",
         "highlightUrl": "floor-maps/lotte/0399/02F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/99f441a7-743f-4b0f-9fa9-27f6d7f273bc/1796635617915NDuO5.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/99f441a7-743f-4b0f-9fa9-27f6d7f273bc/1796715293070Vc9Md.svg",
         "brands": []
       },
       {
@@ -3359,7 +3369,7 @@
         "url": "floor-maps/lotte/0001/14F.svg",
         "highlightUrl": "floor-maps/lotte/0001/14F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796572900683mKXFC.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/17966593138372fVTt.svg",
         "brands": []
       },
       {
@@ -3377,7 +3387,7 @@
         "url": "floor-maps/lotte/0001/12F.svg",
         "highlightUrl": "floor-maps/lotte/0001/12F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796572898565G5D63.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/17966593119060CME1.svg",
         "brands": []
       },
       {
@@ -3386,7 +3396,7 @@
         "url": "floor-maps/lotte/0001/11F.svg",
         "highlightUrl": "floor-maps/lotte/0001/11F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796572891682m5Y3S.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796659305312JSEDS.svg",
         "brands": []
       },
       {
@@ -3395,7 +3405,7 @@
         "url": "floor-maps/lotte/0001/10F.svg",
         "highlightUrl": "floor-maps/lotte/0001/10F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796572892026EI0RK.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796659305626oaDWA.svg",
         "brands": []
       },
       {
@@ -3404,7 +3414,7 @@
         "url": "floor-maps/lotte/0001/09F.svg",
         "highlightUrl": "floor-maps/lotte/0001/09F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/17966141663443qfq6.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796659310951u4j3P.svg",
         "brands": []
       },
       {
@@ -3413,7 +3423,7 @@
         "url": "floor-maps/lotte/0001/08F.svg",
         "highlightUrl": "floor-maps/lotte/0001/08F-managed.svg",
         "source": "lotte-dabeeo",
-        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796178311459cws05.svg",
+        "sourceUrl": "https://editor4-public-assets-prod.s3.ap-northeast-2.amazonaws.com/mapData/0a4a0e22-0d70-4e93-88b0-38de76a5d2b3/1796714238122Pg0AE.svg",
         "brands": []
       },
       {
