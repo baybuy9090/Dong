@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:03:51.125Z",
+  "lastUpdated": "2026-12-09T07:31:43.210Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -12,7 +12,7 @@
         "타임옴므",
         "타임옴므 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -79,7 +79,7 @@
       ],
       "candidates": 18,
       "sources": {
-        "google": true,
+        "google": false,
         "naver": true
       },
       "status": "ok"
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -193,7 +193,7 @@
         "지오송지오",
         "지오송지오 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -270,7 +270,7 @@
       "queries": [
         "DKNY 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -399,7 +399,7 @@
         "이스트로그 패션",
         "프레이트 패션"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,16 @@
   ],
   "industry": [
     {
+      "title": "[유통딜리버리] 롯데百ㆍ신세계百ㆍGS25ㆍ세븐일레븐ㆍ롯데마트ㆍ무신...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090908101940539",
+      "source": "dnews.co.kr",
+      "pubDate": "2026-12-09T00:20:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
       "title": "토니웩, 제63회 무역의 날 '100만불 수출의 탑' 수상",
       "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283201",
       "source": "businesskorea.co.kr",
@@ -513,10 +523,10 @@
       ]
     },
     {
-      "title": "이탈리아 감성으로 빚은 한국의 럭셔리 캐주얼 '알레그리'…여성복·잡화·슈트 고객층 확대",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KbG11UjlWeTBtVGloVV9hQ2EyeU5keUJPNmx2LU9BQ0o1VlZXRjNucHNORTg4SGdyZHZNenFpUlVMSTRNUXBSTldZbkZnc2k2Y1Q5VFlFTzRTVHRpMWc1c1NiMTZfVVZucUNwLWgteTJSRFkzMUJZYg?oc=5",
-      "source": "어패럴뉴스",
-      "pubDate": "2026-12-07T15:36:19.000Z",
+      "title": "이탈리아 감성으로 빚은 한국의 럭셔리 캐주얼 '알레그리'…여성복·잡...",
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229467",
+      "source": "apparelnews.co.kr",
+      "pubDate": "2026-12-07T13:06:00.000Z",
       "sentiment": "neutral",
       "events": []
     },
@@ -545,16 +555,6 @@
       "events": [
         "협업·신제품"
       ]
-    },
-    {
-      "title": "크리스마스 감성 담은 수영복부터 바디워시까지[패션·뷰티 HOT신상]",
-      "link": "https://www.newsis.com/view/NISX20261204_0003896529",
-      "source": "newsis.com",
-      "pubDate": "2026-12-05T00:00:00.000Z",
-      "sentiment": "negative",
-      "events": [
-        "협업·신제품"
-      ]
     }
   ],
   "data": {
@@ -566,6 +566,16 @@
         "pubDate": "2026-12-02T07:56:00.000Z",
         "sentiment": "neutral",
         "events": []
+      },
+      {
+        "title": "[2026 패션비즈 어워즈 : 여성복] 마뗑킴 · 르메르 · 로라로라 NO.1",
+        "link": "https://www.fashionbiz.co.kr/article/231469",
+        "source": "fashionbiz.co.kr",
+        "pubDate": "2026-12-01T00:34:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
       }
     ],
     "띠어리맨": [
@@ -594,19 +604,27 @@
     ],
     "준지": [
       {
-        "title": "나이스고스트클럽, 이토 준지의 호러에 산리오를 입히다",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Zk1sWXNxVGdZWWdNQ19MYWdVbUZFNXM2cXA5bWtIUmpZVW9KT2ZRN01xdVFfRnRxZmdKVW9jM1hkekQzRU11QjA4ZFhmOEdoaWFvNE5sYmRLME85V05BSURXanJ3eXJw?oc=5",
-        "source": "한국섬유신문",
-        "pubDate": "2026-12-08T04:55:40.000Z",
+        "title": "[핀포인트 줌인] 5년 연속 2조원 눈앞…삼성물산 패션의 저력",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512461",
+        "source": "pinpointnews.co.kr",
+        "pubDate": "2026-12-09T04:18:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "나고클, 이토 준지×산리오캐릭터즈와 함께한 홀리데이 컬렉션 발매",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EWGY5MTdvc3VhUUVxTVFwTEVBZktsMlgtdURPaEJodXR6R1BFb3dhWFVkLWYxVHg1bFpaNzMwNlBwbzNJODFkd0hhd19sazNw?oc=5",
-        "source": "패션비즈",
-        "pubDate": "2026-12-08T02:04:13.000Z",
+        "title": "'스타일 워즈', 오늘(9일) 최종 우승자 공개",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=788311",
+        "source": "slist.kr",
+        "pubDate": "2026-12-08T23:28:00.000Z",
         "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "닥터마틴, 라브럼과 첫 협업...나이스고스트클럽, 이토준지X산리오 콜라...",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=788228",
+        "source": "slist.kr",
+        "pubDate": "2026-12-08T12:08:00.000Z",
+        "sentiment": "positive",
         "events": [
           "협업·신제품"
         ]
@@ -621,9 +639,9 @@
       },
       {
         "title": "휠라 이름 뗀 미스토…마뗑킴·준지로 중화권 사업 키운다",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXgxeFByc1ZXbmtQSC1ub21UY0owMnY5MlJQRDRyUTlPUTN1SWhXMGNEd2UxdmpDNkZhSFk0NWJqYmtiWElTSGgzTkdLQ1JFX3RHNURDa0l0UWV4UlN1dXVFVHlpSkd0M2h1ZjhaQlVJUVNhRHhoYU9vS2k4dEpuU3BrQXl1SHJjMGdF?oc=5",
-        "source": "글로벌이코노믹",
-        "pubDate": "2026-12-07T06:59:28.000Z",
+        "link": "https://www.g-enews.com/view.php?ud=202612071539579840740eacf404_1",
+        "source": "g-enews.com",
+        "pubDate": "2026-12-07T07:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -653,14 +671,6 @@
         "link": "https://www.newspim.com/news/view/20261204000743",
         "source": "newspim.com",
         "pubDate": "2026-12-06T20:10:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "‘스타일 워즈’ PD들 “옷장 앞에서 색다른 생각 해보길…시즌2 한다,...",
-        "link": "https://www.segye.com/newsView/20261204513274?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-12-05T21:21:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -817,6 +827,16 @@
     "이로맨": [],
     "지오송지오": [
       {
+        "title": "남성복, 겨울 특수 무색…지오송지오·트루젠만 성장",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xclFFbllWTERobXdKekszX01GaEstd2pUOHFSTm53ZVB6eTBYbHNCMUFkNFY4Z3QzaUJyd1BidlZTTUZzMjU0OW5RZ0p5dFFuU0hLU25EUkZtMV9tMFZtT0RGY0h6T1Z0?oc=5",
+        "source": "한국섬유신문",
+        "pubDate": "2026-12-08T08:45:18.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "2026년 결산 베스트오브베스트★송지오★",
         "link": "http://www.ktnews.com/news/articleView.html?idxno=150638",
         "source": "ktnews.com",
@@ -847,28 +867,18 @@
         "events": []
       },
       {
-        "title": "백화점 입점 프리미엄 세탁 브랜드 '크렌즈갤러리', 450만 회원 만난다...",
-        "link": "http://www.bizwnews.com/news/articleView.html?idxno=154008",
-        "source": "bizwnews.com",
-        "pubDate": "2026-12-02T23:48:00.000Z",
+        "title": "TP, 합성 충전재 브랜드 ‘신클라우드’ 국내 영업 강화",
+        "link": "https://www.ekn.kr/web/view.php?key=20261130025136511",
+        "source": "ekn.kr",
+        "pubDate": "2026-11-30T02:40:00.000Z",
         "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
+        "events": []
       },
       {
         "title": "LF, 방한 외국인 쇼핑 혜택 확대…22개 브랜드·60여 개 매장 참여",
         "link": "http://www.popcornnews.net/news/articleView.html?idxno=142033",
         "source": "popcornnews.net",
         "pubDate": "2026-11-30T01:48:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "TP '신클라우드', 국내 아웃도어·패션 브랜드 대상 영업 확대",
-        "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401491",
-        "source": "fntoday.co.kr",
-        "pubDate": "2026-11-30T01:18:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -880,24 +890,6 @@
         "sentiment": "positive",
         "events": [
           "협업·신제품"
-        ]
-      },
-      {
-        "title": "K패션·뷰티부터 명품까지…‘홀리데이 특수’ 경험 마케팅 총력",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02974966645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "2026-11-25T05:28:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "LF, 3분기 영업이익 217% 급증…브랜드 경쟁력 재 확인",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150423",
-        "source": "ktnews.com",
-        "pubDate": "2026-11-24T17:18:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
         ]
       }
     ],
@@ -957,22 +949,6 @@
         "link": "https://www.joongangenews.com/news/articleView.html?idxno=567387",
         "source": "joongangenews.com",
         "pubDate": "2026-11-30T01:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "LF, LG유플러스와 K쇼핑 접점 넓힌다…여행 멤버십 '원더조이' 제휴",
-        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430213",
-        "source": "daily.hankooki.com",
-        "pubDate": "2026-11-30T00:38:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "예린, 노란 은행잎 앞 화이트룩…'REACH YOU'로 이어가는 솔로 행보",
-        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16285023",
-        "source": "topstarnews.net",
-        "pubDate": "2026-11-24T09:12:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -1062,16 +1038,7 @@
       }
     ],
     "아스페시": [],
-    "DKNY맨": [
-      {
-        "title": "[Who Is ?] 하정수 세아상역 대표이사 부회장",
-        "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452714",
-        "source": "businesspost.co.kr",
-        "pubDate": "2026-11-24T22:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      }
-    ],
+    "DKNY맨": [],
     "클럽모나코": [],
     "맨온더분": [],
     "수트서플라이": [
@@ -1135,20 +1102,32 @@
         "events": [
           "협업·신제품"
         ]
-      },
+      }
+    ],
+    "헤리티지플로스": [
       {
-        "title": "코넥스솔루션, 편집숍 '센트럴포스트' 두 번째 직영점 오픈",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229221",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-11-24T13:02:00.000Z",
+        "title": "11개월 만에 전년 매출 돌파…헬리녹스, 올해 700억 달성 눈앞",
+        "link": "https://www.mk.co.kr/article/12229968",
+        "source": "mk.co.kr",
+        "pubDate": "2026-12-09T06:53:00.000Z",
         "sentiment": "positive",
         "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장"
+          "협업·신제품",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "헬리녹스, 글로벌 기어 매출 700억 눈앞···2년 연속 연간 실적 넘어",
+        "link": "https://www.smartbizn.com/news/articleView.html?idxno=161989",
+        "source": "smartbizn.com",
+        "pubDate": "2026-12-09T06:48:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "협업·신제품",
+          "실적·성장"
         ]
       }
     ],
-    "헤리티지플로스": [],
     "에잇디비젼": [
       {
         "title": "LF 던스트, 中 광저우 이어 항저우 팝업 오픈… 현지 시장 공략 가속화",
