@@ -1,7 +1,15 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-08T11:49:14.298Z",
+  "lastUpdated": "2026-12-09T03:59:08.568Z",
   "events": [
+    {
+      "detectedAt": "2026-12-09T03:59:08.568Z",
+      "type": "도면 변경",
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "7F"
+    },
     {
       "detectedAt": "2026-12-08T11:49:14.298Z",
       "type": "도면 변경",
@@ -4027,14 +4035,6 @@
       "company": "신세계",
       "store": "대전",
       "storeId": "신세계-SC00060",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-11T07:39:12.296Z",
-      "type": "도면 변경",
-      "company": "신세계",
-      "store": "센텀",
-      "storeId": "신세계-SC00008",
       "floor": "B1F"
     }
   ],
@@ -9760,9 +9760,9 @@
       "storeId": "신세계-SC00008",
       "floor": "7F",
       "label": "7F 생활(가전,홈패션)/CGV 안내도",
-      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/09/01/7F-260901-20260901095313-20260901095315.jpg",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/08/7F-261208-20261208095341-20261208095343.jpg",
       "brands": [],
-      "signature": "3f192599fc4e6e030284affc5fc93902be0c41ccd0385ef721afe504d57a203e"
+      "signature": "4a27842011c24dc279fba8b6c593a884d3631936aa431d5a4a3464f8a2e0400c"
     },
     "신세계-SC00008|6F|6F 골프/아동/신세계 갤러리/신세계 아카데미 안내도": {
       "company": "신세계",

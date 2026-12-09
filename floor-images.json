@@ -1,97 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T11:49:14.298Z",
+  "lastUpdated": "2026-12-09T03:59:08.568Z",
   "diagnostics": [
-    {
-      "storeId": "신세계-SC00002",
-      "store": "강남",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00006",
-      "store": "광주",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00011",
-      "store": "김해",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 6
-    },
-    {
-      "storeId": "신세계-SC00013",
-      "store": "대구",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00060",
-      "store": "대전",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00005",
-      "store": "마산",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00001",
-      "store": "본점",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 15
-    },
-    {
-      "storeId": "신세계-SC00008",
-      "store": "센텀",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00010",
-      "store": "의정부",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00009",
-      "store": "천안아산",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 7
-    },
-    {
-      "storeId": "신세계-SC00003",
-      "store": "타임스퀘어",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 12
-    },
-    {
-      "storeId": "신세계-SC00012",
-      "store": "하남",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 4
-    },
-    {
-      "storeId": "신세계-SC00007",
-      "store": "경기",
-      "status": "stale",
-      "error": "fetch failed",
-      "floors": 12
-    },
     {
       "storeId": "롯데-0013",
       "store": "강남점",
@@ -315,6 +224,84 @@
       "status": "ok",
       "floors": 15,
       "format": "svg"
+    },
+    {
+      "storeId": "신세계-SC00002",
+      "store": "강남",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00006",
+      "store": "광주",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00011",
+      "store": "김해",
+      "status": "ok",
+      "floors": 6
+    },
+    {
+      "storeId": "신세계-SC00013",
+      "store": "대구",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00060",
+      "store": "대전",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00005",
+      "store": "마산",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00001",
+      "store": "본점",
+      "status": "ok",
+      "floors": 15
+    },
+    {
+      "storeId": "신세계-SC00008",
+      "store": "센텀",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00010",
+      "store": "의정부",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00009",
+      "store": "천안아산",
+      "status": "ok",
+      "floors": 7
+    },
+    {
+      "storeId": "신세계-SC00003",
+      "store": "타임스퀘어",
+      "status": "ok",
+      "floors": 12
+    },
+    {
+      "storeId": "신세계-SC00012",
+      "store": "하남",
+      "status": "ok",
+      "floors": 4
+    },
+    {
+      "storeId": "신세계-SC00007",
+      "store": "경기",
+      "status": "ok",
+      "floors": 12
     }
   ],
   "data": {
@@ -1686,7 +1673,7 @@
       {
         "floor": "7F",
         "label": "7F 생활(가전,홈패션)/CGV 안내도",
-        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/09/01/7F-260901-20260901095313-20260901095315.jpg",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/08/7F-261208-20261208095341-20261208095343.jpg",
         "brands": []
       },
       {
