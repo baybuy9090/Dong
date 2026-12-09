@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:58:14.809Z",
+  "generatedAt": "2026-12-09T09:48:35.655Z",
   "months": [
     {
       "month": "2026-08",
@@ -231,7 +231,7 @@
     {
       "month": "2026-12",
       "baselineSnapshot": "2026-11-30",
-      "endSnapshot": "2026-12-09",
+      "endSnapshot": "2026-12-07",
       "new": [
         {
           "company": "현대",
@@ -244,12 +244,6 @@
           "store": "목동",
           "storeId": "현대-B00142000",
           "brand": "아페쎄맨"
-        },
-        {
-          "company": "현대",
-          "store": "여의도",
-          "storeId": "현대-B00140000",
-          "brand": "캡틴선샤인"
         }
       ],
       "exit": [
