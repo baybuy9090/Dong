@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-09T07:31:43.210Z",
+  "lastUpdated": "2026-12-10T11:08:56.270Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 19
+    "withNews": 18
   },
   "diagnostics": [
     {
@@ -77,9 +77,9 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 18,
+      "candidates": 16,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 11,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,14 @@
   ],
   "industry": [
     {
+      "title": "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
+      "link": "https://www.ekn.kr/web/view.php?key=20261210020201445",
+      "source": "ekn.kr",
+      "pubDate": "2026-12-10T07:40:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "[유통딜리버리] 롯데百ㆍ신세계百ㆍGS25ㆍ세븐일레븐ㆍ롯데마트ㆍ무신...",
       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090908101940539",
       "source": "dnews.co.kr",
@@ -545,16 +553,6 @@
       "pubDate": "2026-12-07T01:00:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "\"일상과 특별함의 경계를 허물다\"... 올 겨울 패션 키워드는 '취향' [최...",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204549",
-      "source": "meconomynews.com",
-      "pubDate": "2026-12-06T03:12:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "협업·신제품"
-      ]
     }
   ],
   "data": {
@@ -604,11 +602,27 @@
     ],
     "준지": [
       {
-        "title": "[핀포인트 줌인] 5년 연속 2조원 눈앞…삼성물산 패션의 저력",
-        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512461",
-        "source": "pinpointnews.co.kr",
-        "pubDate": "2026-12-09T04:18:00.000Z",
+        "title": "청춘부장 스타일 100점…'스타일워즈' 우승 1억원 받았다",
+        "link": "https://www.newsis.com/view/NISX20261210_0003903268",
+        "source": "newsis.com",
+        "pubDate": "2026-12-10T02:23:00.000Z",
         "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "명품 이어 러닝화까지 … 해외 브랜드 韓 직진출 러시",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050080.html",
+        "source": "biz.newdaily.co.kr",
+        "pubDate": "2026-12-10T01:12:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "“혜리 씨 울지 말고 진행하세요”..상금 1억 원 주인공 탄생 속 조용히...",
+        "link": "https://www.heraldmuse.com/article/10964960?ref=naver",
+        "source": "heraldmuse.com",
+        "pubDate": "2026-12-10T00:22:00.000Z",
+        "sentiment": "positive",
         "events": []
       },
       {
@@ -630,6 +644,16 @@
         ]
       },
       {
+        "title": "나고클, 이토 준지×산리오캐릭터즈와 함께한 홀리데이 컬렉션 발매",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EWGY5MTdvc3VhUUVxTVFwTEVBZktsMlgtdURPaEJodXR6R1BFb3dhWFVkLWYxVHg1bFpaNzMwNlBwbzNJODFkd0hhd19sazNw?oc=5",
+        "source": "패션비즈",
+        "pubDate": "2026-12-08T02:04:13.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
         "title": "안효섭 “모든 분들께 감사하다”···‘AAA 2026’ 베스트 아티스트상...",
         "link": "https://sports.khan.co.kr/article/202612071712003?pt=nv",
         "source": "sports.khan.co.kr",
@@ -639,38 +663,9 @@
       },
       {
         "title": "휠라 이름 뗀 미스토…마뗑킴·준지로 중화권 사업 키운다",
-        "link": "https://www.g-enews.com/view.php?ud=202612071539579840740eacf404_1",
-        "source": "g-enews.com",
-        "pubDate": "2026-12-07T07:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "글로벌 확장 나선 K패션…콘텐츠로 현지 고객 잡는다.",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2123603",
-        "source": "4th.kr",
-        "pubDate": "2026-12-07T05:28:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
-        "link": "https://www.fashionbiz.co.kr/article/231581",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-07T00:28:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "[현장 인터뷰] '스타일 워즈' PD \"패션에 정답 없어, 시청자도 5번째 심...",
-        "link": "https://www.newspim.com/news/view/20261204000743",
-        "source": "newspim.com",
-        "pubDate": "2026-12-06T20:10:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXgxeFByc1ZXbmtQSC1ub21UY0owMnY5MlJQRDRyUTlPUTN1SWhXMGNEd2UxdmpDNkZhSFk0NWJqYmtiWElTSGgzTkdLQ1JFX3RHNURDa0l0UWV4UlN1dXVFVHlpSkd0M2h1ZjhaQlVJUVNhRHhoYU9vS2k4dEpuU3BrQXl1SHJjMGdF?oc=5",
+        "source": "글로벌이코노믹",
+        "pubDate": "2026-12-07T06:59:28.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -779,25 +774,6 @@
           "협업·신제품",
           "실적·성장"
         ]
-      },
-      {
-        "title": "삼성물산 패션부문, 맞춤형 아우터로 추위 잡고 '비이커' 음악으로 연말...",
-        "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=45676",
-        "source": "s-journal.co.kr",
-        "pubDate": "2026-11-26T05:10:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업",
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "에픽하이 “취미든 일이든 함께 나누는 플러스 알파가 있어야 그게 우정...",
-        "link": "https://www.gqkorea.co.kr/2026/11/28/%ec%97%90%ed%94%bd%ed%95%98%ec%9d%b4-%ec%b7%a8%eb%af%b8%eb%93%a0-%ec%9d%bc%ec%9d%b4%eb%93%a0-%ed%95%a8%ea%bb%98-%eb%82%98%eb%88%84%eb%8a%94-%ed%94%8c%eb%9f%ac%ec%8a%a4-%ec%95%8c%ed%8c%8c%ea%b0%80/?utm_source=naver&utm_medium=partnership",
-        "source": "gqkorea.co.kr",
-        "pubDate": "2026-11-26T03:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "톰그레이하운드맨": [
@@ -849,10 +825,18 @@
     ],
     "바버": [
       {
+        "title": "크리스마스 나들이 어디로 가볼까?…유통가의 색다른 연말 공간 [직접 ...",
+        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105603",
+        "source": "dailypop.kr",
+        "pubDate": "2026-12-10T08:36:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OX3VmcFNjQ2N5Mk1uQW84RzV6T1VPcmtuS3hncGZzUkh4eF9nWWZJYlBMYXFiNjYyRmhtWmJHSHVIY3UxSF9ybnlXbjF0eGppVTZ2QXQtbGhOQ0Yz?oc=5",
-        "source": "부산파이낸셜뉴스",
-        "pubDate": "2026-12-06T09:37:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LV0o5YmRyY0xsUVYyV0VXblkwSkpmVXRrc1U0N0xRNFdmbWdwZXllbzBfUFp5bjdobWJ2R3BycG5zQjVCdi0yclRXUEF2ZEs3N3o2bURwMDdsUQ?oc=5",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-06T09:37:17.000Z",
         "sentiment": "neutral",
         "events": [
           "신규 매장·팝업"
@@ -932,17 +916,8 @@
         "pubDate": "2026-11-30T01:48:00.000Z",
         "sentiment": "neutral",
         "events": [
-          "신규 매장·팝업",
-          "실적·성장"
+          "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "LF, 원더조이 제휴로 방한객 쇼핑 혜택 확대",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=785850",
-        "source": "slist.kr",
-        "pubDate": "2026-11-30T01:28:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "LF, '인바운드 마케팅 강화'…글로벌 통신사 고객에 K쇼핑 혜택 확대",
@@ -1053,16 +1028,7 @@
     ],
     "슬로웨어": [],
     "지제로": [],
-    "POTTERY": [
-      {
-        "title": "[2026 패션비즈 어워즈 : 남성복] 지오지아 · 포터리 · 폴로랄프로렌 1위",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Mb1NIaHdxSklKODBiRzgwb21iR19kLTJpWDZNbkgzM2lZUC10MGhVSGJpekNMZjFLTWdrSnhiUTZ1MTF2TW5BU1N3UEZ6Tkh2?oc=5",
-        "source": "패션비즈",
-        "pubDate": "2026-11-30T23:56:09.000Z",
-        "sentiment": "positive",
-        "events": []
-      }
-    ],
+    "POTTERY": [],
     "캡틴선샤인": [
       {
         "title": "빈지노에게 '빈지노스러움'이란 뭐라고 생각하는지 물었다",
@@ -1106,22 +1072,32 @@
     ],
     "헤리티지플로스": [
       {
-        "title": "11개월 만에 전년 매출 돌파…헬리녹스, 올해 700억 달성 눈앞",
-        "link": "https://www.mk.co.kr/article/12229968",
-        "source": "mk.co.kr",
-        "pubDate": "2026-12-09T06:53:00.000Z",
+        "title": "헬리녹스, 글로벌에서 일냈다! 올해 글로벌 기어 매출 두 자릿수 성장 ...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1003&number=63447",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-10T01:56:00.000Z",
         "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "헬리녹스, 기어 매출 700억원대 전망",
+        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892394",
+        "source": "hansbiz.co.kr",
+        "pubDate": "2026-12-09T23:32:00.000Z",
+        "sentiment": "neutral",
         "events": [
           "협업·신제품",
           "실적·성장"
         ]
       },
       {
-        "title": "헬리녹스, 글로벌 기어 매출 700억 눈앞···2년 연속 연간 실적 넘어",
-        "link": "https://www.smartbizn.com/news/articleView.html?idxno=161989",
-        "source": "smartbizn.com",
-        "pubDate": "2026-12-09T06:48:00.000Z",
-        "sentiment": "neutral",
+        "title": "11개월 만에 전년 매출 돌파…헬리녹스, 올해 700억 달성 눈앞",
+        "link": "https://www.mk.co.kr/article/12229968",
+        "source": "mk.co.kr",
+        "pubDate": "2026-12-09T06:53:00.000Z",
+        "sentiment": "positive",
         "events": [
           "협업·신제품",
           "실적·성장"
