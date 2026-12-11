@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-10T11:08:56.270Z",
+  "lastUpdated": "2026-12-11T11:57:28.963Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 18
+    "withNews": 19
   },
   "diagnostics": [
     {
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 16,
+      "candidates": 19,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -296,7 +296,7 @@
         "맨온더분",
         "맨온더분 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -602,6 +602,60 @@
     ],
     "준지": [
       {
+        "title": "Beyond Fashion: Collecting Culture and the Art of Everyday Style [KDF Tre...",
+        "link": "http://www.kdfnews.com/news/articleView.html?idxno=192178",
+        "source": "kdfnews.com",
+        "pubDate": "2026-12-11T08:20:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "겨울 패션, 실용성에 개성 더했다…협업·체험형 마케팅으로 차별화",
+        "link": "https://www.segye.com/newsView/20261211508897?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-11T06:18:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "‘스타일 워즈’ 종영 혜리, 첫 서바이벌 MC 마치고 스파이 아내로 돌아...",
+        "link": "https://www.wikitree.co.kr/articles/1182438",
+        "source": "wikitree.co.kr",
+        "pubDate": "2026-12-11T04:56:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "크림, K팝 아티스트부터 게임까지…글로벌 IP 카드 시장 공략",
+        "link": "https://www.etnews.com/20261211000088",
+        "source": "etnews.com",
+        "pubDate": "2026-12-11T01:15:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "“패션 넘어 컬렉터블 문화 중심으로”… 크림, 글로벌 IP 카드 라인업 ...",
+        "link": "https://www.wikitree.co.kr/articles/1182343",
+        "source": "wikitree.co.kr",
+        "pubDate": "2026-12-11T01:10:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "크림, 트레이딩 카드 거래액 208배↑…글로벌 IP 확대",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01948326645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "edaily.co.kr",
+        "pubDate": "2026-12-10T23:48:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "청춘부장 스타일 100점…'스타일워즈' 우승 1억원 받았다",
         "link": "https://www.newsis.com/view/NISX20261210_0003903268",
         "source": "newsis.com",
@@ -614,58 +668,6 @@
         "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050080.html",
         "source": "biz.newdaily.co.kr",
         "pubDate": "2026-12-10T01:12:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "“혜리 씨 울지 말고 진행하세요”..상금 1억 원 주인공 탄생 속 조용히...",
-        "link": "https://www.heraldmuse.com/article/10964960?ref=naver",
-        "source": "heraldmuse.com",
-        "pubDate": "2026-12-10T00:22:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "'스타일 워즈', 오늘(9일) 최종 우승자 공개",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=788311",
-        "source": "slist.kr",
-        "pubDate": "2026-12-08T23:28:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "닥터마틴, 라브럼과 첫 협업...나이스고스트클럽, 이토준지X산리오 콜라...",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=788228",
-        "source": "slist.kr",
-        "pubDate": "2026-12-08T12:08:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "나고클, 이토 준지×산리오캐릭터즈와 함께한 홀리데이 컬렉션 발매",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EWGY5MTdvc3VhUUVxTVFwTEVBZktsMlgtdURPaEJodXR6R1BFb3dhWFVkLWYxVHg1bFpaNzMwNlBwbzNJODFkd0hhd19sazNw?oc=5",
-        "source": "패션비즈",
-        "pubDate": "2026-12-08T02:04:13.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "안효섭 “모든 분들께 감사하다”···‘AAA 2026’ 베스트 아티스트상...",
-        "link": "https://sports.khan.co.kr/article/202612071712003?pt=nv",
-        "source": "sports.khan.co.kr",
-        "pubDate": "2026-12-07T08:13:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "휠라 이름 뗀 미스토…마뗑킴·준지로 중화권 사업 키운다",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXgxeFByc1ZXbmtQSC1ub21UY0owMnY5MlJQRDRyUTlPUTN1SWhXMGNEd2UxdmpDNkZhSFk0NWJqYmtiWElTSGgzTkdLQ1JFX3RHNURDa0l0UWV4UlN1dXVFVHlpSkd0M2h1ZjhaQlVJUVNhRHhoYU9vS2k4dEpuU3BrQXl1SHJjMGdF?oc=5",
-        "source": "글로벌이코노믹",
-        "pubDate": "2026-12-07T06:59:28.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -763,17 +765,6 @@
         "pubDate": "2026-11-29T00:00:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "준태킴, 디퓨전 라인·협업으로 소비자 저변 넓힌다",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229275",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-11-26T13:04:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품",
-          "실적·성장"
-        ]
       }
     ],
     "톰그레이하운드맨": [
@@ -834,9 +825,9 @@
       },
       {
         "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LV0o5YmRyY0xsUVYyV0VXblkwSkpmVXRrc1U0N0xRNFdmbWdwZXllbzBfUFp5bjdobWJ2R3BycG5zQjVCdi0yclRXUEF2ZEs3N3o2bURwMDdsUQ?oc=5",
-        "source": "파이낸셜뉴스",
-        "pubDate": "2026-12-06T09:37:17.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OX3VmcFNjQ2N5Mk1uQW84RzV6T1VPcmtuS3hncGZzUkh4eF9nWWZJYlBMYXFiNjYyRmhtWmJHSHVIY3UxSF9ybnlXbjF0eGppVTZ2QXQtbGhOQ0Yz?oc=5",
+        "source": "부산파이낸셜뉴스",
+        "pubDate": "2026-12-06T09:37:00.000Z",
         "sentiment": "neutral",
         "events": [
           "신규 매장·팝업"
@@ -865,16 +856,6 @@
         "pubDate": "2026-11-30T01:48:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "매장이 곧 콘텐츠…연말 나들이 목적지로",
-        "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366706",
-        "source": "smedaily.co.kr",
-        "pubDate": "2026-11-27T01:52:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
       }
     ],
     "산드로옴므": [],
@@ -1015,7 +996,16 @@
     "아스페시": [],
     "DKNY맨": [],
     "클럽모나코": [],
-    "맨온더분": [],
+    "맨온더분": [
+      {
+        "title": "크리스 에반스, 서울서 맨온더분 착용",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtSzNyTk1wWUxRcUZnRnVIanltVDdEeUJOU1pNRnJCR3VxS3k2ZjBKVXNyRVlDTkY3VzV2OUZfUl92MDZLeXhEMFAzaWowN09pc0FCZnM5NGpUU1NuRWI1YjhCMzFHeHpJOFBfQ9IBb0FVX3lxTE0wT3hUZmdQR3p2TTdjWGNpelpSWFhqOXQzSTJJU0pDYkUtUkltZTkzem13NjV6NHJ4TUg2TWNHVWduOTZESTBLNmdPWWpITmhrVlE3a1hqUGUyRk5uQ3FCaFBZWjZNNmh1c2tHb3I1aw?oc=5",
+        "source": "한스경제",
+        "pubDate": "2026-12-11T01:43:02.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
     "수트서플라이": [
       {
         "title": "삼성물산 '수트서플라이' 10년 만에 사업 종료…내년 1월 네덜란드 본...",
@@ -1046,14 +1036,6 @@
         "source": "국제섬유신문",
         "pubDate": "2026-12-03T04:48:44.000Z",
         "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "2026 한국디자이너패션어워즈, 임동준·박소영·박준민 등 수상",
-        "link": "https://www.fashionbiz.co.kr/article/231425",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-11-27T08:34:00.000Z",
-        "sentiment": "positive",
         "events": []
       }
     ],
