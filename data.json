@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T13:32:19.646Z",
+  "lastUpdated": "2026-12-12T13:33:46.098Z",
   "comparisonAsOf": "2026-11-30",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-11-30",
@@ -346,7 +346,7 @@
       "company": "신세계",
       "store": "광주",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00011",
@@ -367,35 +367,35 @@
       "company": "신세계",
       "store": "대전",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00060\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00060\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00005",
       "company": "신세계",
       "store": "마산",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00005\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00005\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00001",
       "company": "신세계",
       "store": "본점",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00001\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00001\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00008",
       "company": "신세계",
       "store": "센텀",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00010",
       "company": "신세계",
       "store": "의정부",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00009",
@@ -416,7 +416,7 @@
       "company": "신세계",
       "store": "하남",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00012\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00012\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00007",
