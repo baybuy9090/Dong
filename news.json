@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:57:28.963Z",
+  "lastUpdated": "2026-12-12T12:13:16.172Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 19,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -592,6 +592,14 @@
     "시스템옴므": [],
     "우영미": [
       {
+        "title": "[우영미] WOOYOUNGMI STAGE 01 - THE VOLUNTEERS - Radio, Pinktop",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5U3lreVdreVMwTUl1RWtqcWJ4TWFxNFlFUm9rMDVKb2dPdGtZVnR0aHRnMlBuUWVoSWlPMkZ5Z182SGd4NmppeFhXOFYxalExdmNwbFlQc2FzYXZ2R0ZTVmZCN2EzNTNnNDFQWGZtRFFsYXVHeDA0Ym1YZw?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-12T00:56:15.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "[올해의 기업인상] 역대 수상자 46명… K-경영 이끌었다",
         "link": "https://www.mk.co.kr/article/12222558",
         "source": "mk.co.kr",
@@ -675,6 +683,14 @@
     "송지오옴므": [],
     "스톤아일랜드": [
       {
+        "title": "\"40대는 후드티도 입지 마\" 금지 목록 우수수…2030 '영포티' 조롱, 왜",
+        "link": "https://www.mt.co.kr/society/2026/12/12/2026121015455731951",
+        "source": "mt.co.kr",
+        "pubDate": "2026-12-11T21:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "[이주의 공연]뮤지컬 '레베카' '크리스마스 캐럴' '시카고' 外",
         "link": "https://www.newsis.com/view/NISX20261204_0003896115",
         "source": "newsis.com",
@@ -705,14 +721,12 @@
         ]
       },
       {
-        "title": "\"40대 되면 후드티도 압수?\"…'영포티 금지 목록' 대체 뭐길래",
-        "link": "http://www.yonhapnewstv.co.kr/news/AKR20261130114903VMu",
-        "source": "yonhapnewstv.co.kr",
-        "pubDate": "2026-11-30T02:49:00.000Z",
+        "title": "[패션 공간의 경제학②] 스톤아일랜드가 코르크를 태운 이유…옷감 연구에서 건축 소재로",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nOEpWX19lSFhub2ZMRFpmeVU5cVM1NXdLdlg5OTFkdm9iTlFXR1NMV2MtaFBHVnVTQUY4RjVvcFM3WDU4MnU0SGc3RjRYWjNDcGU0UnN6Zk8xb1FEQ2tCanVrZ2pfT29MZjZFLXowblE?oc=5",
+        "source": "케이트렌디뉴스",
+        "pubDate": "2026-11-28T21:21:00.000Z",
         "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
+        "events": []
       }
     ],
     "CP컴퍼니": [
@@ -735,18 +749,10 @@
         "events": []
       },
       {
-        "title": "비이커 Somewhere Warm 라이브, 주혜린 김춘추 연말 공연",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV29xRTE0S3Z3ck5aZXhKazRCSkJvNU4yeGNieEF0THV6R3BYMWlJV1ExVHE4WW5taEJOa2FPM3JSY25pQ3ljYmxyb2NOek5UTXpIT2h2RTA2Skwzam9ULTNPNnZxX2s3X3BqMFFMcUxKQVlmSVBtX2NRNEswcVR2b2Rn?oc=5",
-        "source": "PAP Magazine",
-        "pubDate": "2026-12-04T00:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM1pzeks5cEU2Qm1la0JlMUhKc3p5QU9WWDZ6MkFnNjZKS1BhTTROZFhHT0pLTHZqYjRFVEtFT3U2ajhsNHgtWjRiVTItUmpUSzNYSkM1NXgyYWJmQ2t1StIBeEFVX3lxTE9LTVRoVklYY21vYlZnZ2pvR3FOdzdlMEdrZ1VtSFA1VkgyNXJKSUFBMFo2SC1PX0JZT18yLTJJVUV2NEVmZ2dfRFk0ek9KTzBfdUgwS3dmZzUyZktYR09XRmpxWmV6M1FIa2xocGoxdlQ1THQ5eHpzRA?oc=5",
-        "source": "뉴시스",
-        "pubDate": "2026-12-03T06:22:26.000Z",
+        "link": "https://www.newsis.com/view/NISX20261203_0003893935",
+        "source": "newsis.com",
+        "pubDate": "2026-12-03T06:22:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -825,21 +831,23 @@
       },
       {
         "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OX3VmcFNjQ2N5Mk1uQW84RzV6T1VPcmtuS3hncGZzUkh4eF9nWWZJYlBMYXFiNjYyRmhtWmJHSHVIY3UxSF9ybnlXbjF0eGppVTZ2QXQtbGhOQ0Yz?oc=5",
-        "source": "부산파이낸셜뉴스",
-        "pubDate": "2026-12-06T09:37:00.000Z",
+        "link": "https://www.fnnews.com/news/202612061837161086",
+        "source": "fnnews.com",
+        "pubDate": "2026-12-06T09:38:00.000Z",
         "sentiment": "neutral",
         "events": [
           "신규 매장·팝업"
         ]
       },
       {
-        "title": "LF 바버, '월레스와 그로밋'과 크리",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tcVVVQ2RlMHpNbTBkVTZJTTNrZktZUWJhVG80RldWZHpjYjFqZnpHOGR3ZzZyUFpmVDFDLWp5Q1d1dUo0LWVQY2R2QUJNY2ZsSkoxa2NVMWtRMk5TNUt0TDk3NWhCOTN1?oc=5",
-        "source": "이투데이",
-        "pubDate": "2026-12-05T14:08:01.000Z",
-        "sentiment": "neutral",
-        "events": []
+        "title": "LF 바버, '월레스와 그로밋' 협업…크리스마스 세계관 마케팅 강화",
+        "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxORkkyTlRXTWY4akdHcE15Zm5iOFcwZHZERERPOVpkai1DUE15NkkxMTYyNHZ4VGlPRm1tOTR3WjNZWndjRGU4U0ZUMXlZVS1zQVc5dUdrZnJVRktHQkRDVzBUdnpzd19vdEk4cFNwX0dFaVhmbXByT3dPbkxsbU9MQU1oUFUtbFl0YmhkcmVabVA0b2RsbS01N0U4RFFUeVM3Q2ROeVNnWG9WWG5TODRnTGZWSnRHSS1qZjN3RUhoS2NMcnZiQUI5OUtXb3NzT0FyZHJKZW4xZ0lvSXYzeFhkOEJjQllEUG1DNzlacUk5QXlCdXdRQ3cxUUhHNm1odG11OGFFckpZaDA1c29LZnZZLTRndWdxbkNKdHBBNzlZQWMtSHlid3dpbGJOeHZxQmV4czgzNThWSVRnM0VqR3JJZ2hDcTFKWkZ4RlhfU2pGNVc0U2wycS11TnVLcmRYRXhqSjRoVnJ0a2NsYXoxZi14cXd3b3V3cWZ0MjZTck4xcU41R282THVkVmtaU3BRT0VtR3ZSUWxpWnlraEhfWEJPeXJVYkhmalIzdUdFVVRtNVhEbl9HVDZ3MFktYW5VeWR6ZFhtYldhQXlrTE5MS2NaaHVoNFloR3RfYjJpTUJSbkI3RGZaN2l4eXY0REFNYW5abk1aTnAyaHZqSWVpNklPSEgtczdtZU9iVGw3bWlTNk9tWVVVVlI5TGZCaEllYlVxUU84Mnp0N1pkSEdLd2NSYUtrVDd3NGRrU1phYlBzeVRzUWJiNUNCREhhcUJJbGNqYUlQclEtWG4wSmcxWkNyalQtWlZDXzF3Q2EzOWVtZzByOHVXRFRkSEFCRldaaVlVaVk3djVfbWN4VXd2eU11Z2wxUjBMeUxIYnVyT0taTVc4M0FfcGZBZG1Bd1FKa3ZNY1F4NU1tVXc1bVdlbDJhNHBaaV83MUI1Q2tHZUlhNnRJOU1VdEtKNU9JT2Z6NzlzQmtlTkR0UXByTjhyNkV2Vk14eUQ4aUN1UExSaGgxZDBsc0VMV2tNNGg2S2hDSHhWbmR1TURtTTJYWXhrWDBBRlNsUHJkQXRuaklUWHNPOUVkQQ?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-04T05:04:54.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
       },
       {
         "title": "TP, 합성 충전재 브랜드 ‘신클라우드’ 국내 영업 강화",
@@ -873,17 +881,6 @@
         "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215035",
         "source": "thefirstmedia.net",
         "pubDate": "2026-11-30T06:16:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "외국인 관광객 2000만 시대… LF, 글로벌 고객 접점 확대",
-        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732394",
-        "source": "the-biz.co.kr",
-        "pubDate": "2026-11-30T02:14:00.000Z",
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
@@ -1079,6 +1076,17 @@
         "link": "https://www.mk.co.kr/article/12229968",
         "source": "mk.co.kr",
         "pubDate": "2026-12-09T06:53:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "헬리녹스, 11월 누적 매출 666억원…최근 2년 연간 실적 넘어",
+        "link": "http://www.beyondpost.co.kr/view.php?ud=20261209152134867646a9e4dd7f_30",
+        "source": "beyondpost.co.kr",
+        "pubDate": "2026-12-09T06:26:00.000Z",
         "sentiment": "positive",
         "events": [
           "협업·신제품",
