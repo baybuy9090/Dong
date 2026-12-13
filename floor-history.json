@@ -1,7 +1,31 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-12T15:33:10.302Z",
+  "lastUpdated": "2026-12-13T14:20:27.075Z",
   "events": [
+    {
+      "detectedAt": "2026-12-13T14:20:27.075Z",
+      "type": "도면 변경",
+      "company": "롯데",
+      "store": "영등포",
+      "storeId": "롯데-0010",
+      "floor": "08F"
+    },
+    {
+      "detectedAt": "2026-12-13T14:20:27.075Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "7F"
+    },
+    {
+      "detectedAt": "2026-12-13T14:20:27.075Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B3"
+    },
     {
       "detectedAt": "2026-12-12T15:33:10.302Z",
       "type": "도면 변경",
@@ -4012,30 +4036,6 @@
       "store": "강남점",
       "storeId": "롯데-0013",
       "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-13T07:45:20.192Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "강남점",
-      "storeId": "롯데-0013",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-13T07:45:20.192Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "광복점",
-      "storeId": "롯데-0333",
-      "floor": "08F"
-    },
-    {
-      "detectedAt": "2026-11-13T07:45:20.192Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "광복점",
-      "storeId": "롯데-0333",
-      "floor": "02F"
     }
   ],
   "current": {
@@ -5450,7 +5450,7 @@
       "label": "8F 아동ㆍ유아ㅣ키즈카페ㅣ한샘리하우스",
       "url": "floor-maps/lotte/0010/08F.svg",
       "brands": [],
-      "signature": "2e2cee5d09910897afb78001d370f56b56624de85f4286649c392c280166aa1b"
+      "signature": "82e5093707fb7784405f206cf3f15d49ae458b79f75db1fa88362e954e877c96"
     },
     "롯데-0010|07F|7F 스포츠ㅣ골프ㅣ롯데시네마(매표소)": {
       "company": "롯데",
@@ -6968,7 +6968,7 @@
       "label": "7F 층 안내도",
       "url": "floor-maps/hyundai/B00141000/7F.svg",
       "brands": [],
-      "signature": "4df9bdbd56d886c08f5cb2f15ab2fe45336952074d29969e52150f4d49f38bec"
+      "signature": "14c9ddff28571d24de41901fc6baef17947e002516dabf4a35ae419c144a6506"
     },
     "현대-B00141000|6F|6F 층 안내도": {
       "company": "현대",
@@ -7063,7 +7063,7 @@
       "label": "B3 층 안내도",
       "url": "floor-maps/hyundai/B00141000/B3.svg",
       "brands": [],
-      "signature": "1b5c4a1bff5f69a58cbe0b47ff8b9014193681d43874cab178f73b2fdd3786e5"
+      "signature": "3829faaac139ae7659cf3dfc45c29c3c51413917c0aacb815fb1174e9d0620ce"
     },
     "현대-B00141000|B4|B4 층 안내도": {
       "company": "현대",
