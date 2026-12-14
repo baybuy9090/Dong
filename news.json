@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-13T09:56:00.578Z",
+  "lastUpdated": "2026-12-14T10:32:47.242Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 19
+    "withNews": 17
   },
   "diagnostics": [
     {
@@ -25,7 +25,7 @@
         "띠어리 옴믴 패션",
         "Theory 남성 패션"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 18,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 12,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -561,36 +561,26 @@
   "data": {
     "타임옴므": [
       {
+        "title": "2026 패션비즈 베스트 브랜드 - 여성복 국내 컨템 1위 '타임'",
+        "link": "https://www.fashionbiz.co.kr/article/231805",
+        "source": "fashionbiz.co.kr",
+        "pubDate": "2026-12-13T23:00:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "협업·신제품"
+        ]
+      },
+      {
         "title": "하정우, ♥차정원과 프랑스 신혼여행설 돌더니…'로맨틱 어른 남자' [화...",
         "link": "https://www.xportsnews.com/article/2225165",
         "source": "xportsnews.com",
         "pubDate": "2026-12-02T07:56:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "[2026 패션비즈 어워즈 : 여성복] 마뗑킴 · 르메르 · 로라로라 NO.1",
-        "link": "https://www.fashionbiz.co.kr/article/231469",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-01T00:34:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
       }
     ],
-    "띠어리맨": [
-      {
-        "title": "[매치업] 이제는 경험…콘텐츠 확장하는 삼성물산 패션·LF",
-        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088927",
-        "source": "shinailbo.co.kr",
-        "pubDate": "2026-11-29T20:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장"
-        ]
-      }
-    ],
+    "띠어리맨": [],
     "솔리드옴므": [],
     "시스템옴므": [],
     "우영미": [
@@ -613,6 +603,14 @@
     ],
     "준지": [
       {
+        "title": "혜리 울컥하게 한 패션 서바이벌 '스타일 워즈' 종영",
+        "link": "https://www.bntnews.co.kr/article/view/bnt202612140143",
+        "source": "bntnews.co.kr",
+        "pubDate": "2026-12-14T00:44:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "Beyond Fashion: Collecting Culture and the Art of Everyday Style [KDF Tre...",
         "link": "http://www.kdfnews.com/news/articleView.html?idxno=192178",
         "source": "kdfnews.com",
@@ -629,14 +627,6 @@
         "events": [
           "협업·신제품"
         ]
-      },
-      {
-        "title": "‘스타일 워즈’ 종영 혜리, 첫 서바이벌 MC 마치고 스파이 아내로 돌아...",
-        "link": "https://www.wikitree.co.kr/articles/1182438",
-        "source": "wikitree.co.kr",
-        "pubDate": "2026-12-11T04:56:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "크림, K팝 아티스트부터 게임까지…글로벌 IP 카드 시장 공략",
@@ -686,14 +676,6 @@
     "송지오옴므": [],
     "스톤아일랜드": [
       {
-        "title": "\"40대는 후드티도 입지 마\" 금지 목록 우수수…2030 '영포티' 조롱, 왜",
-        "link": "https://www.mt.co.kr/society/2026/12/12/2026121015455731951",
-        "source": "mt.co.kr",
-        "pubDate": "2026-12-11T21:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "[이주의 공연]뮤지컬 '레베카' '크리스마스 캐럴' '시카고' 外",
         "link": "https://www.newsis.com/view/NISX20261204_0003896115",
         "source": "newsis.com",
@@ -712,20 +694,18 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "40대는 젊은척 하지 마라?…“후드티에 아이폰도, 성수동도 금지”",
-        "link": "https://www.etnews.com/20261130000332",
-        "source": "etnews.com",
-        "pubDate": "2026-11-30T05:13:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
       }
     ],
     "CP컴퍼니": [],
     "비이커": [
+      {
+        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
+        "link": "https://www.hankyung.com/article/2026120748161",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-07T08:48:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
         "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229436",
@@ -809,9 +789,9 @@
       },
       {
         "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OX3VmcFNjQ2N5Mk1uQW84RzV6T1VPcmtuS3hncGZzUkh4eF9nWWZJYlBMYXFiNjYyRmhtWmJHSHVIY3UxSF9ybnlXbjF0eGppVTZ2QXQtbGhOQ0Yz?oc=5",
-        "source": "부산파이낸셜뉴스",
-        "pubDate": "2026-12-06T09:37:00.000Z",
+        "link": "https://www.fnnews.com/news/202612061837161086",
+        "source": "fnnews.com",
+        "pubDate": "2026-12-06T09:38:00.000Z",
         "sentiment": "neutral",
         "events": [
           "신규 매장·팝업"
@@ -826,22 +806,6 @@
         "events": [
           "협업·신제품"
         ]
-      },
-      {
-        "title": "LF, 방한 외국인 쇼핑 혜택 확대…22개 브랜드·60여 개 매장 참여",
-        "link": "http://www.popcornnews.net/news/articleView.html?idxno=142033",
-        "source": "popcornnews.net",
-        "pubDate": "2026-11-30T01:48:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "TP '신클라우드', 국내 아웃도어·패션 브랜드 대상 영업 확대",
-        "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=401491",
-        "source": "fntoday.co.kr",
-        "pubDate": "2026-11-30T01:18:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "산드로옴므": [],
@@ -851,35 +815,6 @@
         "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229467",
         "source": "apparelnews.co.kr",
         "pubDate": "2026-12-07T13:06:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "외국인 매출 44% 뛴 LF, 글로벌 통신망 타고 K패션 고객 넓힌다",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215035",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-11-30T06:16:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF, 방한 외국인 쇼핑 혜택 확대…22개 브랜드·60여 개 매장 참여",
-        "link": "http://www.popcornnews.net/news/articleView.html?idxno=142033",
-        "source": "popcornnews.net",
-        "pubDate": "2026-11-30T01:48:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "LF, '인바운드 마케팅 강화'…글로벌 통신사 고객에 K쇼핑 혜택 확대",
-        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567387",
-        "source": "joongangenews.com",
-        "pubDate": "2026-11-30T01:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -900,70 +835,6 @@
         "pubDate": "2026-12-01T23:05:00.000Z",
         "sentiment": "neutral",
         "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF, 방한 외국인 겨냥 '원더조이' 제휴…22개 브랜드 쇼핑 혜택",
-        "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=363431",
-        "source": "biztribune.co.kr",
-        "pubDate": "2026-11-30T06:58:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "외국인 매출 44% 뛴 LF, 글로벌 통신망 타고 K패션 고객 넓힌다",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=215035",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-11-30T06:16:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "[똑똑한소비] 노랑풍선, 아고다, 한국관광공사 ‘F.R.A.M.I.N.G.’, 이랜드...",
-        "link": "https://www.ekn.kr/web/view.php?key=20261130029296636",
-        "source": "ekn.kr",
-        "pubDate": "2026-11-30T06:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "외국인 관광객 2000만 시대… LF, 글로벌 고객 접점 확대",
-        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732394",
-        "source": "the-biz.co.kr",
-        "pubDate": "2026-11-30T02:14:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF, 외국인 매출 44% 증가…LG유플러스와 방한 관광객 공략 강화",
-        "link": "https://sateconomy.co.kr/news/view/1065576804976758",
-        "source": "sateconomy.co.kr",
-        "pubDate": "2026-11-30T02:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "방한객 2천만 시대에 달라진 패션 마케팅···외국인 공략 '고삐'",
-        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498505",
-        "source": "enewstoday.co.kr",
-        "pubDate": "2026-11-30T01:40:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
           "실적·성장"
         ]
       }
@@ -993,24 +864,17 @@
     ],
     "슬로웨어": [],
     "지제로": [],
-    "POTTERY": [
-      {
-        "title": "[2026 패션비즈 어워즈 : 남성복] 지오지아 · 포터리 · 폴로랄프로렌 1위",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Mb1NIaHdxSklKODBiRzgwb21iR19kLTJpWDZNbkgzM2lZUC10MGhVSGJpekNMZjFLTWdrSnhiUTZ1MTF2TW5BU1N3UEZ6Tkh2?oc=5",
-        "source": "패션비즈",
-        "pubDate": "2026-11-30T08:00:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      }
-    ],
+    "POTTERY": [],
     "캡틴선샤인": [
       {
-        "title": "빈지노에게 '빈지노스러움'이란 뭐라고 생각하는지 물었다",
-        "link": "https://www.esquirekorea.co.kr/article/1913782",
-        "source": "esquirekorea.co.kr",
-        "pubDate": "2026-11-30T04:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
+        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
+        "link": "https://www.hankyung.com/article/2026120748161",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-07T08:48:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
       }
     ],
     "PAF": [
@@ -1044,17 +908,6 @@
         "pubDate": "2026-12-10T01:56:00.000Z",
         "sentiment": "positive",
         "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "헬리녹스, 기어 매출 700억원대 전망",
-        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892394",
-        "source": "hansbiz.co.kr",
-        "pubDate": "2026-12-09T23:32:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품",
           "실적·성장"
         ]
       },
