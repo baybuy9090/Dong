@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T18:09:24.739Z",
+  "lastUpdated": "2026-12-16T10:55:51.207Z",
   "comparisonAsOf": "2026-11-30",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-11-30",
@@ -7,202 +7,147 @@
     "new": 3,
     "exit": 1,
     "pending": 0,
-    "stale": 163
+    "stale": 320
   },
   "health": {
-    "status": "ok",
-    "issues": []
+    "status": "degraded",
+    "issues": [
+      "롯데 수집 품질 게이트 실패: 정상 1/161, 이상 지점 19/19"
+    ]
   },
   "diagnostics": [
     {
       "storeId": "롯데-0013",
       "company": "롯데",
       "store": "강남점",
-      "status": "ok",
-      "brands": 6,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0333",
       "company": "롯데",
       "store": "광복점",
-      "status": "ok",
-      "brands": 1,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0007",
       "company": "롯데",
       "store": "광주점",
-      "status": "ok",
-      "brands": 6,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0022",
       "company": "롯데",
       "store": "노원점",
-      "status": "ok",
-      "brands": 6,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0023",
       "company": "롯데",
       "store": "대구점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0399",
       "company": "롯데",
       "store": "동탄점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0001",
       "company": "롯데",
       "store": "본점",
-      "status": "ok",
-      "brands": 20,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0005",
       "company": "롯데",
       "store": "부산본점",
-      "status": "ok",
-      "brands": 20,
-      "successfulPages": 14,
-      "failedPages": 0,
-      "expectedPages": 14
+      "status": "error",
+      "error": "모든 층 호출 실패 (14/14)"
     },
     {
       "storeId": "롯데-0349",
       "company": "롯데",
       "store": "수원점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 15,
-      "failedPages": 0,
-      "expectedPages": 15
+      "status": "error",
+      "error": "모든 층 호출 실패 (15/15)"
     },
     {
       "storeId": "롯데-0010",
       "company": "롯데",
       "store": "영등포",
-      "status": "ok",
-      "brands": 2,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0015",
       "company": "롯데",
       "store": "울산점",
-      "status": "ok",
-      "brands": 0,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0344",
       "company": "롯데",
       "store": "인천점",
-      "status": "ok",
-      "brands": 16,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0011",
       "company": "롯데",
       "store": "일산",
-      "status": "ok",
-      "brands": 2,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0002",
       "company": "롯데",
       "store": "잠실점",
-      "status": "ok",
-      "brands": 22,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0348",
       "company": "롯데",
       "store": "잠실에비뉴엘",
-      "status": "ok",
-      "brands": 6,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0025",
       "company": "롯데",
       "store": "전주점",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0017",
       "company": "롯데",
       "store": "창원점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0004",
       "company": "롯데",
       "store": "청량리",
-      "status": "ok",
-      "brands": 1,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0341",
       "company": "롯데",
       "store": "평촌점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "현대-B00142000",
@@ -339,7 +284,7 @@
       "company": "신세계",
       "store": "강남",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00002\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00002\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00006",
@@ -360,14 +305,14 @@
       "company": "신세계",
       "store": "대구",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00013\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00013\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00060",
       "company": "신세계",
       "store": "대전",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00060\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00060\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00005",
@@ -388,14 +333,14 @@
       "company": "신세계",
       "store": "센텀",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00010",
       "company": "신세계",
       "store": "의정부",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00009",
@@ -409,7 +354,7 @@
       "company": "신세계",
       "store": "타임스퀘어",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00003\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00003\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00012",
@@ -440,8 +385,9 @@
       "storeId": "롯데-0013",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -449,8 +395,9 @@
       "storeId": "롯데-0013",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -458,8 +405,9 @@
       "storeId": "롯데-0013",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -467,8 +415,9 @@
       "storeId": "롯데-0013",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -476,8 +425,9 @@
       "storeId": "롯데-0013",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -485,8 +435,9 @@
       "storeId": "롯데-0013",
       "brand": "이로맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -494,8 +445,9 @@
       "storeId": "롯데-0333",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -503,8 +455,9 @@
       "storeId": "롯데-0007",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -512,8 +465,9 @@
       "storeId": "롯데-0007",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -521,8 +475,9 @@
       "storeId": "롯데-0007",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -530,8 +485,9 @@
       "storeId": "롯데-0007",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -539,8 +495,9 @@
       "storeId": "롯데-0007",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -548,8 +505,9 @@
       "storeId": "롯데-0007",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -557,8 +515,9 @@
       "storeId": "롯데-0022",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -566,8 +525,9 @@
       "storeId": "롯데-0022",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -575,8 +535,9 @@
       "storeId": "롯데-0022",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -584,8 +545,9 @@
       "storeId": "롯데-0022",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -593,8 +555,9 @@
       "storeId": "롯데-0022",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -602,8 +565,9 @@
       "storeId": "롯데-0022",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -611,8 +575,9 @@
       "storeId": "롯데-0023",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -620,8 +585,9 @@
       "storeId": "롯데-0023",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -629,8 +595,9 @@
       "storeId": "롯데-0023",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -638,8 +605,9 @@
       "storeId": "롯데-0023",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -647,8 +615,9 @@
       "storeId": "롯데-0023",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -656,8 +625,9 @@
       "storeId": "롯데-0023",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -665,8 +635,9 @@
       "storeId": "롯데-0023",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -674,8 +645,9 @@
       "storeId": "롯데-0023",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -683,8 +655,9 @@
       "storeId": "롯데-0399",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -692,8 +665,9 @@
       "storeId": "롯데-0399",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -701,8 +675,9 @@
       "storeId": "롯데-0399",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -710,8 +685,9 @@
       "storeId": "롯데-0399",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -719,8 +695,9 @@
       "storeId": "롯데-0399",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -728,8 +705,9 @@
       "storeId": "롯데-0399",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -737,8 +715,9 @@
       "storeId": "롯데-0399",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -746,8 +725,9 @@
       "storeId": "롯데-0399",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -755,8 +735,9 @@
       "storeId": "롯데-0399",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -764,8 +745,9 @@
       "storeId": "롯데-0399",
       "brand": "우영미",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -773,8 +755,9 @@
       "storeId": "롯데-0001",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -782,8 +765,9 @@
       "storeId": "롯데-0001",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -791,8 +775,9 @@
       "storeId": "롯데-0001",
       "brand": "수트서플라이",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -800,8 +785,9 @@
       "storeId": "롯데-0001",
       "brand": "산드로옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -809,8 +795,9 @@
       "storeId": "롯데-0001",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -818,8 +805,9 @@
       "storeId": "롯데-0001",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -827,8 +815,9 @@
       "storeId": "롯데-0001",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -836,8 +825,9 @@
       "storeId": "롯데-0001",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -845,8 +835,9 @@
       "storeId": "롯데-0001",
       "brand": "맨메이드카페",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -854,8 +845,9 @@
       "storeId": "롯데-0001",
       "brand": "슬로웨어",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -863,8 +855,9 @@
       "storeId": "롯데-0001",
       "brand": "아스페시",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -872,8 +865,9 @@
       "storeId": "롯데-0001",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -881,8 +875,9 @@
       "storeId": "롯데-0001",
       "brand": "아페쎄맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -906,8 +901,9 @@
       "storeId": "롯데-0001",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -915,8 +911,9 @@
       "storeId": "롯데-0001",
       "brand": "비이커",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -924,8 +921,9 @@
       "storeId": "롯데-0001",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -933,8 +931,9 @@
       "storeId": "롯데-0001",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -942,8 +941,9 @@
       "storeId": "롯데-0001",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -951,8 +951,19 @@
       "storeId": "롯데-0001",
       "brand": "우영미",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
+    },
+    {
+      "company": "롯데",
+      "store": "본점",
+      "brand": "바버",
+      "storeId": "롯데-0001",
+      "sales": "",
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -960,8 +971,9 @@
       "storeId": "롯데-0005",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -969,8 +981,9 @@
       "storeId": "롯데-0005",
       "brand": "톰그레이하운드맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -978,8 +991,9 @@
       "storeId": "롯데-0005",
       "brand": "플랫폼플레이스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -987,8 +1001,9 @@
       "storeId": "롯데-0005",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -996,8 +1011,9 @@
       "storeId": "롯데-0005",
       "brand": "수트서플라이",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1005,8 +1021,9 @@
       "storeId": "롯데-0005",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1014,8 +1031,9 @@
       "storeId": "롯데-0005",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1023,8 +1041,9 @@
       "storeId": "롯데-0005",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1032,8 +1051,9 @@
       "storeId": "롯데-0005",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1041,8 +1061,9 @@
       "storeId": "롯데-0005",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1050,8 +1071,9 @@
       "storeId": "롯데-0005",
       "brand": "슬로웨어",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1059,8 +1081,9 @@
       "storeId": "롯데-0005",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1068,8 +1091,9 @@
       "storeId": "롯데-0005",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1077,8 +1101,9 @@
       "storeId": "롯데-0005",
       "brand": "비이커",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1086,8 +1111,9 @@
       "storeId": "롯데-0005",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1095,8 +1121,9 @@
       "storeId": "롯데-0005",
       "brand": "이로맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1104,8 +1131,9 @@
       "storeId": "롯데-0005",
       "brand": "지제로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1113,8 +1141,9 @@
       "storeId": "롯데-0005",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1122,8 +1151,9 @@
       "storeId": "롯데-0005",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1131,8 +1161,9 @@
       "storeId": "롯데-0005",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1140,8 +1171,9 @@
       "storeId": "롯데-0349",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1149,8 +1181,9 @@
       "storeId": "롯데-0349",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1158,8 +1191,9 @@
       "storeId": "롯데-0349",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1167,8 +1201,9 @@
       "storeId": "롯데-0349",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1176,8 +1211,9 @@
       "storeId": "롯데-0349",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1185,8 +1221,9 @@
       "storeId": "롯데-0349",
       "brand": "이로맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1194,8 +1231,9 @@
       "storeId": "롯데-0349",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1203,8 +1241,9 @@
       "storeId": "롯데-0349",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1212,8 +1251,9 @@
       "storeId": "롯데-0349",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1221,8 +1261,9 @@
       "storeId": "롯데-0349",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1230,8 +1271,9 @@
       "storeId": "롯데-0010",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1239,16 +1281,17 @@
       "storeId": "롯데-0010",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
       "store": "울산점",
       "storeId": "롯데-0015",
-      "brand": "(확인된 브랜드 없음)",
+      "brand": "(오류)",
       "sales": "",
-      "note": "확인"
+      "note": "모든 층 호출 실패 (10/10)"
     },
     {
       "company": "롯데",
@@ -1256,8 +1299,9 @@
       "storeId": "롯데-0344",
       "brand": "톰그레이하운드맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1265,8 +1309,9 @@
       "storeId": "롯데-0344",
       "brand": "수트서플라이",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1274,8 +1319,9 @@
       "storeId": "롯데-0344",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1283,8 +1329,9 @@
       "storeId": "롯데-0344",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1292,8 +1339,9 @@
       "storeId": "롯데-0344",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1301,8 +1349,9 @@
       "storeId": "롯데-0344",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1310,8 +1359,9 @@
       "storeId": "롯데-0344",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1319,8 +1369,9 @@
       "storeId": "롯데-0344",
       "brand": "아페쎄맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1328,8 +1379,9 @@
       "storeId": "롯데-0344",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1337,8 +1389,9 @@
       "storeId": "롯데-0344",
       "brand": "비이커",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1346,8 +1399,9 @@
       "storeId": "롯데-0344",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1355,8 +1409,9 @@
       "storeId": "롯데-0344",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1364,8 +1419,9 @@
       "storeId": "롯데-0344",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1373,8 +1429,9 @@
       "storeId": "롯데-0344",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1382,8 +1439,9 @@
       "storeId": "롯데-0344",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1391,8 +1449,9 @@
       "storeId": "롯데-0344",
       "brand": "우영미",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1400,8 +1459,9 @@
       "storeId": "롯데-0011",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1409,8 +1469,9 @@
       "storeId": "롯데-0011",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1429,8 +1490,9 @@
       "storeId": "롯데-0002",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1438,8 +1500,9 @@
       "storeId": "롯데-0002",
       "brand": "톰그레이하운드맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1447,8 +1510,9 @@
       "storeId": "롯데-0002",
       "brand": "수트서플라이",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1456,8 +1520,9 @@
       "storeId": "롯데-0002",
       "brand": "산드로옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1465,8 +1530,9 @@
       "storeId": "롯데-0002",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1474,8 +1540,9 @@
       "storeId": "롯데-0002",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1483,8 +1550,9 @@
       "storeId": "롯데-0002",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1492,8 +1560,9 @@
       "storeId": "롯데-0002",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1501,8 +1570,9 @@
       "storeId": "롯데-0002",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1510,8 +1580,9 @@
       "storeId": "롯데-0002",
       "brand": "맨온더분",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1519,8 +1590,9 @@
       "storeId": "롯데-0002",
       "brand": "슬로웨어",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1528,8 +1600,9 @@
       "storeId": "롯데-0002",
       "brand": "알레그리",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1537,8 +1610,9 @@
       "storeId": "롯데-0002",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1557,8 +1631,9 @@
       "storeId": "롯데-0002",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1566,8 +1641,9 @@
       "storeId": "롯데-0002",
       "brand": "비이커",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1575,8 +1651,9 @@
       "storeId": "롯데-0002",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1584,8 +1661,9 @@
       "storeId": "롯데-0002",
       "brand": "이로맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1604,8 +1682,9 @@
       "storeId": "롯데-0002",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1613,8 +1692,9 @@
       "storeId": "롯데-0002",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1622,8 +1702,9 @@
       "storeId": "롯데-0348",
       "brand": "CP컴퍼니",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1631,8 +1712,9 @@
       "storeId": "롯데-0348",
       "brand": "스톤아일랜드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1640,8 +1722,9 @@
       "storeId": "롯데-0348",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1649,8 +1732,9 @@
       "storeId": "롯데-0348",
       "brand": "우영미",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1658,8 +1742,9 @@
       "storeId": "롯데-0348",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1667,8 +1752,9 @@
       "storeId": "롯데-0348",
       "brand": "TEN-C",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1676,8 +1762,9 @@
       "storeId": "롯데-0025",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1685,8 +1772,9 @@
       "storeId": "롯데-0025",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1694,8 +1782,9 @@
       "storeId": "롯데-0025",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1703,8 +1792,9 @@
       "storeId": "롯데-0025",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1712,8 +1802,9 @@
       "storeId": "롯데-0025",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1721,8 +1812,9 @@
       "storeId": "롯데-0025",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1730,8 +1822,9 @@
       "storeId": "롯데-0025",
       "brand": "준지",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1739,8 +1832,9 @@
       "storeId": "롯데-0017",
       "brand": "질스튜어트뉴욕",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1748,8 +1842,9 @@
       "storeId": "롯데-0017",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1757,8 +1852,9 @@
       "storeId": "롯데-0017",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1766,8 +1862,9 @@
       "storeId": "롯데-0017",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1775,8 +1872,9 @@
       "storeId": "롯데-0017",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1784,8 +1882,9 @@
       "storeId": "롯데-0017",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1793,8 +1892,9 @@
       "storeId": "롯데-0017",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1802,8 +1902,9 @@
       "storeId": "롯데-0017",
       "brand": "송지오옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1811,8 +1912,9 @@
       "storeId": "롯데-0017",
       "brand": "바버",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1820,8 +1922,9 @@
       "storeId": "롯데-0004",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1829,8 +1932,9 @@
       "storeId": "롯데-0341",
       "brand": "솔리드옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1838,8 +1942,9 @@
       "storeId": "롯데-0341",
       "brand": "시스템옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1847,8 +1952,9 @@
       "storeId": "롯데-0341",
       "brand": "지오송지오",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1856,8 +1962,9 @@
       "storeId": "롯데-0341",
       "brand": "클럽모나코",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1865,8 +1972,9 @@
       "storeId": "롯데-0341",
       "brand": "DKNY맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1874,8 +1982,9 @@
       "storeId": "롯데-0341",
       "brand": "타임옴므",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1883,8 +1992,9 @@
       "storeId": "롯데-0341",
       "brand": "띠어리맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1892,8 +2002,9 @@
       "storeId": "롯데-0341",
       "brand": "이로맨",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-11-30 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4973,15 +5084,6 @@
       "note": "수집 오류 - 직전 정상값 유지",
       "comparisonCheck": "2026-11-30 입점",
       "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "본점",
-      "brand": "바버",
-      "storeId": "롯데-0001",
-      "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-11-30 입점"
     },
     {
       "company": "신세계",
