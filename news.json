@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-15T16:28:34.353Z",
+  "lastUpdated": "2026-12-16T10:07:23.333Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 17
+    "withNews": 19
   },
   "diagnostics": [
     {
@@ -12,7 +12,7 @@
         "타임옴므",
         "타임옴므 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 18,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -283,7 +283,7 @@
         "클럽모나코",
         "클럽모나코 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -361,7 +361,7 @@
         "캡틴선샤인",
         "캡틴선샤인 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -425,7 +425,7 @@
         "에잇디비젼 패션",
         "8DIVISION 패션"
       ],
-      "candidates": 5,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -482,6 +482,14 @@
     }
   ],
   "industry": [
+    {
+      "title": "포근한 12월, 백화점도 '직격탄'…연말 특수 무색",
+      "link": "http://www.ktnews.com/news/articleView.html?idxno=150978",
+      "source": "ktnews.com",
+      "pubDate": "2026-12-16T08:24:00.000Z",
+      "sentiment": "negative",
+      "events": []
+    },
     {
       "title": "경쟁사 매장까지 진출…백화점업계, 패션 직영 사업 확대",
       "link": "http://www.4th.kr/news/articleView.html?idxno=2124188",
@@ -546,33 +554,40 @@
       "pubDate": "2026-12-08T06:20:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "토니웩, 전 세계 15개국 60개 거래처 확보… 수출 100만 달러 돌파",
-      "link": "https://www.fashionbiz.co.kr/article/231679",
-      "source": "fashionbiz.co.kr",
-      "pubDate": "2026-12-08T00:34:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "협업·신제품"
-      ]
     }
   ],
   "data": {
-    "타임옴므": [
-      {
-        "title": "하정우, ♥차정원과 프랑스 신혼여행설 돌더니…'로맨틱 어른 남자' [화...",
-        "link": "https://www.xportsnews.com/article/2225165",
-        "source": "xportsnews.com",
-        "pubDate": "2026-12-02T07:56:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      }
-    ],
+    "타임옴므": [],
     "띠어리맨": [],
     "솔리드옴므": [],
     "시스템옴므": [],
     "우영미": [
+      {
+        "title": "'서류 대신 상담' 충북 자활지원 방식 바꾼다",
+        "link": "https://www.bzeronews.com/news/articleView.html?idxno=826888",
+        "source": "bzeronews.com",
+        "pubDate": "2026-12-16T07:32:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "충북도, 내년 모든 저소득층 자활 현장에 AI 활용 프로그램 도입",
+        "link": "https://www.news1.kr/local/sejong-chungbuk/6388572",
+        "source": "news1.kr",
+        "pubDate": "2026-12-16T01:53:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "K가방 아베크백, 파리 럭셔리 백화점 문턱 넘다",
+        "link": "https://www.sedaily.com/article/20127129?ref=naver",
+        "source": "sedaily.com",
+        "pubDate": "2026-12-15T22:01:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "입점·유통"
+        ]
+      },
       {
         "title": "[우영미] WOOYOUNGMI STAGE 01 - THE VOLUNTEERS - Radio, Pinktop",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5U3lreVdreVMwTUl1RWtqcWJ4TWFxNFlFUm9rMDVKb2dPdGtZVnR0aHRnMlBuUWVoSWlPMkZ5Z182SGd4NmppeFhXOFYxalExdmNwbFlQc2FzYXZ2R0ZTVmZCN2EzNTNnNDFQWGZtRFFsYXVHeDA0Ym1YZw?oc=5",
@@ -667,8 +682,25 @@
         ]
       }
     ],
-    "CP컴퍼니": [],
+    "CP컴퍼니": [
+      {
+        "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
+        "source": "PAP Magazine",
+        "pubDate": "2026-12-16T00:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
     "비이커": [
+      {
+        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
+        "link": "https://www.hankyung.com/article/2026120748161",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-07T08:48:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
         "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229436",
@@ -679,9 +711,9 @@
       },
       {
         "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0bkhFLW43US1EWjFudDhRYTEzbjFGSzJQTTd1LWVhTW55RjkxR2s4Z3JmTjFib3hYdEJsV1ItcmxKMk9VZHR5Y0RlQ05XQnZLTF9DVVR0dUFtQQ?oc=5",
-        "source": "파이낸셜뉴스",
-        "pubDate": "2026-12-03T08:00:00.000Z",
+        "link": "https://www.newsis.com/view/NISX20261203_0003893935",
+        "source": "newsis.com",
+        "pubDate": "2026-12-03T06:22:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -780,21 +812,22 @@
         "pubDate": "2026-12-07T13:06:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "운동화처럼 편한 구두가 뜬다…로퍼 매출 8배 뛴 LF, 아웃도어 브랜드까...",
-        "link": "https://www.greened.kr/news/articleView.html?idxno=356112",
-        "source": "greened.kr",
-        "pubDate": "2026-12-01T23:05:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "아스페시": [],
     "DKNY맨": [],
-    "클럽모나코": [],
+    "클럽모나코": [
+      {
+        "title": "앤처스, 롯데탑스 기흥점 이어 의왕점 '마크오프' 입점",
+        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229635",
+        "source": "apparelnews.co.kr",
+        "pubDate": "2026-12-14T05:46:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "입점·유통"
+        ]
+      }
+    ],
     "맨온더분": [
       {
         "title": "크리스 에반스, 서울서 맨온더분 착용",
@@ -827,7 +860,18 @@
         "events": []
       }
     ],
-    "캡틴선샤인": [],
+    "캡틴선샤인": [
+      {
+        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
+        "link": "https://www.hankyung.com/article/2026120748161",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-07T08:48:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      }
+    ],
     "PAF": [
       {
         "title": "문체부장관상 PAF 임동준 디자이너 영예",
@@ -872,6 +916,17 @@
           "협업·신제품",
           "실적·성장"
         ]
+      },
+      {
+        "title": "헬리녹스, 11월 누적 매출 666억원…최근 2년 연간 실적 넘어",
+        "link": "http://www.beyondpost.co.kr/view.php?ud=20261209152134867646a9e4dd7f_30",
+        "source": "beyondpost.co.kr",
+        "pubDate": "2026-12-09T06:26:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품",
+          "실적·성장"
+        ]
       }
     ],
     "에잇디비젼": [
@@ -895,37 +950,6 @@
         "events": [
           "신규 매장·팝업",
           "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "LF 킨, 클래식 슈즈 시장 공략…로퍼·옥스퍼드 매출 7배 성장",
-        "link": "http://www.inews24.com/view/2032964",
-        "source": "inews24.com",
-        "pubDate": "2026-12-02T05:59:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF 킨, 클래식 디자인에 기능성 더한 '아웃도어 포멀' 강화",
-        "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371077",
-        "source": "ftoday.co.kr",
-        "pubDate": "2026-12-02T01:00:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "\"편안하면서도 격식 있게\"…LF 킨, 아웃도어 포멀로 시장 공략",
-        "link": "https://www.news1.kr/industry/distribution/6372836",
-        "source": "news1.kr",
-        "pubDate": "2026-12-01T23:58:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
         ]
       }
     ],
