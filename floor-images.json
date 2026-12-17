@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T12:14:04.937Z",
+  "lastUpdated": "2026-12-17T07:02:54.107Z",
   "diagnostics": [
     {
       "storeId": "신세계-SC00002",
@@ -249,7 +249,8 @@
     {
       "storeId": "현대-B00121000",
       "store": "본점",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 10,
       "format": "svg"
     },
@@ -263,7 +264,8 @@
     {
       "storeId": "현대-B00140000",
       "store": "여의도",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 12,
       "format": "svg"
     },
