@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T10:07:23.333Z",
+  "lastUpdated": "2026-12-17T03:05:12.565Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 17,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -309,7 +309,7 @@
         "수트서플라이",
         "수트서플라이 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 1,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -425,7 +425,7 @@
         "에잇디비젼 패션",
         "8DIVISION 패션"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,30 @@
   ],
   "industry": [
     {
+      "title": "삼성패션연구소가 뽑은 2026년 패션산업 10대 이슈는?",
+      "link": "https://www.fashionbiz.co.kr/article/231942",
+      "source": "fashionbiz.co.kr",
+      "pubDate": "2026-12-17T02:56:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "[결산] 굿바이 2026년! 대한민국 패션시장을 뜨겁게 달군 패션 키워드 1...",
+      "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63517",
+      "source": "fashionn.com",
+      "pubDate": "2026-12-17T02:10:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "불확실성 뚫은 '연금술사'들…2026년 패션, 스포츠·외국인·팬덤이 판 ...",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69693",
+      "source": "newsroad.co.kr",
+      "pubDate": "2026-12-17T01:06:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "포근한 12월, 백화점도 '직격탄'…연말 특수 무색",
       "link": "http://www.ktnews.com/news/articleView.html?idxno=150978",
       "source": "ktnews.com",
@@ -526,34 +550,6 @@
         "협업·신제품",
         "실적·성장"
       ]
-    },
-    {
-      "title": "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
-      "link": "https://www.ekn.kr/web/view.php?key=20261210020201445",
-      "source": "ekn.kr",
-      "pubDate": "2026-12-10T07:40:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "토니웩, 제63회 무역의 날 '100만불 수출의 탑' 수상",
-      "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283201",
-      "source": "businesskorea.co.kr",
-      "pubDate": "2026-12-08T06:46:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "입점·유통",
-        "협업·신제품",
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "유니버설발레단 간판 이동탁, 16년 단원 생활 마침표… ‘호두까기인형...",
-      "link": "https://www.segye.com/newsView/20261208512231?OutUrl=naver",
-      "source": "segye.com",
-      "pubDate": "2026-12-08T06:20:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
@@ -562,6 +558,14 @@
     "솔리드옴므": [],
     "시스템옴므": [],
     "우영미": [
+      {
+        "title": "충북도, AI로 자활복지 혁신 가속화",
+        "link": "https://www.viva100.com/article/20261216501376",
+        "source": "viva100.com",
+        "pubDate": "2026-12-16T23:36:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
       {
         "title": "'서류 대신 상담' 충북 자활지원 방식 바꾼다",
         "link": "https://www.bzeronews.com/news/articleView.html?idxno=826888",
@@ -598,6 +602,31 @@
       }
     ],
     "준지": [
+      {
+        "title": "삼성패션연구소 \"내년 패션시장 2.2% 성장…브랜드 경쟁력 중요\"",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2032114",
+        "source": "m-i.kr",
+        "pubDate": "2026-12-17T00:16:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "입점·유통",
+          "리뉴얼·확장",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[Biz 포커스] 옷보다 취향, 상품보다 경험…2026 패션업계, 새로운 성장...",
+        "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103375",
+        "source": "newsian.co.kr",
+        "pubDate": "2026-12-16T23:34:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "입점·유통",
+          "리뉴얼·확장",
+          "실적·성장"
+        ]
+      },
       {
         "title": "혜리 울컥하게 한 패션 서바이벌 '스타일 워즈' 종영",
         "link": "https://www.bntnews.co.kr/article/view/bnt202612140143",
@@ -651,35 +680,33 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "청춘부장 스타일 100점…'스타일워즈' 우승 1억원 받았다",
-        "link": "https://www.newsis.com/view/NISX20261210_0003903268",
-        "source": "newsis.com",
-        "pubDate": "2026-12-10T02:23:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "명품 이어 러닝화까지 … 해외 브랜드 韓 직진출 러시",
-        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050080.html",
-        "source": "biz.newdaily.co.kr",
-        "pubDate": "2026-12-10T01:12:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "송지오옴므": [],
     "스톤아일랜드": [
       {
-        "title": "[이주의 공연]뮤지컬 '레베카' '크리스마스 캐럴' '시카고' 外",
-        "link": "https://www.newsis.com/view/NISX20261204_0003896115",
-        "source": "newsis.com",
-        "pubDate": "2026-12-04T15:05:00.000Z",
+        "title": "무신사, 중고 패션 플랫폼서 브랜드 이월 재고 판매..최대 90% 할인",
+        "link": "https://www.sportschosun.com/life/2026-12-17/202612170100101510007808",
+        "source": "sportschosun.com",
+        "pubDate": "2026-12-17T02:07:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "무신사 유즈드, 브랜드 재고 새 판로로…첫 '개러지 세일' 진행",
+        "link": "https://www.ddaily.co.kr/page/view/2026121710033228131",
+        "source": "ddaily.co.kr",
+        "pubDate": "2026-12-17T01:04:00.000Z",
         "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
+        "events": []
+      },
+      {
+        "title": "[유통갤러리] 롯데백화점, 다운부터 골프·키즈까지…연말 쇼핑 대축제...",
+        "link": "https://theviewers.co.kr/View.aspx?No=4362436",
+        "source": "theviewers.co.kr",
+        "pubDate": "2026-12-17T00:42:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "CP컴퍼니": [
@@ -693,6 +720,22 @@
       }
     ],
     "비이커": [
+      {
+        "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
+        "source": "slist.kr",
+        "pubDate": "2026-12-16T23:24:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "삼성물산 비이커·아미, 연말 맞아 ‘홀리데이’ 마케팅 전개",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ba1RjZGI5bjAzcG0tTlZPbkxNb3hVRDlaTVFTMnYyaUdodzFFSXJmRnpQU09YVGpXREFWLXBGd3BYMlBsbHdITGtHYlZqNVZCRFRFc3M3REJveGlRWU0zLWN0OE8zY2ZERHMzZ0FxWE15RkRQWEHSAWZBVV95cUxOcVRaMXhGcjM3Z0pHU3hFSjc5Y0V4ZEdDSkU1eVpZZVF4Q3FUS3A2MGhpOHFCYmRYZVdqbEpmU1IzaXdqRW01cUtONnRWOFR4RVR3aXI3clN4QVg5LWs1Zklyci13WWc?oc=5",
+        "source": "동아일보",
+        "pubDate": "2026-12-16T19:30:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
         "link": "https://www.hankyung.com/article/2026120748161",
@@ -745,20 +788,18 @@
     "이로맨": [],
     "지오송지오": [
       {
+        "title": "비만치료제 확산…패션 업계의 새로운 변수 되나",
+        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229487",
+        "source": "apparelnews.co.kr",
+        "pubDate": "2026-12-08T13:02:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "남성복, 겨울 특수 무색…지오송지오·트루젠만 성장",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xclFFbllWTERobXdKekszX01GaEstd2pUOHFSTm53ZVB6eTBYbHNCMUFkNFY4Z3QzaUJyd1BidlZTTUZzMjU0OW5RZ0p5dFFuU0hLU25EUkZtMV9tMFZtT0RGY0h6T1Z0?oc=5",
         "source": "한국섬유신문",
         "pubDate": "2026-12-08T08:45:18.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "2026년 결산 베스트오브베스트★송지오★",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150638",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-02T11:04:00.000Z",
         "sentiment": "positive",
         "events": [
           "실적·성장"
@@ -840,6 +881,14 @@
     ],
     "수트서플라이": [
       {
+        "title": "명품 이어 러닝화까지 … 해외 브랜드 韓 직진출 러시",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050080.html",
+        "source": "biz.newdaily.co.kr",
+        "pubDate": "2026-12-10T01:12:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "[단독] 삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5",
         "source": "뉴스1",
@@ -907,6 +956,17 @@
         ]
       },
       {
+        "title": "헬리녹스, 기어 매출 700억원대 전망",
+        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892394",
+        "source": "hansbiz.co.kr",
+        "pubDate": "2026-12-09T23:32:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "협업·신제품",
+          "실적·성장"
+        ]
+      },
+      {
         "title": "11개월 만에 전년 매출 돌파…헬리녹스, 올해 700억 달성 눈앞",
         "link": "https://www.mk.co.kr/article/12229968",
         "source": "mk.co.kr",
@@ -939,17 +999,6 @@
         "events": [
           "신규 매장·팝업",
           "실적·성장"
-        ]
-      },
-      {
-        "title": "킨, ‘아웃도어 포멀’ 앞세워 클래식 슈즈로 영역 확장",
-        "link": "https://www.fashionbiz.co.kr/article/231537",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-03T00:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장"
         ]
       }
     ],
