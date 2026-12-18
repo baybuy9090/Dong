@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T07:02:54.107Z",
+  "lastUpdated": "2026-12-18T06:26:25.244Z",
   "diagnostics": [
     {
       "storeId": "신세계-SC00002",
@@ -242,15 +242,15 @@
     {
       "storeId": "현대-B00141000",
       "store": "미아",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 16,
       "format": "svg"
     },
     {
       "storeId": "현대-B00121000",
       "store": "본점",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 10,
       "format": "svg"
     },
@@ -264,15 +264,15 @@
     {
       "storeId": "현대-B00140000",
       "store": "여의도",
-      "status": "stale",
-      "error": "fetch failed",
+      "status": "ok",
       "floors": 12,
       "format": "svg"
     },
     {
       "storeId": "현대-B00129000",
       "store": "울산",
-      "status": "ok",
+      "status": "stale",
+      "error": "fetch failed",
       "floors": 20,
       "format": "svg"
     },
