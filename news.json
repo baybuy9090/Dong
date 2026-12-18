@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T03:05:12.565Z",
+  "lastUpdated": "2026-12-18T01:59:20.910Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 15,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -258,7 +258,7 @@
         "아스페시",
         "아스페시 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -270,7 +270,7 @@
       "queries": [
         "DKNY 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -361,7 +361,7 @@
         "캡틴선샤인",
         "캡틴선샤인 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -399,7 +399,7 @@
         "이스트로그 패션",
         "프레이트 패션"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -483,10 +483,30 @@
   ],
   "industry": [
     {
-      "title": "삼성패션연구소가 뽑은 2026년 패션산업 10대 이슈는?",
-      "link": "https://www.fashionbiz.co.kr/article/231942",
-      "source": "fashionbiz.co.kr",
-      "pubDate": "2026-12-17T02:56:00.000Z",
+      "title": "헤지스골프, ‘오프시즌’ 컬렉션 출시...겨울 아우터 5단계 세분화",
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229731",
+      "source": "apparelnews.co.kr",
+      "pubDate": "2026-12-18T01:26:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "협업·신제품"
+      ]
+    },
+    {
+      "title": "정유경 '10년 전문관' 결실…韓 백화점 첫 '4조 시대'",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572013",
+      "source": "joongangenews.com",
+      "pubDate": "2026-12-18T00:08:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "삼성패션연구소, 2026년 패션산업 10대 이슈 공개...키워드 '연금술사'",
+      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56135",
+      "source": "koreareport.co.kr",
+      "pubDate": "2026-12-17T15:34:00.000Z",
       "sentiment": "neutral",
       "events": []
     },
@@ -529,27 +549,6 @@
       "pubDate": "2026-12-15T01:44:00.000Z",
       "sentiment": "positive",
       "events": []
-    },
-    {
-      "title": "[유통딜리버리] 이마트ㆍ보틀벙커ㆍ롯데마트ㆍ세븐일레븐ㆍGS샵ㆍ무신...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150831490530280",
-      "source": "dnews.co.kr",
-      "pubDate": "2026-12-15T00:02:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "\"일상 경계 허물고, 문화까지 입었다\"... 연말 패션 차별화 눈길 [최기자...",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204818",
-      "source": "meconomynews.com",
-      "pubDate": "2026-12-13T01:06:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "협업·신제품",
-        "실적·성장"
-      ]
     }
   ],
   "data": {
@@ -603,10 +602,10 @@
     ],
     "준지": [
       {
-        "title": "삼성패션연구소 \"내년 패션시장 2.2% 성장…브랜드 경쟁력 중요\"",
-        "link": "https://www.m-i.kr/news/articleView.html?idxno=2032114",
-        "source": "m-i.kr",
-        "pubDate": "2026-12-17T00:16:00.000Z",
+        "title": "삼성패션연구소, 내년 국내 패션시장 2.2% 성장 전망",
+        "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142836",
+        "source": "newslock.co.kr",
+        "pubDate": "2026-12-17T05:14:00.000Z",
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
@@ -654,49 +653,55 @@
         ]
       },
       {
-        "title": "크림, K팝 아티스트부터 게임까지…글로벌 IP 카드 시장 공략",
-        "link": "https://www.etnews.com/20261211000088",
-        "source": "etnews.com",
-        "pubDate": "2026-12-11T01:15:00.000Z",
+        "title": "나이스고스트클럽, 이토 준지의 호러에 산리오를 입히다",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Zk1sWXNxVGdZWWdNQ19MYWdVbUZFNXM2cXA5bWtIUmpZVW9KT2ZRN01xdVFfRnRxZmdKVW9jM1hkekQzRU11QjA4ZFhmOEdoaWFvNE5sYmRLME85V05BSURXanJ3eXJw?oc=5",
+        "source": "한국섬유신문",
+        "pubDate": "2026-12-08T04:55:40.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "“패션 넘어 컬렉터블 문화 중심으로”… 크림, 글로벌 IP 카드 라인업 ...",
-        "link": "https://www.wikitree.co.kr/articles/1182343",
-        "source": "wikitree.co.kr",
-        "pubDate": "2026-12-11T01:10:00.000Z",
-        "sentiment": "positive",
+        "title": "나고클, 이토 준지×산리오캐릭터즈와 함께한 홀리데이 컬렉션 발매",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EWGY5MTdvc3VhUUVxTVFwTEVBZktsMlgtdURPaEJodXR6R1BFb3dhWFVkLWYxVHg1bFpaNzMwNlBwbzNJODFkd0hhd19sazNw?oc=5",
+        "source": "패션비즈",
+        "pubDate": "2026-12-08T02:04:13.000Z",
+        "sentiment": "neutral",
         "events": [
           "협업·신제품"
         ]
       },
       {
-        "title": "크림, 트레이딩 카드 거래액 208배↑…글로벌 IP 확대",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01948326645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "2026-12-10T23:48:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
+        "title": "휠라 이름 뗀 미스토…마뗑킴·준지로 중화권 사업 키운다",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXgxeFByc1ZXbmtQSC1ub21UY0owMnY5MlJQRDRyUTlPUTN1SWhXMGNEd2UxdmpDNkZhSFk0NWJqYmtiWElTSGgzTkdLQ1JFX3RHNURDa0l0UWV4UlN1dXVFVHlpSkd0M2h1ZjhaQlVJUVNhRHhoYU9vS2k4dEpuU3BrQXl1SHJjMGdF?oc=5",
+        "source": "글로벌이코노믹",
+        "pubDate": "2026-12-07T06:59:28.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "송지오옴므": [],
     "스톤아일랜드": [
       {
-        "title": "무신사, 중고 패션 플랫폼서 브랜드 이월 재고 판매..최대 90% 할인",
-        "link": "https://www.sportschosun.com/life/2026-12-17/202612170100101510007808",
-        "source": "sportschosun.com",
-        "pubDate": "2026-12-17T02:07:00.000Z",
+        "title": "이월 재고도 '무신사 유즈드'로…9개 브랜드 최대 90% 할인",
+        "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322326",
+        "source": "wolyo.co.kr",
+        "pubDate": "2026-12-17T13:00:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "무신사 유즈드, 브랜드 재고 새 판로로…첫 '개러지 세일' 진행",
-        "link": "https://www.ddaily.co.kr/page/view/2026121710033228131",
-        "source": "ddaily.co.kr",
-        "pubDate": "2026-12-17T01:04:00.000Z",
+        "title": "[유통 레이더] 아모레퍼시픽·아모레퍼시픽미술관·무신사, 고객 공략…...",
+        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204497",
+        "source": "thevaluenews.co.kr",
+        "pubDate": "2026-12-17T04:50:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "무신사, 브랜드 이월 재고 중고시장서 판다…새 판로 마련",
+        "link": "http://www.ktnews.com/news/articleView.html?idxno=150996",
+        "source": "ktnews.com",
+        "pubDate": "2026-12-17T00:58:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -721,6 +726,32 @@
     ],
     "비이커": [
       {
+        "title": "[오늘의 특가] 크린랩, 공식몰서 ‘연말 마지막 빅 세일’ 프로모션 진...",
+        "link": "https://www.ibabynews.com/news/articleView.html?idxno=158425",
+        "source": "ibabynews.com",
+        "pubDate": "2026-12-17T06:20:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "올해 패션 산업 키워드는 '연금술사'…\"익숙한 재료에 새 가치\"",
+        "link": "https://news.tf.co.kr/read/economy/2402380.htm",
+        "source": "news.tf.co.kr",
+        "pubDate": "2026-12-17T05:29:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "리뉴얼·확장"
+        ]
+      },
+      {
+        "title": "크리스마스를 손꼽아 기다리며 듣는 K-캐럴 4 | 마리끌레르 코리아",
+        "link": "https://www.marieclairekorea.com/culture/2026/12/k-carol/?utm_source=naver&utm_medium=partnership",
+        "source": "marieclairekorea.com",
+        "pubDate": "2026-12-17T04:42:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
         "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
         "source": "slist.kr",
@@ -737,27 +768,11 @@
         "events": []
       },
       {
-        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
-        "link": "https://www.hankyung.com/article/2026120748161",
-        "source": "hankyung.com",
-        "pubDate": "2026-12-07T08:48:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "스튜디오 니콜슨, ‘1686 파트너스’로부터 전략적 투자 유치",
         "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229436",
         "source": "apparelnews.co.kr",
         "pubDate": "2026-12-04T05:42:00.000Z",
         "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
-        "link": "https://www.newsis.com/view/NISX20261203_0003893935",
-        "source": "newsis.com",
-        "pubDate": "2026-12-03T06:22:00.000Z",
-        "sentiment": "neutral",
         "events": []
       }
     ],
@@ -829,6 +844,14 @@
     "산드로옴므": [],
     "알레그리": [
       {
+        "title": "알레그리, DAZN 인터뷰 도중 \"트로피 18개 땄는데\" 소리 질러",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XMnpXcFBvcVc2cW5xNllkNmdINmpqcFUyNjhWQ3dsbmlmWUtYOGNwVm1peTBmNlI0aWE2Q2FPN0pvb1pSUnNNekRiTlBvOVE?oc=5",
+        "source": "懂球帝",
+        "pubDate": "2026-12-14T14:37:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "가제타 델로 스포르트 1면: 아모링 출발, 알레그리 잔류",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrb2hYUE83Y2tKNmQ5VTlFOVd6R1NEcUlWTnpsME1JVHNtSllpdU5aYk1lcWZtX3hfekkzcUx1SGJ2U3NQNWtqQUowNmV3QkpaMTk1a2l6TQ?oc=5",
         "source": "懂球帝",
@@ -855,8 +878,58 @@
         "events": []
       }
     ],
-    "아스페시": [],
-    "DKNY맨": [],
+    "아스페시": [
+      {
+        "title": "상미당홀딩스 스타벅스 쿠팡 外(여기 유통 이슈)",
+        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087466",
+        "source": "newsclaim.co.kr",
+        "pubDate": "2026-12-17T08:20:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "[유통 레이더] 한섬·교촌에프앤비·파리바게뜨, 연말 행보… 해외패션...",
+        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204494",
+        "source": "thevaluenews.co.kr",
+        "pubDate": "2026-12-17T08:20:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[뉴스워커_한섬] 무스너클·아워레가시 등 해외패션 20개 브랜드 최대 3...",
+        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520412",
+        "source": "newsworker.co.kr",
+        "pubDate": "2026-12-17T07:28:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "한섬, 해외 패션 브랜드 20개 참여하는 시즌 오프 진행",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216739",
+        "source": "thefirstmedia.net",
+        "pubDate": "2026-12-17T06:41:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "'취향 저격' 더현대 하이, 스마트앱어워드 최고대상",
+        "link": "https://www.newsis.com/view/NISX20261217_0003912821",
+        "source": "newsis.com",
+        "pubDate": "2026-12-17T01:27:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      }
+    ],
+    "DKNY맨": [
+      {
+        "title": "[뉴스워커_한섬] 무스너클·아워레가시 등 해외패션 20개 브랜드 최대 3...",
+        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520412",
+        "source": "newsworker.co.kr",
+        "pubDate": "2026-12-17T07:28:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      }
+    ],
     "클럽모나코": [
       {
         "title": "앤처스, 롯데탑스 기흥점 이어 의왕점 '마크오프' 입점",
@@ -909,41 +982,21 @@
         "events": []
       }
     ],
-    "캡틴선샤인": [
-      {
-        "title": "취향소비 잡아라…한섬·삼성·LF '3색 전략'",
-        "link": "https://www.hankyung.com/article/2026120748161",
-        "source": "hankyung.com",
-        "pubDate": "2026-12-07T08:48:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      }
-    ],
+    "캡틴선샤인": [],
     "PAF": [
       {
-        "title": "문체부장관상 PAF 임동준 디자이너 영예",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VG5CNHg3bVdRSUtfcmNweW0xVkVjbzFkNGFxNTU3em5VWFZYTXhKX1dZRDFFMjdoenp6N2pfR2JPN0dFMWlkemdrWWxWWEFkQzhVU1VOWEZ3VTJ5U2x5SXdpRmhiblE?oc=5",
-        "source": "국제섬유신문",
-        "pubDate": "2026-12-03T04:48:44.000Z",
+        "title": "올해 패션 산업 키워드는 '연금술사'…\"익숙한 재료에 새 가치\"",
+        "link": "https://news.tf.co.kr/read/economy/2402380.htm",
+        "source": "news.tf.co.kr",
+        "pubDate": "2026-12-17T05:29:00.000Z",
         "sentiment": "neutral",
-        "events": []
+        "events": [
+          "입점·유통"
+        ]
       }
     ],
     "TEN-C": [],
-    "이스트로그(프레이트)": [
-      {
-        "title": "무신사가 운영하는 편집숍 '무신사 엠프티'는 미국 클래식 패션 브랜드 '브룩스브라더스'와 국내 디자이너 브랜드 '이스트로그'의 26FW 협업 컬렉션을 단독 선발매한다고 5일 밝혔다.",
-        "link": "https://news.google.com/rss/articles/CBMi3AtBVV95cUxPVXhoTVdMZ1BvTTZPZjJtMS1qZkZtRG1vMVItZVJXLVoxQ1FPcjc1a1FtRlVwTlJSRnFYMm1UaXNzM0x2RXU1WHpkRlJDOVpKTTQwYUh3aXpVMkZTOHNXT1pOX1pXV3ZkanR6bjJGQm1LTTNvMzJ6NkxidmR4YzNFT21oUERla2p0cWlmRUwwQkpSOFgxMnJFVEhTN2tzUlFyOFp2cTJ6MGp0MnBhdjFReHJJZWZ3WU81TG9uQTJfUm1MNGpfeXlEMXhFc2tzOTZ5a0pJdktYTl9UdFFpZnd5ZVYtVWt1enA3bmhTTF8yc0tmaTZvaURkeFJGLTEtYzl4eWJsSDZUanlFMC1SM29WQy1NZWF2LU1ZTWMwTk43dE0wQzhRa25yUnpKWmFfaWJ0MGFXVXdheFpfUTY2LWpDQll4aG85S2Q0YURTUUlWQ3BHUTh6Q25JbVVkRnNWdDBJX3E2bGdjb0FISWZRenUxZWNKUkdlNk9EejVpb2ZhVzZjbU1FcV9TYlNmYlFNZVBQVHNIU3pqVGtWRElUSVQzN3Z2SGJLSEE3NGV3YXhrOVJKZmhpYXZ5dDRGdVUwMGRWc2VSXzh4REJaZ0owNHl0cEpvMzJkdDQ5dllmVTJhcXp1UDBLVlZGc0xEdnYzTVprRDBZdnQ3c0ZPRDBhSDRMSnA4OUw4WDQwdVNfVHc1WGJ5dk5GcEVRcHFuTFBod1dmcUllSFg1U1owVk1jMW43SXhqTURaSnd6OE1xbWgyNXBNbUpPWUx4Sndfd0xPWEtLWXNtTGhvVV9LUkEwcDNBSHVHUlNBd05Tc3EyLTdOT095QTc1TzFtSjYzR0g4NzkxS1NpVlBMYU1qSVF3bTF2cmtNRlhVbE16SXNqLUFDeGYxWWFodFpDcnNSLUpWNHNlNU5fRURsMVFqX0M4OEJ4ZzBUdUpPSjNTTkszRk1RbGdrZHVDQkQ5cXVpRllSQkJxdWowN2RVS1NFYTgyc3BYN1g4QldCSjluTVJuNnVjalpteVRreWVaQlFHTkRBaEY3MnBpT3VGa3lGTkVTV0RVekd2MlhGdWx6QWtuMjJvNHpTNjFKczdPYzFuRUxwWUl1d01WanViX05ROUlxdTVYa3dlWGFJNHVpdVRSNGJxbk9tcFRKNVFZcjZBZ3B3NlQwckRNTko5M2MyVXc4NkxrWFF4ckZVcnhUUHNxd3RLWHdrdVV1YnpKY09UOWlHbmNrTUF5dlJSVmRJQ1o0SENyRUFBeUxyaGVVUmFwWDdXdHg4VkhaaUpwcWFkRVhRRDZNU1lmdUFTSkV5WGJ1WUdGQUpSSVNuVUkyX0pJWmM0NTVTN0dtbzRhenlyYUJXSDh5RnJoTXJBcHVVOTJBQW1PZWZlRmhBWS0tNDRpclpkNXhKMFZLbU5iYzh1NFkxOHFabFlOamhYVnd4dW1UM2U5WFc2ZE9tXzRMMGtlaklaUkVxV2NzVXlqVkVmTks5SGtsd0JwNjlhQzZNdW5Yd1F3ampRSlk0Y1RfQWR2RE9ocFhzdDFlZEZhYkFiQjVwem1jUVNxdkV4YUVGUnVBa18yOFNGUVdCNFRGdDJFeWpOc1k3ZnJNMG5rX3c1N1gxeEt5RFQ3T2ZWU1RwN1Y2TXlyd3RDY2t4UklZT0JTOE1BdXNYalM5Z1REMVJ3eExjOFFOTUdUdUdTemF6dURuanR0X0xVQjdyQUhTc0s0Q29RaUdQQ3dSVXJzRmRRNjJwMHdOUDhuTjBjaEpfT1JaMU1DM2JyNjJhZWJnam10eDk1UURYOHVrTjA3Vzh1NlNDT0xZdHpUX2Yyc1RNNG1KV0E1cEx2N2drNWpfSTQ1Qm1ybXZpSVZqWW9Ga3huN3FOOElGc25KV2pXWmdhOTQ0Wi1UckpfNEtwN093LVRtREhPVVRrRXByREVGdVMzNThLTVNTanFPa2FOY3RwZjdpQVJCeFJGcG1fT2l6dHFRS0VLMFpQaEhqdkpTN0FSNXo?oc=5",
-        "source": "전자신문",
-        "pubDate": "2026-12-05T06:22:45.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      }
-    ],
+    "이스트로그(프레이트)": [],
     "헤리티지플로스": [
       {
         "title": "헬리녹스, 글로벌에서 일냈다! 올해 글로벌 기어 매출 두 자릿수 성장 ...",
