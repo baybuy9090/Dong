@@ -1,6 +1,3724 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": null,
+  "lastUpdated": "2026-12-20T09:34:17.850Z",
   "events": [],
-  "current": {}
+  "current": {
+    "현대-B00142000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/8F.svg",
+      "brands": [],
+      "signature": "152cd82ca51ac6742be62c2f599588d6841f6691c2e8131b1519ba4da278c310"
+    },
+    "현대-B00142000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/7F.svg",
+      "brands": [],
+      "signature": "7bb43a680ddcc4e106a9985e48bc2c4df0244c9572d7052115fd0ae3563514e3"
+    },
+    "현대-B00142000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/6F.svg",
+      "brands": [],
+      "signature": "bfec1bba65891e51c9982d6ae74f6111c9af83cfa9104f53fe7ce2aae4bb428c"
+    },
+    "현대-B00142000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/5F.svg",
+      "brands": [],
+      "signature": "1250508a79d7e43872972ca9fb61584be2ac4e0dbdd8d734a5f9cd7696e6eafd"
+    },
+    "현대-B00142000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/4F.svg",
+      "brands": [],
+      "signature": "2e98af55b2e6e6e2ba433c64b5c7945d5de4ba58d06d8be6cd110421ce96739c"
+    },
+    "현대-B00142000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/3F.svg",
+      "brands": [],
+      "signature": "b23812e7aba1abed6333572eb7b6c430d012efc1603f62ce4a86ed494b54ae58"
+    },
+    "현대-B00142000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/2F.svg",
+      "brands": [],
+      "signature": "3826e53393a59989da6c756c5a2940050f99a94c98fd5e39169077471c7bce86"
+    },
+    "현대-B00142000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/1F.svg",
+      "brands": [],
+      "signature": "d7c1ee3b173cdd4f98c45ace3fdc3a0fcaa44a6dad4001c77af4abc61b989e29"
+    },
+    "현대-B00142000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B1.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "앤드지",
+        "지이크",
+        "타미힐피거",
+        "폴로",
+        "헤지스"
+      ],
+      "signature": "86a9dbd150df0b0062b53204554911e6d6ec530b19a236768f2ac8fbea4d9a28"
+    },
+    "현대-B00142000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B2.svg",
+      "brands": [],
+      "signature": "fe23ca20ed216071391bf50a9bc1a9e4d609f569a0948bd51274f8d0056357e3"
+    },
+    "현대-B00142000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B3.svg",
+      "brands": [],
+      "signature": "8d4098668693a15b4047432d06478e39e5a5383fdfb798a433a6dfa070547ad5"
+    },
+    "현대-B00142000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B4.svg",
+      "brands": [],
+      "signature": "f133fa0de8d0566ade5b97485128eed5d7f049b30b028b44e361c8b46b64d3fd"
+    },
+    "현대-B00142000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B5.svg",
+      "brands": [],
+      "signature": "9133c44339cb41cf555b79832cdb513df295bf017b161d9bb4088e0a5a5ec4d2"
+    },
+    "현대-B00142000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00142000/B6.svg",
+      "brands": [],
+      "signature": "efffd165cb0644b32a5ec4bae70b5ab7b0b9b6dadec8fc905d381368c57d881b"
+    },
+    "현대-B00122000|11F|11F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "11F",
+      "label": "11F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/11F.svg",
+      "brands": [],
+      "signature": "5a76e1fdfefa23a03d560f50ebdea709dbd66d2f16ab7cfaa123abea0578cb21"
+    },
+    "현대-B00122000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/10F.svg",
+      "brands": [],
+      "signature": "b4a4b97c15b9eb67fb9fcd2e086725da3e8de9d292fecc956bf3cfdc464afad9"
+    },
+    "현대-B00122000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/9F.svg",
+      "brands": [],
+      "signature": "69d80dacbcc476f16db9ca19ac02177d6865569261170295b3e8f87b25fa4de7"
+    },
+    "현대-B00122000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/8F.svg",
+      "brands": [],
+      "signature": "efef46fc49bcccdb17fe11632616b91214f36e669894c85fbf6e60494c612392"
+    },
+    "현대-B00122000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/7F.svg",
+      "brands": [],
+      "signature": "5fe6241e2390da4adf55bb2c6fe62dd75a71e6b64a4f210497c74759e60113a5"
+    },
+    "현대-B00122000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/6F.svg",
+      "brands": [
+        "라코스테",
+        "빈폴",
+        "타미힐피거",
+        "폴로"
+      ],
+      "signature": "d2839bec4ec6c881a303d5944633ba320d3d459fa19c22560ac5bd599b01a476"
+    },
+    "현대-B00122000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/5F.svg",
+      "brands": [],
+      "signature": "b2f8e403362e8ee55e3f42bcbdb62d2822b63bc9805161fb2ecace50e839e5f5"
+    },
+    "현대-B00122000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/4F.svg",
+      "brands": [],
+      "signature": "6cfab57caf390394a5b96dd81e5660be05fcb8e0b509d4c8cca7855cc066860d"
+    },
+    "현대-B00122000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/3F.svg",
+      "brands": [],
+      "signature": "8950e668c488630e2b6c346e34db298f170a716c3bbf49f2d3bf99f1d08989fb"
+    },
+    "현대-B00122000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/2F.svg",
+      "brands": [],
+      "signature": "4c15be32609426a57416da1f8e80e26d4f56422ebfa7d217319d5f0ca98967e9"
+    },
+    "현대-B00122000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/1F.svg",
+      "brands": [],
+      "signature": "6199ffd8719c8c734c980cdf2e30e224dd74f4d176676b68230a501768ca3d6c"
+    },
+    "현대-B00122000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/B1.svg",
+      "brands": [],
+      "signature": "4953a7cf90e6cd804419d1af7c95d481d8cd5363a16d3fa8adf45ffe102b66b1"
+    },
+    "현대-B00122000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/B2.svg",
+      "brands": [],
+      "signature": "82d8b5431e22aed99581536652835587cbc588fb0832343416181931c01ff6d3"
+    },
+    "현대-B00122000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/B3.svg",
+      "brands": [],
+      "signature": "f0bdb6277c57e5175f4260ae2831d27d45bea4853eadcbcc299e074a6688960f"
+    },
+    "현대-B00122000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00122000/B4.svg",
+      "brands": [],
+      "signature": "e872ed463696c59258d8154fef05607aecd81a485f0cde7ea46cb009116ee343"
+    },
+    "현대-B00141000|11F|11F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "11F",
+      "label": "11F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/11F.svg",
+      "brands": [],
+      "signature": "7e5a0320bdf6d677226eba98f279afcf71e9cb0f3d70798ad1edec6ba073f0fc"
+    },
+    "현대-B00141000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/10F.svg",
+      "brands": [],
+      "signature": "214ac777fd7caee39d8e0c4457dac40829054c51380f1eb5a59994dddb84dd3b"
+    },
+    "현대-B00141000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/9F.svg",
+      "brands": [],
+      "signature": "ec9c2ed680e09459687222bffa6edc68e49f209e540fc38d689fa60983ee6450"
+    },
+    "현대-B00141000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/8F.svg",
+      "brands": [],
+      "signature": "2568d3a459bd066472c6eb1b3d05a2886b2a55055c4d7a70fcc9316c4e32e954"
+    },
+    "현대-B00141000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/7F.svg",
+      "brands": [],
+      "signature": "14c9ddff28571d24de41901fc6baef17947e002516dabf4a35ae419c144a6506"
+    },
+    "현대-B00141000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/6F.svg",
+      "brands": [],
+      "signature": "491c7d8d957fbb1eb34389b9e0de8fb4f3a6d2a72aa5e9053933dde9306af7fa"
+    },
+    "현대-B00141000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/5F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브렌우드",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "올젠",
+        "지오지아",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "21dda3fcb338a1cc3ca424abdee5bcf0ecba392c3c4a2bc54f6f1352483ad27d"
+    },
+    "현대-B00141000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/4F.svg",
+      "brands": [],
+      "signature": "4b952ae8fdf3388521a20c963226c5d5a80e3485f70845308b3d63cfbc915c24"
+    },
+    "현대-B00141000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/3F.svg",
+      "brands": [],
+      "signature": "df49e05b8d91f5bfd43217cde4e4839ef8974a58b5bbb1e76a16153a9cf26b52"
+    },
+    "현대-B00141000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/2F.svg",
+      "brands": [],
+      "signature": "6e79a128497aa97543baf04a805d7321640073a47e373eb178ab580e58c91bef"
+    },
+    "현대-B00141000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/1F.svg",
+      "brands": [],
+      "signature": "09b0ea45fd5a1559bb66b062a8fedbb731cc574dd3d8fcf0589fc24084a8d4eb"
+    },
+    "현대-B00141000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/B1.svg",
+      "brands": [],
+      "signature": "3310cdbc57d4c666ef03c808273e1fa260776b42b4d4412f55466a6f64020660"
+    },
+    "현대-B00141000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/B2.svg",
+      "brands": [],
+      "signature": "c9ecc6cf578af133031f2ecfdb01b2302a5d75b6d21829b9efb9b27403baa4df"
+    },
+    "현대-B00141000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/B3.svg",
+      "brands": [],
+      "signature": "3829faaac139ae7659cf3dfc45c29c3c51413917c0aacb815fb1174e9d0620ce"
+    },
+    "현대-B00141000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/B4.svg",
+      "brands": [],
+      "signature": "d5ebdede4322c31a4a405ec94d9fd1f70ae52f862be2073ca965cd83d74a6387"
+    },
+    "현대-B00141000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00141000/B5.svg",
+      "brands": [],
+      "signature": "42d1df25fa6c5024600ddeb638ab85b3b756831cc9ffb815ad474f52166443f8"
+    },
+    "현대-B00121000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/6F.svg",
+      "brands": [],
+      "signature": "057e193ca8c22d262eb944bb4606d2ccb513e8e43b8fa6bca2b7b40dd1d856a7"
+    },
+    "현대-B00121000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/5F.svg",
+      "brands": [],
+      "signature": "286cfd601c9b689d17fac6776b0cffd83b54999e888fe9a0174d7af782b8dae5"
+    },
+    "현대-B00121000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/4F.svg",
+      "brands": [],
+      "signature": "3a57a7176fcbc54dd2aa7d92fe43f1ac9543f3f01c7f5fb3e5dfdbb7fb5a32fc"
+    },
+    "현대-B00121000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/3F.svg",
+      "brands": [],
+      "signature": "4a90fb156b1a969b78e7e59979520833f7290d29a11fbc1ca550f1a0804061bd"
+    },
+    "현대-B00121000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/2F.svg",
+      "brands": [],
+      "signature": "db72698ba922df9c8514a639632a15489b45c6934df9f04c9c68dcd8e8a7a7ba"
+    },
+    "현대-B00121000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/1F.svg",
+      "brands": [],
+      "signature": "8b83173b67942fb508e25d414ca5082f5ab1a1db81aca5288e9b02b0923c6168"
+    },
+    "현대-B00121000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/B1.svg",
+      "brands": [],
+      "signature": "358b0fa494e6d23d308e9835be2cd7f94f4b92a56965916376742f2d3f373076"
+    },
+    "현대-B00121000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/B2.svg",
+      "brands": [],
+      "signature": "3902dd5bcb665df3eae3dc39cec6bcaea1e050ff14cf1412501bb3e7e30422c4"
+    },
+    "현대-B00121000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/B3.svg",
+      "brands": [],
+      "signature": "f5efc8f599d47f83481ddeb94622483a11fbfc432fe73dd7555206401daa30c4"
+    },
+    "현대-B00121000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00121000/B4.svg",
+      "brands": [],
+      "signature": "b9598cd555ab3a8ca1cd5cb6871b10e8948db273dae4685d4e1024318964bf96"
+    },
+    "현대-B00127000|13F|13F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "13F",
+      "label": "13F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/13F.svg",
+      "brands": [],
+      "signature": "5458ab9f723327ff686bbdcd096c9c1c32ba2952b57743c82097468c9e6eb94b"
+    },
+    "현대-B00127000|12F|12F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "12F",
+      "label": "12F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/12F.svg",
+      "brands": [],
+      "signature": "cc77ae5aa1e1c4cf998edecc39893eeb182e3c25b2ee99e900eddcd818f5b27b"
+    },
+    "현대-B00127000|11F|11F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "11F",
+      "label": "11F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/11F.svg",
+      "brands": [],
+      "signature": "451f87c86818166a68da5477c30cb0e64dec1a4dfbca6df9cebdb097007eca6c"
+    },
+    "현대-B00127000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/10F.svg",
+      "brands": [],
+      "signature": "e142bccaf943a7c6f7d14f3e17c3690ca6f43b4bfaaae6907a70627c1fd9ec77"
+    },
+    "현대-B00127000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/9F.svg",
+      "brands": [],
+      "signature": "e165e5965f8f2c2a9165ca17ef1078b7f4503a0f584a5f0112cc45a7cadc1e16"
+    },
+    "현대-B00127000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/8F.svg",
+      "brands": [],
+      "signature": "63b91e0b599fb0faf31fdf0b1549f06f00265f719c553d09a7410a50cbcbd848"
+    },
+    "현대-B00127000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/7F.svg",
+      "brands": [
+        "라코스테",
+        "빈폴",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "10c716c19bd41151032975732488d5150af9ee78bd0c16e60b1ffeba333e4b57"
+    },
+    "현대-B00127000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/6F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "브룩스브라더스",
+        "시리즈",
+        "앤드지",
+        "에디션",
+        "올젠",
+        "지오지아",
+        "지이크",
+        "커스텀멜로우"
+      ],
+      "signature": "3c0a98085f718f438d9176a9f60a2c95b6c6632a29617212ca44473b15e4aa9b"
+    },
+    "현대-B00127000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/5F.svg",
+      "brands": [],
+      "signature": "0214447bb8f39f415a5c1d86af1ae591143e09ac802be4cf6949ca36ee5996ad"
+    },
+    "현대-B00127000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/4F.svg",
+      "brands": [],
+      "signature": "3a84406c32fa9f3fac474894b1522e1e094f4158430fd550359770714e00d289"
+    },
+    "현대-B00127000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/3F.svg",
+      "brands": [],
+      "signature": "7cf73ba8bbad0bbf37c854f81be0318fcd33e8874262cfd77042f1ad679b9812"
+    },
+    "현대-B00127000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/2F.svg",
+      "brands": [],
+      "signature": "273caedd2284a8bd5e0856a8b6af994278d2455eef49a66b2d769db1eaba32d1"
+    },
+    "현대-B00127000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/1F.svg",
+      "brands": [],
+      "signature": "3ec7f847c5fee7f7dccd7c3bb56a5297ddd1e6f781fa9f24292f9e6b903605fc"
+    },
+    "현대-B00127000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/B1.svg",
+      "brands": [],
+      "signature": "9542274cfc8485c72ca8e0df63773607a9b7660b92a1d14bc26f697fd8da7d76"
+    },
+    "현대-B00127000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/B2.svg",
+      "brands": [],
+      "signature": "7a19b451c39db35c6ebc174ff74157722d25d56c105ec5a29138973b8161224c"
+    },
+    "현대-B00127000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/B3.svg",
+      "brands": [],
+      "signature": "e45893a90f7054e044d7784575c4025db398cd81d584b49cd7683eefd0b2408d"
+    },
+    "현대-B00127000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/B4.svg",
+      "brands": [],
+      "signature": "1c83342967aa866c9f259a1cf454fa915a21c08f105fe7012c751a22bb89bc59"
+    },
+    "현대-B00127000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00127000/B5.svg",
+      "brands": [],
+      "signature": "b479b82d21d46816636fe1713910b9139af9c40c47d693afce0c05ebaf7c12a4"
+    },
+    "현대-B00140000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/6F.svg",
+      "brands": [],
+      "signature": "dd16c17388029534c9b560a69246e5cf9a5adca1d3a394cba9652049f13ca007"
+    },
+    "현대-B00140000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/5F.svg",
+      "brands": [],
+      "signature": "cfd5aba50c5c38dd52ac23d84d915f5c5ec0875475a52cf3b10f2b5acc60d7e9"
+    },
+    "현대-B00140000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/4F.svg",
+      "brands": [
+        "라코스테",
+        "빈폴",
+        "타미힐피거",
+        "헤지스"
+      ],
+      "signature": "afd5a2fb3530ff8bb24217b3b693c05b5d52b6c41f54442c4dc250d848c9e735"
+    },
+    "현대-B00140000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/3F.svg",
+      "brands": [
+        "폴로"
+      ],
+      "signature": "e57032023a53f205ad4420782f432ccd89c5268e1fac44f82ec9423e273219a7"
+    },
+    "현대-B00140000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/2F.svg",
+      "brands": [],
+      "signature": "d9f0e1c0ce160230d4e72011b9d2184c146485bb069aa3bbc5b15ac3d88646cb"
+    },
+    "현대-B00140000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/1F.svg",
+      "brands": [],
+      "signature": "1ecacf1b2726d18c940ce1ede954ae5b45f3cdb9fe83837f6098e88a532c940f"
+    },
+    "현대-B00140000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B1.svg",
+      "brands": [],
+      "signature": "6fef85fe62391a7ceff067db8062b33979bebc04ac13f6a267bab1b756a08351"
+    },
+    "현대-B00140000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B2.svg",
+      "brands": [],
+      "signature": "fbd94f22a1eef726c3e2b171fcd7f29946110acc5ccf2f7a6366546b4918b3df"
+    },
+    "현대-B00140000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B3.svg",
+      "brands": [],
+      "signature": "4ed35d38c3b04e13623ab306fe20df35382569ba940068640faf8520db58694b"
+    },
+    "현대-B00140000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B4.svg",
+      "brands": [],
+      "signature": "25f9b55ee941719c803f481f231b7875cd5409a11058e0c4e7658180b4971bff"
+    },
+    "현대-B00140000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B5.svg",
+      "brands": [],
+      "signature": "ea13d16c2684f4111fa7b14bf01f24224f074ede7a2790dea3f1a036c53b1032"
+    },
+    "현대-B00140000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00140000/B6.svg",
+      "brands": [],
+      "signature": "a2f763800d21afab1b5a629a4f8c1cdd36fc4275686cfb9c56dda30eac28a811"
+    },
+    "현대-B00129000|13F|13F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "13F",
+      "label": "13F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/13F.svg",
+      "brands": [],
+      "signature": "6fb9a94e24a5692f2ce3bbd17f1b9798945d8340ac8b7a1cf377a7b92cfc5671"
+    },
+    "현대-B00129000|12F|12F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "12F",
+      "label": "12F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/12F.svg",
+      "brands": [],
+      "signature": "eb0f6a0d677326d4bc3968bf7467c18ebd2f9ae7983cdeeb884ad41e2219dc92"
+    },
+    "현대-B00129000|11F|11F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "11F",
+      "label": "11F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/11F.svg",
+      "brands": [],
+      "signature": "e7403394cdd723de1d40f009bdc9aa080edbf024a3f34841bd47cf6f45f4b61f"
+    },
+    "현대-B00129000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/10F.svg",
+      "brands": [],
+      "signature": "5cdc71fc53fc78a4e4cf2105c37c9473c25e86d20dd698141b68720a9eb8067a"
+    },
+    "현대-B00129000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/9F.svg",
+      "brands": [],
+      "signature": "34030ca8f879774665c9c61e38f40994070b52387566374aecb239b4c0fb957b"
+    },
+    "현대-B00129000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/8F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "웰메이드",
+        "타미힐피거",
+        "페라로밀라노",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "fbeae5d0c4d4f28e701aa133c3c9e90437f328bae921bab3985d2949f04ad0a3"
+    },
+    "현대-B00129000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/7F.svg",
+      "brands": [],
+      "signature": "38f434f1bbb67bfc2153dada9787863d2b174032d41658cde580402636ea288f"
+    },
+    "현대-B00129000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/6F.svg",
+      "brands": [],
+      "signature": "4cfbf33676ae8512284b897f89832c71f301b6829244c670d6945274e30ac025"
+    },
+    "현대-B00129000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/5F.svg",
+      "brands": [],
+      "signature": "f06f7cb67e2a21916de0a1c7abb2d92ad22f07bd33ffb923a7c8544cdfe1cb67"
+    },
+    "현대-B00129000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/4F.svg",
+      "brands": [],
+      "signature": "5d61d57a5b24914c7fe54b689957381579a5f03fb228d33edc6b937a91cefe49"
+    },
+    "현대-B00129000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/3F.svg",
+      "brands": [],
+      "signature": "740cedfda7ba6389928c1770efbde19d6321d42bba589307bde758a94a09f2b7"
+    },
+    "현대-B00129000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/2F.svg",
+      "brands": [],
+      "signature": "436b9fcf7fd42cac72dcd58dd642c62d16d8d8eac55edb792c28d8f98825eb12"
+    },
+    "현대-B00129000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/1F.svg",
+      "brands": [],
+      "signature": "58de9d9fbb3b88f009e873c66d9db89e19a0728d320192b8b1209f7047db8846"
+    },
+    "현대-B00129000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B1.svg",
+      "brands": [],
+      "signature": "2ff7c12a69fe92c0584e04e0116a468f66d4c826612a54df773f62bbafa10b35"
+    },
+    "현대-B00129000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B2.svg",
+      "brands": [],
+      "signature": "8bb3466d4394c1187f0fc86fb961f4dc1e405138f338c212842a486f6222a66b"
+    },
+    "현대-B00129000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B3.svg",
+      "brands": [],
+      "signature": "451c7ba17d1b4d6ced59ff6083319171c806ae9c49b54a5853a52779015bc1c1"
+    },
+    "현대-B00129000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B4.svg",
+      "brands": [],
+      "signature": "39313c789c072d431549e717bf2d7635c3ff11f6278da2c658ddaf3c198eadf5"
+    },
+    "현대-B00129000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B5.svg",
+      "brands": [],
+      "signature": "ca8acfb799dafbccb8749a3570a0c11f6a39ce23a8c7e9684e5838ed3af6e580"
+    },
+    "현대-B00129000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B6.svg",
+      "brands": [],
+      "signature": "adae8917dcc4f78997c9b915cf19cafad5bdf87d5023d27cefb4d25be9830f4c"
+    },
+    "현대-B00129000|B7|B7 층 안내도": {
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B7",
+      "label": "B7 층 안내도",
+      "url": "floor-maps/hyundai/B00129000/B7.svg",
+      "brands": [],
+      "signature": "24bae04c3cb9adf9a39ccb4d04be457de90b41322d6ea77dfee5c29a65ce9415"
+    },
+    "현대-B00143000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/10F.svg",
+      "brands": [],
+      "signature": "968cf38a129b2ca1085aec746d498dace3100122a33e5df8c9ad429e43b4a185"
+    },
+    "현대-B00143000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/9F.svg",
+      "brands": [],
+      "signature": "ab5b23a687bb212d13f018447a2a2296426b74bfe63109bdc9dd1f871aa6dfd5"
+    },
+    "현대-B00143000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/8F.svg",
+      "brands": [],
+      "signature": "a162861a1b710e24f8789f2fc81dedf389ad97aa95c690e02077ad272b2fc7ba"
+    },
+    "현대-B00143000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/7F.svg",
+      "brands": [],
+      "signature": "38735ef20e56491e81dedb44113671ec73c01137ff4926c2e2135f153460cb63"
+    },
+    "현대-B00143000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/6F.svg",
+      "brands": [],
+      "signature": "46dfc4d8f31cc1d7b94355615d76b5872b5043803d99bdd81d06660dd88b4a3f"
+    },
+    "현대-B00143000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/5F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "올젠",
+        "웰메이드",
+        "지오지아",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "테일던",
+        "페라로밀라노",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "2931043f80e14f01d36497fddad74ad7085a3c604cd3e0f1f0928f352669f61d"
+    },
+    "현대-B00143000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/4F.svg",
+      "brands": [],
+      "signature": "77c258de2cc1d89607f19051906b7f78ba455b449cdf8e0e6b485601c1dac4f0"
+    },
+    "현대-B00143000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/3F.svg",
+      "brands": [],
+      "signature": "15ea35b626ad95ce8e20ba2612b1c5fbba7de6dae672d33bcd91aa7522df8946"
+    },
+    "현대-B00143000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/2F.svg",
+      "brands": [],
+      "signature": "49a803d40893af19a3075fd397908f55097eba777c0715dea53a28f1d29fb1e4"
+    },
+    "현대-B00143000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/1F.svg",
+      "brands": [],
+      "signature": "7cf077965e72c0514ead45fd02263d97f40181dd54df804cb86cdbc1a0d7cbf8"
+    },
+    "현대-B00143000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B1.svg",
+      "brands": [],
+      "signature": "8e167af112540f5b24c352592c207e01c01194b7a0791252da98549cf6933aa9"
+    },
+    "현대-B00143000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B2.svg",
+      "brands": [],
+      "signature": "c8c44e2fd29eed36a302e4f43382fe5e794efc6d7bbdeabff999fd9f5af9c0c9"
+    },
+    "현대-B00143000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B3.svg",
+      "brands": [],
+      "signature": "e1c96dfb2147a8378cad7ae71b5efd163282a07c92c5e5f137bad515e9121911"
+    },
+    "현대-B00143000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B4.svg",
+      "brands": [],
+      "signature": "0066a33aaa953b367a438dd38e47a41b46eebd313b4aef3988ac8b7bcbfa1628"
+    },
+    "현대-B00143000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B5.svg",
+      "brands": [],
+      "signature": "1c01df69abebd41b6faba0ed711ac6e49868d43f0a99ef58c5911131a41881f8"
+    },
+    "현대-B00143000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00143000/B6.svg",
+      "brands": [],
+      "signature": "85ae20b58fbbcbbe04c018cef90fe26cc919e6ebd8ae1df895e6cc7863fe4c95"
+    },
+    "현대-B00143000|WEST 10F|WEST 10F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 10F",
+      "label": "WEST 10F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/10F.svg",
+      "brands": [],
+      "signature": "968cf38a129b2ca1085aec746d498dace3100122a33e5df8c9ad429e43b4a185"
+    },
+    "현대-B00143000|WEST 9F|WEST 9F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 9F",
+      "label": "WEST 9F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/9F.svg",
+      "brands": [],
+      "signature": "ab5b23a687bb212d13f018447a2a2296426b74bfe63109bdc9dd1f871aa6dfd5"
+    },
+    "현대-B00143000|WEST 8F|WEST 8F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 8F",
+      "label": "WEST 8F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/8F.svg",
+      "brands": [],
+      "signature": "a162861a1b710e24f8789f2fc81dedf389ad97aa95c690e02077ad272b2fc7ba"
+    },
+    "현대-B00143000|WEST 7F|WEST 7F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 7F",
+      "label": "WEST 7F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/7F.svg",
+      "brands": [],
+      "signature": "38735ef20e56491e81dedb44113671ec73c01137ff4926c2e2135f153460cb63"
+    },
+    "현대-B00143000|WEST 6F|WEST 6F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 6F",
+      "label": "WEST 6F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/6F.svg",
+      "brands": [],
+      "signature": "46dfc4d8f31cc1d7b94355615d76b5872b5043803d99bdd81d06660dd88b4a3f"
+    },
+    "현대-B00143000|WEST 5F|WEST 5F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 5F",
+      "label": "WEST 5F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/5F.svg",
+      "brands": [],
+      "signature": "8cb51d525e859f7f94d389957780e9f1186242c03350ec029b65980336d5a326"
+    },
+    "현대-B00143000|WEST 4F|WEST 4F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 4F",
+      "label": "WEST 4F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/4F.svg",
+      "brands": [],
+      "signature": "77c258de2cc1d89607f19051906b7f78ba455b449cdf8e0e6b485601c1dac4f0"
+    },
+    "현대-B00143000|WEST 3F|WEST 3F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 3F",
+      "label": "WEST 3F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/3F.svg",
+      "brands": [],
+      "signature": "15ea35b626ad95ce8e20ba2612b1c5fbba7de6dae672d33bcd91aa7522df8946"
+    },
+    "현대-B00143000|WEST 2F|WEST 2F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 2F",
+      "label": "WEST 2F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/2F.svg",
+      "brands": [],
+      "signature": "49a803d40893af19a3075fd397908f55097eba777c0715dea53a28f1d29fb1e4"
+    },
+    "현대-B00143000|WEST 1F|WEST 1F 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 1F",
+      "label": "WEST 1F 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/1F.svg",
+      "brands": [],
+      "signature": "7cf077965e72c0514ead45fd02263d97f40181dd54df804cb86cdbc1a0d7cbf8"
+    },
+    "현대-B00143000|WEST B1|WEST B1 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B1",
+      "label": "WEST B1 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B1.svg",
+      "brands": [],
+      "signature": "8e167af112540f5b24c352592c207e01c01194b7a0791252da98549cf6933aa9"
+    },
+    "현대-B00143000|WEST B2|WEST B2 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B2",
+      "label": "WEST B2 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B2.svg",
+      "brands": [],
+      "signature": "c8c44e2fd29eed36a302e4f43382fe5e794efc6d7bbdeabff999fd9f5af9c0c9"
+    },
+    "현대-B00143000|WEST B3|WEST B3 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B3",
+      "label": "WEST B3 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B3.svg",
+      "brands": [],
+      "signature": "e1c96dfb2147a8378cad7ae71b5efd163282a07c92c5e5f137bad515e9121911"
+    },
+    "현대-B00143000|WEST B4|WEST B4 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B4",
+      "label": "WEST B4 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B4.svg",
+      "brands": [],
+      "signature": "0066a33aaa953b367a438dd38e47a41b46eebd313b4aef3988ac8b7bcbfa1628"
+    },
+    "현대-B00143000|WEST B5|WEST B5 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B5",
+      "label": "WEST B5 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B5.svg",
+      "brands": [],
+      "signature": "1c01df69abebd41b6faba0ed711ac6e49868d43f0a99ef58c5911131a41881f8"
+    },
+    "현대-B00143000|WEST B6|WEST B6 층 안내도": {
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST B6",
+      "label": "WEST B6 층 안내도",
+      "url": "floor-maps/hyundai/B00143100/B6.svg",
+      "brands": [],
+      "signature": "85ae20b58fbbcbbe04c018cef90fe26cc919e6ebd8ae1df895e6cc7863fe4c95"
+    },
+    "현대-B00126000|13F|13F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "13F",
+      "label": "13F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/13F.svg",
+      "brands": [],
+      "signature": "c27f5e833fe0322a0df48ffa2e146973b9f8c370ef83564be6cf6d62873439b5"
+    },
+    "현대-B00126000|12F|12F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "12F",
+      "label": "12F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/12F.svg",
+      "brands": [],
+      "signature": "3a1a244b55d3aace4b8a031fea2a376ae393b57c3aa842e6ee93d116ce34d3d3"
+    },
+    "현대-B00126000|11F|11F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "11F",
+      "label": "11F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/11F.svg",
+      "brands": [],
+      "signature": "d6f63198d47e952b2d47f9f8d87e4815a45ba343e03f10fa7b9e58d06e50de4b"
+    },
+    "현대-B00126000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/10F.svg",
+      "brands": [],
+      "signature": "5551b8e258d68a5c51d7b5b16ede2921e181e6ebb44a60db1b76d2dc67993307"
+    },
+    "현대-B00126000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/9F.svg",
+      "brands": [],
+      "signature": "eabf45858656acfeb70f15392b2d66f8f9db6485476fd16747369da0737639ad"
+    },
+    "현대-B00126000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/8F.svg",
+      "brands": [],
+      "signature": "1d4f09345abb642cb62a321d5ca598352c56dbefa5e4d8064b4a8831e913767a"
+    },
+    "현대-B00126000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/7F.svg",
+      "brands": [],
+      "signature": "c6da536497742890fcbfe60d37d3138d19188d167e59fbd3ededba3dc8f8fb93"
+    },
+    "현대-B00126000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/6F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "올젠",
+        "타미힐피거",
+        "페라로밀라노",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "213e6a57f1e1fee154f307a99bcf7bea7e47ee2ac9477ff47d82835a0f78979c"
+    },
+    "현대-B00126000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/5F.svg",
+      "brands": [],
+      "signature": "6abbcc83b150347e7e4cfeae7596a6c447251e26f4f627fcecde3527d333b961"
+    },
+    "현대-B00126000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/4F.svg",
+      "brands": [],
+      "signature": "a339e0de140cb9faaa589e961438f15198dcd07b8f4836f74081944db1cd6b60"
+    },
+    "현대-B00126000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/3F.svg",
+      "brands": [],
+      "signature": "8e786b6fda38bb2cbbe23de2e1cde15d53ab5f6cbbc4007d62fc062d6f9eb42d"
+    },
+    "현대-B00126000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/2F.svg",
+      "brands": [],
+      "signature": "6d8d35a01843927fe6c7a11d1d998d4e75ad72f9b8af0a5ea49df645a35660df"
+    },
+    "현대-B00126000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/1F.svg",
+      "brands": [],
+      "signature": "91fee9ceb0cf02ec2831ab8273c3794c4f7996938f120b9a3a3bbb7392dbfcb7"
+    },
+    "현대-B00126000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/B1.svg",
+      "brands": [],
+      "signature": "7216048beb7d49e110d015eaf5ac3e87788ccf7dfbd1a6461124bc59488b2829"
+    },
+    "현대-B00126000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/B2.svg",
+      "brands": [],
+      "signature": "3a856ee0bb9a4455bc2d046d0946061cad2468741669f621106f93a5b45b0303"
+    },
+    "현대-B00126000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/B3.svg",
+      "brands": [],
+      "signature": "aa4a1e6f11d306da19e6e62b0ac23533088b4917dee6926d56b93ad47598ab06"
+    },
+    "현대-B00126000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/B4.svg",
+      "brands": [],
+      "signature": "504a9514a307552598f828ddcf9deb1106b141784b473598739813694781e20f"
+    },
+    "현대-B00126000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "천호",
+      "storeId": "현대-B00126000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00126000/B5.svg",
+      "brands": [],
+      "signature": "93f7551d9fc68f5f98de4fb4d989c34e097879787124d80f4fcecd8858102956"
+    },
+    "현대-B00147000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/7F.svg",
+      "brands": [],
+      "signature": "49ec6fc8b752cdc7b6cb4487182b954d76f88abecdae5d8456d74fc9ea9392ad"
+    },
+    "현대-B00147000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/6F.svg",
+      "brands": [],
+      "signature": "88630cd5693b1f16f2061f0958c4eb1c19ab0af41bb28d90af97b59d8c9a925d"
+    },
+    "현대-B00147000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/5F.svg",
+      "brands": [],
+      "signature": "e4ce66d111b5e3a63a7689e7a2fb2f4169b24723bedf23f49ce0940b3fcb2d20"
+    },
+    "현대-B00147000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/4F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "앤드지",
+        "올젠",
+        "웰메이드",
+        "지이크",
+        "타미힐피거",
+        "파렌",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "1809bc73084971ba3345c3cea0d1a107bfa3b9dc085b9cf800be268c8bc142c3"
+    },
+    "현대-B00147000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/3F.svg",
+      "brands": [],
+      "signature": "98cabfff152fb7f42ee0cfc8c3518e4c96c5330780e77601c5444d51e29fcd35"
+    },
+    "현대-B00147000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/2F.svg",
+      "brands": [],
+      "signature": "1be2917d6a8c4025cd70d0fc60c9aa59a0a84792cf6e14e94b3146145db2a364"
+    },
+    "현대-B00147000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/1F.svg",
+      "brands": [],
+      "signature": "cb86ff9e8873d3d13faef8f0f7aa9ef22b68c9a76866a2fe8fc4635e740e187a"
+    },
+    "현대-B00147000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/B1.svg",
+      "brands": [],
+      "signature": "4f616b857b79b31fa966492223b562e480e23b5c1642a34f4a0e6d020746cd0f"
+    },
+    "현대-B00147000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/B2.svg",
+      "brands": [],
+      "signature": "543d193e5b135acb7707ae8015374fe0d78eb00b38155de76d1ea093f7dc46a7"
+    },
+    "현대-B00147000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00147000/B3.svg",
+      "brands": [],
+      "signature": "90bb114cfd8f5c6edd9d6fae8c48e62966abb995c19502747820e63c03db7124"
+    },
+    "현대-B00145000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/10F.svg",
+      "brands": [],
+      "signature": "6afb86f2ba8d1fb3ff933d921eaa768da4e8d65aec9cfbd8139ceab31f583ae0"
+    },
+    "현대-B00145000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/9F.svg",
+      "brands": [],
+      "signature": "c0910cd6f2a25d1cad08ed3ef94366e3154a5c8ec2f568a1ea0d9597523208fb"
+    },
+    "현대-B00145000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/8F.svg",
+      "brands": [],
+      "signature": "44b33f9b54529f08e520aa319929864ca79cf4b67b4d274619bfca41b2610152"
+    },
+    "현대-B00145000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/7F.svg",
+      "brands": [],
+      "signature": "0228a0deb97cce9137d3bd338f27425541acb8eaded2c7535e0792de6cd2cd30"
+    },
+    "현대-B00145000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/6F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "지이크",
+        "커스텀멜로우",
+        "킨록앤더슨",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "1c4951d6e5d8f1d9ab6845be2862a97da494ae18bf28b8396c27dd7eb84557bf"
+    },
+    "현대-B00145000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/5F.svg",
+      "brands": [],
+      "signature": "0a3d70afc6c868fdfb78add193cb147017cba39c0e2e016abded3e306dbb6f1c"
+    },
+    "현대-B00145000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/4F.svg",
+      "brands": [],
+      "signature": "f3dcb9c25e12535594bcaa1f4255f711f8fb0d54171ebc41bb9faa591dfe8a1e"
+    },
+    "현대-B00145000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/3F.svg",
+      "brands": [],
+      "signature": "73b7d1dab5bcab6c5af005bc07fcd3d0f103e0021ce4162b6102086f816c78aa"
+    },
+    "현대-B00145000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/2F.svg",
+      "brands": [],
+      "signature": "55e898ac33e2db12d1f6c1d1a964141a4fd87203f7e42ca34a0417ce9d88156b"
+    },
+    "현대-B00145000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/1F.svg",
+      "brands": [],
+      "signature": "c9d57c509bb81f34f6cea735254ee65a6ceaa53d7e0b9d05411aa189582d1d41"
+    },
+    "현대-B00145000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/B1.svg",
+      "brands": [],
+      "signature": "49693851d71efd3713ebf963846ded179091bd26211e22ad6ada9b1b4d6e5487"
+    },
+    "현대-B00145000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/B2.svg",
+      "brands": [],
+      "signature": "be09a45cedf503bdb0a66bd37cc387de23c89660c7bdaeef4ee6625b742262af"
+    },
+    "현대-B00145000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/B3.svg",
+      "brands": [],
+      "signature": "d0cf6f73f63fa71b50950f67a71e6feaf24d26fabbf1c8adf39f4b20960320c1"
+    },
+    "현대-B00145000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/B4.svg",
+      "brands": [],
+      "signature": "2ad90d45a016c20714d8c495687ac901161bf232a64be641d67b3f187d08dc0b"
+    },
+    "현대-B00145000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "킨텍스",
+      "storeId": "현대-B00145000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00145000/B5.svg",
+      "brands": [],
+      "signature": "c97d75fb06d901663afb89985ff65f04b5aceae0e1c9d6c5f47451d18469d6e8"
+    },
+    "현대-B00148000|10F|10F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "10F",
+      "label": "10F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/10F.svg",
+      "brands": [],
+      "signature": "f06add410f026d2f40892dc0f9c27941723ea48b818786468b717eea56c1c79a"
+    },
+    "현대-B00148000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/9F.svg",
+      "brands": [],
+      "signature": "bbb9f96bab40cd3cbea0741b90c065d9f52d195426f7adf7237fb2705c3d30dc"
+    },
+    "현대-B00148000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/8F.svg",
+      "brands": [],
+      "signature": "b3afa3ff71d0af96847a331f5287ad89fb2697bffa122d6666d3266894016a87"
+    },
+    "현대-B00148000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/7F.svg",
+      "brands": [
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "커스텀멜로우",
+        "테일던",
+        "폴로",
+        "헤지스"
+      ],
+      "signature": "a26ae6be429df8845b2900ef036d88ee00df9746adb52feb19a3dd95b9b815c6"
+    },
+    "현대-B00148000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/6F.svg",
+      "brands": [],
+      "signature": "0535c870276cea3686800b85825591137022a468227364f4d4c6f54f484c607c"
+    },
+    "현대-B00148000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/5F.svg",
+      "brands": [],
+      "signature": "42a7e0238f6c920cea8567ebd6f796e1d68c74cf4c8639654725d13aaeba3db9"
+    },
+    "현대-B00148000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/4F.svg",
+      "brands": [],
+      "signature": "b4f762de70ece2619e71f82dfc228a759a5e32bd72b032d1584620c1e7038427"
+    },
+    "현대-B00148000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/3F.svg",
+      "brands": [
+        "타미힐피거"
+      ],
+      "signature": "0a475e96b33dbda94c69bb3e31468ebcd73f5ed7179663d2be1d47d5b2d13515"
+    },
+    "현대-B00148000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/2F.svg",
+      "brands": [],
+      "signature": "2e25f4ea3022b195a6f602e7a7d31839382308363ae6302766e2121084116762"
+    },
+    "현대-B00148000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/1F.svg",
+      "brands": [],
+      "signature": "71a3b7cd0be16019d8a4e7d8473480e4bacb8eca189413241d75bcbae23974ee"
+    },
+    "현대-B00148000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B1.svg",
+      "brands": [],
+      "signature": "8d81279ef2d1d5e3b87e55399189f669bfceb50018fa982a8e03f66a926660c5"
+    },
+    "현대-B00148000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B2.svg",
+      "brands": [],
+      "signature": "0b091b34f9e4ccced8cc92db49fb619f29b39a954000ae17c506d87b2e750d94"
+    },
+    "현대-B00148000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B3.svg",
+      "brands": [],
+      "signature": "d23a5ba2485ae3afcca5c2929ff11771f811cd3fac3f646e4e0276574f813cb9"
+    },
+    "현대-B00148000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B4.svg",
+      "brands": [],
+      "signature": "5669b62a4597c938399b241b882d387a9c511caea40f57fcf48820f7ef44fb9b"
+    },
+    "현대-B00148000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B5.svg",
+      "brands": [],
+      "signature": "1c381300b6021b2931a4d6f99d2f198dc225142cff552f4136b05db1298cfd2f"
+    },
+    "현대-B00148000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00148000/B6.svg",
+      "brands": [],
+      "signature": "40f9b5d565f94c4e2d853ce38f3de963e08b1899f26278fcea05f862460f2f27"
+    },
+    "현대-B00146000|9F|9F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "9F",
+      "label": "9F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/9F.svg",
+      "brands": [],
+      "signature": "61894cd7a32df18bbcaffefc159bcfd72a80923e690c15a8b9bcc91e32dc03da"
+    },
+    "현대-B00146000|8F|8F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "8F",
+      "label": "8F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/8F.svg",
+      "brands": [],
+      "signature": "6c73e19ef4dd4e9d8a13e397c349c6e8726cc40d5d0daf7f24095ab80dec9a85"
+    },
+    "현대-B00146000|7F|7F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "7F",
+      "label": "7F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/7F.svg",
+      "brands": [],
+      "signature": "76279d03000624824714f722bafbef2c894c1d53b24c0561032f413a5a4418a2"
+    },
+    "현대-B00146000|6F|6F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "6F",
+      "label": "6F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/6F.svg",
+      "brands": [],
+      "signature": "9e3e70bf1c8909cbd8e180608db60023fb2f00134b2b25aab89e1ec54fd1ff33"
+    },
+    "현대-B00146000|5F|5F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "5F",
+      "label": "5F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/5F.svg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "올젠",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "테일던",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "035b9f7d37c91695b71e066b5215daddf45d7f4836c27e44f1521ddf259ef6cf"
+    },
+    "현대-B00146000|4F|4F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "4F",
+      "label": "4F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/4F.svg",
+      "brands": [],
+      "signature": "334ba463fb62f8a33d26f1096a2e63bead939347a696682dd651257834e33007"
+    },
+    "현대-B00146000|3F|3F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "3F",
+      "label": "3F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/3F.svg",
+      "brands": [],
+      "signature": "340cd327be322595e1ec9aa53b983ff05f4bfe1b49de526e15e2cdd62c727d24"
+    },
+    "현대-B00146000|2F|2F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "2F",
+      "label": "2F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/2F.svg",
+      "brands": [],
+      "signature": "63cccfbe6b6e9d4ae7608b39f48fb22ca6067dfbdd30148c9db6d3c32f49f031"
+    },
+    "현대-B00146000|1F|1F 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "1F",
+      "label": "1F 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/1F.svg",
+      "brands": [],
+      "signature": "c113c38cf2e78ab3a6d12fe5df457f4044bb995ba276784b1e9789ef0eef3289"
+    },
+    "현대-B00146000|B1|B1 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B1",
+      "label": "B1 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B1.svg",
+      "brands": [],
+      "signature": "6107a9a9d77753298d12651b68c2aa0e28eb1ec2efcadb9546105d2e36badf8f"
+    },
+    "현대-B00146000|B2|B2 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B2",
+      "label": "B2 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B2.svg",
+      "brands": [],
+      "signature": "0bb8c5a3c0a861281d9ae2c2a5b2405958929fd59016593ff77b56e5990cd426"
+    },
+    "현대-B00146000|B3|B3 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B3",
+      "label": "B3 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B3.svg",
+      "brands": [],
+      "signature": "adabc2bf561d2b470fe088b19a4d3f1df6c50f8a92750f45095d0eda7b27a4df"
+    },
+    "현대-B00146000|B4|B4 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B4",
+      "label": "B4 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B4.svg",
+      "brands": [],
+      "signature": "dd353d14037867b5a200621cecce1f38c3f0709c25e9c10b7524dfa3bc035811"
+    },
+    "현대-B00146000|B5|B5 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B5",
+      "label": "B5 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B5.svg",
+      "brands": [],
+      "signature": "a54b05de85127ad555440db483ec07a0d42677822851afe672a900c41eab1dda"
+    },
+    "현대-B00146000|B6|B6 층 안내도": {
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B6",
+      "label": "B6 층 안내도",
+      "url": "floor-maps/hyundai/B00146000/B6.svg",
+      "brands": [],
+      "signature": "85fa9f30c83b7a1b0d1afd8d184157b995fa375265a440641fb510a91563122d"
+    },
+    "신세계-SC00002|11F|11F S GARDEN/전문식당가 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "11F",
+      "label": "11F S GARDEN/전문식당가 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/19/aelsFO7X4KMf.jpg",
+      "brands": [],
+      "signature": "bba01f5e488c0a1808f8a8bab5549adeaf101bd40c6b23a6c65773e354ecd1f4"
+    },
+    "신세계-SC00002|10F|10F 리틀신세계(아동,유아)/란제리 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "10F",
+      "label": "10F 리틀신세계(아동,유아)/란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/22/AbB8151XlKhY.png",
+      "brands": [],
+      "signature": "00e00d575de9056e985ff64b920c621afcc0389e7fa20341250e51065eb0778d"
+    },
+    "신세계-SC00002|9F|9F 가구/홈패션/가전/키친웨어 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "9F",
+      "label": "9F 가구/홈패션/가전/키친웨어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/16/XauqyL5ybz7i.png",
+      "brands": [],
+      "signature": "6a8d2f13289739819157415d98f853bae2f3da680dd50960a9e2fa6c6d9ef1ec"
+    },
+    "신세계-SC00002|8F|8F 뉴스트리트/베이직 스포츠/스포츠/아웃도어  안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "8F",
+      "label": "8F 뉴스트리트/베이직 스포츠/스포츠/아웃도어  안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/25/q50Em0NqTGJa.png",
+      "brands": [],
+      "signature": "04d86682d4f8cda0472325989cd18cd193e1c08560d768311ff88e975ebf1f5d"
+    },
+    "신세계-SC00002|7F|7F 골프/남성 캐주얼/남성 컨템포러리/정장 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "7F",
+      "label": "7F 골프/남성 캐주얼/남성 컨템포러리/정장 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/17/GY5FSwwKSZxi.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "97b664adb8b1e151ddd2215d8add175ad921521f790067145704f967b81883a3"
+    },
+    "신세계-SC00002|6F|6F 남성 부티크 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "6F",
+      "label": "6F 남성 부티크 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/22/ogKqbBuYpuah.png",
+      "brands": [],
+      "signature": "13cbdc9842a3a8f8747e4206b033495f8230457ce1971fc6582eb7da52d928b7"
+    },
+    "신세계-SC00002|5F|5F 여성 클래식/뉴 컨템포러리/핸드백 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "5F",
+      "label": "5F 여성 클래식/뉴 컨템포러리/핸드백 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/nfR19f2x0KZh.png",
+      "brands": [],
+      "signature": "4e4547bc8495cc36c9de7b81851bdd884c30b8263adc6b1fd7fb2858d4622ecd"
+    },
+    "신세계-SC00002|4F|4F 해외 컨템포러리/슈즈 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "4F",
+      "label": "4F 해외 컨템포러리/슈즈 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/10/Mi5nMtCO6X3u.png",
+      "brands": [],
+      "signature": "60ae868360edd9401b9232989935d7c7ba206615bf7b8311ddb97d5055ab0616"
+    },
+    "신세계-SC00002|3F|3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "3F",
+      "label": "3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/8GZEt98Wrw1Q.png",
+      "brands": [],
+      "signature": "2ba4ce423f6c20b41f5eb263101a06fae9269f12c345fe7f5484b608a06f37e0"
+    },
+    "신세계-SC00002|2F|2F 해외유명브랜드 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "2F",
+      "label": "2F 해외유명브랜드 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/71jjh2Df6dB9.png",
+      "brands": [],
+      "signature": "e6dcb94ccd4dff021988539c3303fa1e5415849367e37a87fb395db870b1928c"
+    },
+    "신세계-SC00002|1F|1M 액세서리/여행/F&B  안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "1F",
+      "label": "1M 액세서리/여행/F&B  안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/10/ZhFYZxopRHsM.png",
+      "brands": [],
+      "signature": "886559994a448a0d93fcf2377192cbfd199c9af715d431dea7b907a77a3d9ecf"
+    },
+    "신세계-SC00002|1F|1F 화장품/해외유명브랜드/잡화  안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "1F",
+      "label": "1F 화장품/해외유명브랜드/잡화  안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/9FpT8dkycVeB.png",
+      "brands": [],
+      "signature": "7e1660aaa414d60eb1c1518028949eed4d86619b98528d20cbcdca784e76079e"
+    },
+    "신세계-SC00002|B1F|B1 신세계 마켓 안내도": {
+      "company": "신세계",
+      "store": "강남",
+      "storeId": "신세계-SC00002",
+      "floor": "B1F",
+      "label": "B1 신세계 마켓 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/15/99hVBHQRhnA2.png",
+      "brands": [],
+      "signature": "281636655d59b6c63476c95abd6bf647c4a2e9420f6651e9f79558c30321269d"
+    },
+    "신세계-SC00006|9F|9F VIP서비스시설 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "9F",
+      "label": "9F VIP서비스시설 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/14/7OyNKZLsUZCn.png",
+      "brands": [],
+      "signature": "ff5682a4d7511555706ccff2e1a5241f217bd98483819c0f08a85e02a48516e1"
+    },
+    "신세계-SC00006|8F|8F 생활 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "8F",
+      "label": "8F 생활 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/02/wMmk9Ds91NM4.png",
+      "brands": [],
+      "signature": "6b3e431e0b7817ac95165bfade8f13a8817c1e735849674a661b09a1df9f4421"
+    },
+    "신세계-SC00006|7F|7F 남성/아웃도어 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "7F",
+      "label": "7F 남성/아웃도어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/02/13/hYdq4ikZw9Jj.jpg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "커스텀멜로우",
+        "킨록앤더슨",
+        "타미힐피거",
+        "폴로",
+        "헤지스"
+      ],
+      "signature": "0df4b09580a1dbd6ae5baf73a02704e87a619fd5487b9fae4d079a75eba9fe0a"
+    },
+    "신세계-SC00006|6F|6F 골프/아동유아 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "6F",
+      "label": "6F 골프/아동유아 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/12/11/evhK0SN2I2zj.png",
+      "brands": [],
+      "signature": "b4fae89cd6787d0023c32ce450f6423cacb0545ea83760f4b969cef75aca3a36"
+    },
+    "신세계-SC00006|5F|5F 영캐주얼/진캐주얼/영패션/이지 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "5F",
+      "label": "5F 영캐주얼/진캐주얼/영패션/이지 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/09/17/4ZtLbIgnZGBj.jpg",
+      "brands": [],
+      "signature": "d8487e37f4c72a6272827e1601a28b4d9d95eb7faa22cb07a71748c641bacf1d"
+    },
+    "신세계-SC00006|4F|4F 컨템퍼러리/커리어/언더웨어/멤버스바 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "4F",
+      "label": "4F 컨템퍼러리/커리어/언더웨어/멤버스바 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/07/9tpcWAfiOkSW.png",
+      "brands": [],
+      "signature": "fabed8bd015f8e0ba959568f824dd0740f5862aeb932513b1acba3daed786980"
+    },
+    "신세계-SC00006|3F|3F 해외패션/여성클래식/슈즈/핸드백/잡화  안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "3F",
+      "label": "3F 해외패션/여성클래식/슈즈/핸드백/잡화  안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/07/Ny2AmQRPWTwp.png",
+      "brands": [],
+      "signature": "2441503129a55dfa78ce02869e04ce645230fda57e64ee6a105e390366b033d5"
+    },
+    "신세계-SC00006|2F|2F 명품/화장품 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "2F",
+      "label": "2F 명품/화장품 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/10/nQX44bl2nMqd.png",
+      "brands": [],
+      "signature": "cbe3e0743d0b1ec67a38cc1bac2e238e210c31ffcdb7d772d130b643e4f9a297"
+    },
+    "신세계-SC00006|1F|1F 명품/광장/신세계갤러리 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "1F",
+      "label": "1F 명품/광장/신세계갤러리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/14/wEBsJ834tmia.png",
+      "brands": [],
+      "signature": "1d640d3722616d4a808dd59077ad6c20b16d4fac84a1eefd588b24e64494fa2d"
+    },
+    "신세계-SC00006|B1F|B1 신세계푸드마켓/푸드플라자/건강/사은행사장/카드센터 안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "B1F",
+      "label": "B1 신세계푸드마켓/푸드플라자/건강/사은행사장/카드센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/02/B4oJTwHVgl3H.png",
+      "brands": [],
+      "signature": "ac6797e79bca00a8f6e55e9cc46ed3301aa11563fbe204ba3f68dbacbe8c1393"
+    },
+    "신세계-SC00006|B2F|B2 발레 라운지  안내도": {
+      "company": "신세계",
+      "store": "광주",
+      "storeId": "신세계-SC00006",
+      "floor": "B2F",
+      "label": "B2 발레 라운지  안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/04/08/uu7Ft49XBb7Z.jpg",
+      "brands": [],
+      "signature": "01f7a7c97541f3d27fe37c6bc2b646933ae5632254353a29aa337bf00a9abb7a"
+    },
+    "신세계-SC00011|5F|5F 뽀로로빌리지&플레이파크 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "5F",
+      "label": "5F 뽀로로빌리지&플레이파크 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/07/25/ospXTcRDjwkc.jpg",
+      "brands": [],
+      "signature": "fd24f0138bcc0ade50cc633e2993da9a8ce360d0e5fe5e6460a90b016f0ab86a"
+    },
+    "신세계-SC00011|4F|4F 생활/식당가/신세계아카데미 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "4F",
+      "label": "4F 생활/식당가/신세계아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/11/h8mpGr70fs2Q.jpg",
+      "brands": [],
+      "signature": "0a538599103c88e6aea59316b89e2f9700bcdd1b0bae4aaceb2ed57449a6db95"
+    },
+    "신세계-SC00011|3F|3F 남성/스포츠/캐주얼 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "3F",
+      "label": "3F 남성/스포츠/캐주얼 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/10/15/oPMtNof53KKC.jpg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "빈폴",
+        "시리즈",
+        "에디션",
+        "올젠",
+        "웰메이드",
+        "지오지아",
+        "타미힐피거",
+        "파렌",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "89c719f9881d52394cb8ba88bd2e4e6e25c8438069133c818b943a639b7332f3"
+    },
+    "신세계-SC00011|2F|2F 여성/아동·유아/구두/라이프스타일 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "2F",
+      "label": "2F 여성/아동·유아/구두/라이프스타일 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/03/VDarZc1GcHYY.jpg",
+      "brands": [],
+      "signature": "f27985aa7052c946f2d49341620c1c16f7afbb505eef3658c6a4065024b77e68"
+    },
+    "신세계-SC00011|1F|1F 화장품/패션잡화/해외유명브랜드/스위트·카페 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "1F",
+      "label": "1F 화장품/패션잡화/해외유명브랜드/스위트·카페 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/17/CIeMT99ZVBnD.jpg",
+      "brands": [
+        "라코스테",
+        "폴로"
+      ],
+      "signature": "29cad166a02005d0daadfb73593fed4a8cecf5221943ba9b924849e306c7f2a0"
+    },
+    "신세계-SC00011|B1F|B1 발렛 라운지 안내도": {
+      "company": "신세계",
+      "store": "김해",
+      "storeId": "신세계-SC00011",
+      "floor": "B1F",
+      "label": "B1 발렛 라운지 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2025/10/02/cT6rahRL1V61.jpg",
+      "brands": [],
+      "signature": "7238ef1919f86cc7df58b3635a686ce9849bce12e687287b4db354002191bffc"
+    },
+    "신세계-SC00013|9F|9F 주라지 테마파크｜대구 아쿠아리움 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "9F",
+      "label": "9F 주라지 테마파크｜대구 아쿠아리움 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/18/9F-20261218030513-20261218030516.png",
+      "brands": [],
+      "signature": "e402bc26a62c10654ade3df11e5810b6f95c29e3403e0efa8bf131ef574a7ddd"
+    },
+    "신세계-SC00013|8F|8F 식당가(루앙스트리트)｜메가박스｜이케아 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "8F",
+      "label": "8F 식당가(루앙스트리트)｜메가박스｜이케아 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/8F-20261213093541-20261213093548.png",
+      "brands": [],
+      "signature": "104a7898b43303ee4582885ee33c225ee5c8a85201ff7ed6f3f2fd1f37c42fd4"
+    },
+    "신세계-SC00013|7F|7F 생활｜아동｜영캐주얼｜란제리｜슈즈｜핸드백 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "7F",
+      "label": "7F 생활｜아동｜영캐주얼｜란제리｜슈즈｜핸드백 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/7F-20261101091238-20261101091240.png",
+      "brands": [],
+      "signature": "f25f4d9ec6e6dda24bed208a05555c3c295ee769b5595bbfa2b31c505753c0e2"
+    },
+    "신세계-SC00013|6F|6F 여성 패션｜뉴컨템포러리｜스포츠｜골프 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "6F",
+      "label": "6F 여성 패션｜뉴컨템포러리｜스포츠｜골프 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/26/6F-20261126013406-20261126013408.png",
+      "brands": [],
+      "signature": "4eb95b4559433fd13967010ccff9be511b56ab8674e7f4d637a926149988599f"
+    },
+    "신세계-SC00013|5F|5F 럭셔리 부티크｜럭셔리 주얼리 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "5F",
+      "label": "5F 럭셔리 부티크｜럭셔리 주얼리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/5F-20261217102605-20261217102607.png",
+      "brands": [],
+      "signature": "1d2451a10162aa357f1f5b096abab4b85643ced3412c4eb714eb057b6b3e87d7"
+    },
+    "신세계-SC00013|4F|4F 럭셔리 패션 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "4F",
+      "label": "4F 럭셔리 패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/16/4F-20261216030111-20261216030114.png",
+      "brands": [],
+      "signature": "b9bdb719b1bab781df3511ac865fb03e6a5e18cb6b36d50ec2e24a4935889d1f"
+    },
+    "신세계-SC00013|3F|3F 패션｜시즌잡화 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "3F",
+      "label": "3F 패션｜시즌잡화 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/10/27/3F-20261027101026-20261027101028.png",
+      "brands": [],
+      "signature": "cc1b9bd4fc916fa33372a5f5a7fb1a61c6a4ef2b927017a46c0339ddba03167d"
+    },
+    "신세계-SC00013|2F|2F 남성 패션 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "2F",
+      "label": "2F 남성 패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/2F-20261204023938-20261204023941.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "be6b06f3ef394fb7e6cf200cd4e0a6d0856f0b7cd31943ad875dcade3845baf7"
+    },
+    "신세계-SC00013|1F|1F 화장품｜액세서리｜럭셔리 워치 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "1F",
+      "label": "1F 화장품｜액세서리｜럭셔리 워치 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/16/1F-20261216030020-20261216030022.png",
+      "brands": [],
+      "signature": "dc3a32be52724a6d4f3b278d4b830fb2a7c6d787eaa02d730912cf9355143a8f"
+    },
+    "신세계-SC00013|B1F|B1 스위트파크｜푸드마켓｜푸드플라자 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "B1F",
+      "label": "B1 스위트파크｜푸드마켓｜푸드플라자 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/24/B1-20261124100156-20261124100158.png",
+      "brands": [],
+      "signature": "3a37d8f449d701959ceb1c6e6da3624dd337225799bcdaf9a66d93edcde2f36a"
+    },
+    "신세계-SC00013|B2F|B2 발렛라운지 안내도": {
+      "company": "신세계",
+      "store": "대구",
+      "storeId": "신세계-SC00013",
+      "floor": "B2F",
+      "label": "B2 발렛라운지 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2025/07/11/B2_20250327141117.jpg",
+      "brands": [],
+      "signature": "3dda047cffa178410ff354ede4235ef77db9de7df76bdfd38118766030af8f06"
+    },
+    "신세계-SC00060||RF 하늘공원 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "",
+      "label": "RF 하늘공원 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2025/07/03/jC2sBbBzRPJB.jpg",
+      "brands": [],
+      "signature": "11519a7c9f692af88d9190f38c5cd28e010e619c6568c1e9a03b5f81bfcbf2be"
+    },
+    "신세계-SC00060|7F|7F 하이퍼그라운드｜신세계아카데미｜고객서비스센터 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "7F",
+      "label": "7F 하이퍼그라운드｜신세계아카데미｜고객서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/F69uJI3v20Tf.png",
+      "brands": [],
+      "signature": "217665a3920af5cf574329b5c0d1098b87569e4a8e0696c61bbc37fcf5a1e810"
+    },
+    "신세계-SC00060|6F|6F 하이퍼그라운드｜신세계갤러리｜메가박스(영화관)｜스몹 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "6F",
+      "label": "6F 하이퍼그라운드｜신세계갤러리｜메가박스(영화관)｜스몹 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/Gi2fUoWhzLEL.png",
+      "brands": [],
+      "signature": "61b8ad15e0b66f026bfee0869e0f123f796c0d34154eaa9dc5a24745999053af"
+    },
+    "신세계-SC00060|5F|5F 베로나 스트리트｜식당가｜한밭대식당 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "5F",
+      "label": "5F 베로나 스트리트｜식당가｜한밭대식당 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/09/14/5F_260915-20260914051952-20260914051959.png",
+      "brands": [],
+      "signature": "5e9bd9c522402a7f05e3c8ddc71409006ae221bb6267369a2e42fec2e40d7f55"
+    },
+    "신세계-SC00060|4F|4F 스포츠/아웃도어 ｜골프｜리틀신세계(아동/유아)｜란제리 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "4F",
+      "label": "4F 스포츠/아웃도어 ｜골프｜리틀신세계(아동/유아)｜란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/04/4F_261203-20261204101553-20261204101600.png",
+      "brands": [],
+      "signature": "f35aaf8c11b9eb9baf1eeb3375a5cab265b94e2dbe6222a64b660b4d77da6622"
+    },
+    "신세계-SC00060|3F|3F 여성｜남성｜슈즈｜핸드백 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "3F",
+      "label": "3F 여성｜남성｜슈즈｜핸드백 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/3F_261201-20261202095300-20261202095307.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "지이크",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "f2807b4e78ebed7366b3a2c414f1e8de1e6220399f5769a613d38aa1b5d74358"
+    },
+    "신세계-SC00060|2F|2F 해외패션｜멘즈 럭셔리 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "2F",
+      "label": "2F 해외패션｜멘즈 럭셔리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/bdCqJjhGrlir.png",
+      "brands": [],
+      "signature": "ecf025d29ac284e1a949891ba779e7854c76eb10e72106a6de3d6f075b953546"
+    },
+    "신세계-SC00060|1F|1F 해외유명브랜드｜럭셔리워치&주얼리｜코스메틱｜액세서리 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "1F",
+      "label": "1F 해외유명브랜드｜럭셔리워치&주얼리｜코스메틱｜액세서리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/11/1F_261210-20261211095820-20261211095827.png",
+      "brands": [],
+      "signature": "5fb420b2f9ceb0764660b4c4f136840126484a145eee161382eee40b753a8fb9"
+    },
+    "신세계-SC00060|B1F|B1 푸드마켓｜푸드홀｜델리｜생활 안내도": {
+      "company": "신세계",
+      "store": "대전",
+      "storeId": "신세계-SC00060",
+      "floor": "B1F",
+      "label": "B1 푸드마켓｜푸드홀｜델리｜생활 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/10/B1_261211-20261210060243-20261210060250.png",
+      "brands": [],
+      "signature": "19494bc691bdfa17029cb33d0f474d34ce658f17c5976f306f9c8f6e287cd421"
+    },
+    "신세계-SC00005|8F|8F 가전 전문관/고객서비스센터 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "8F",
+      "label": "8F 가전 전문관/고객서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/02/03/8Dm7nAAWNWck.jpg",
+      "brands": [],
+      "signature": "d85e84d088608dd981587311d98306fe62ba7ab71271da366339e0cdd185af9b"
+    },
+    "신세계-SC00005|7F|7F 리틀신세계(유아,아동)/가전/가구/홈패션/키친웨어 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "7F",
+      "label": "7F 리틀신세계(유아,아동)/가전/가구/홈패션/키친웨어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/16/2Rmw68Nm3n9K.png",
+      "brands": [],
+      "signature": "8026fbd05cb49397757081bc5b84a13181347e3f1d577458e092cdb8d27dccd6"
+    },
+    "신세계-SC00005|6F|6F 스포츠/아웃도어 전문관/신세계아카데미 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "6F",
+      "label": "6F 스포츠/아웃도어 전문관/신세계아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/03/06/6F-20260306090710-20260306090717.jpg",
+      "brands": [],
+      "signature": "32dbf8ba45e12798df97bb622de7b7e0ffb4ba4517b6fb46732af5dc9323f883"
+    },
+    "신세계-SC00005|5F|5F 골프/남성 캐주얼/남성 컨템포러리/신세계아카데미 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "5F",
+      "label": "5F 골프/남성 캐주얼/남성 컨템포러리/신세계아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/10/ml7eWwi2c7la.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "에디션",
+        "올젠",
+        "지오지아",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "페라로밀라노",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "e8f0f515c38064be15feeebe676646005c67becc7e7c7727456d93d72ebd5ec6"
+    },
+    "신세계-SC00005|4F|4F 여성 클래식/슈즈 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "4F",
+      "label": "4F 여성 클래식/슈즈 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/06/26/0626_4F-20260626113654-20260626113701.png",
+      "brands": [],
+      "signature": "4d903d2530d8f9e546d4bad3e5392618ed709bc63d18865a047a1599eaf9a83d"
+    },
+    "신세계-SC00005|3F|3F 여성 컨템포러리/란제리 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "3F",
+      "label": "3F 여성 컨템포러리/란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/10/6nAg8LvKP633.png",
+      "brands": [],
+      "signature": "d1d98c7f4e682112c81ff5ca66f97b0b6610e87c644f13504a06593fd7b8b3da"
+    },
+    "신세계-SC00005|2F|2F 영캐주얼/스트리트 캐주얼 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "2F",
+      "label": "2F 영캐주얼/스트리트 캐주얼 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/07/03/CPIMLCfrb4of.png",
+      "brands": [],
+      "signature": "b819cb849e290ca2b91f0827091244c450d3c280186ab93a06405e2f528629f6"
+    },
+    "신세계-SC00005|1F|1F 화장품/핸드백/패션/잡화 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "1F",
+      "label": "1F 화장품/핸드백/패션/잡화 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/11/XgxZWc4V3iRj.png",
+      "brands": [
+        "폴로"
+      ],
+      "signature": "25eef6d06ca30fa0088ebe7c1a86b3fd45b11f6aa2493301c9eaf9f8c821a7e4"
+    },
+    "신세계-SC00005|B1F|B1 신세계 푸드마켓ㆍF&B 안내도": {
+      "company": "신세계",
+      "store": "마산",
+      "storeId": "신세계-SC00005",
+      "floor": "B1F",
+      "label": "B1 신세계 푸드마켓ㆍF&B 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/11/10/1SS0Kw9RDOYM.png",
+      "brands": [],
+      "signature": "0d46fbfbe834a0e291861116bd002fb3d21f0cb3002c5b56fae97f3d3ae981da"
+    },
+    "신세계-SC00001|14F|14F 레스토랑 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "14F",
+      "label": "14F 레스토랑 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/04/21/K9vPlruRubSc.png",
+      "brands": [],
+      "signature": "028d0dd42f22333d766c79e1704903281ec4e2acae0e6cb3dd11f94640ebc8f9"
+    },
+    "신세계-SC00001|13F|13F 레스토랑/멤버십센터 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "13F",
+      "label": "13F 레스토랑/멤버십센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/07/14/13XbKftlkquE.png",
+      "brands": [],
+      "signature": "ddbc53da206ac352315e7e350c36560184d08746e46a2b698b83a69bf9d2d515"
+    },
+    "신세계-SC00001|12F|12F 엘지/삼성/밀레/상품권숍/면세점 고객센터 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "12F",
+      "label": "12F 엘지/삼성/밀레/상품권숍/면세점 고객센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/04/18/5NRZY6CvM5yp.jpg",
+      "brands": [],
+      "signature": "54138d8e2347bc030f685f3b55e669bd813a92e129759665d523766f24aef0ad"
+    },
+    "신세계-SC00001|11F|11F 면세점(패션잡화/식품/주류&담배/전자/캐릭터) 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "11F",
+      "label": "11F 면세점(패션잡화/식품/주류&담배/전자/캐릭터) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/07/18/DHXh2l872cG3.jpg",
+      "brands": [],
+      "signature": "9d8a8abb2ecd61983a63593ecfa6f97331b426c9e6ee717d19592418de87ff57"
+    },
+    "신세계-SC00001|10F|10F 면세점(화장품&향수) 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "10F",
+      "label": "10F 면세점(화장품&향수) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/02/19/DvBQcNaVZlT8.jpg",
+      "brands": [],
+      "signature": "b24435d44608fc506238175b2de69838ca5af57cf02e961133421ab6aa5ff1cc"
+    },
+    "신세계-SC00001|9F|9F 면세점(시계&주얼리/럭셔리패션/잡화/선글라스) 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "9F",
+      "label": "9F 면세점(시계&주얼리/럭셔리패션/잡화/선글라스) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/04/08/caYfl1bDLwWy.jpg",
+      "brands": [],
+      "signature": "dad31e0342ce23d988e1e609d5e05667b43150c430475562530ed11bee0725d7"
+    },
+    "신세계-SC00001|8F|8F 면세점(럭셔리 부티크/패션잡화) 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "8F",
+      "label": "8F 면세점(럭셔리 부티크/패션잡화) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/08/01/bVi92bGbIyap.jpg",
+      "brands": [],
+      "signature": "b4b027cafbf41f8a9aab9e4faea92d14bdf80d32c9c9aaa776b92931c2e1b4f2"
+    },
+    "신세계-SC00001|7F|7F 라이프 스타일/키즈 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "7F",
+      "label": "7F 라이프 스타일/키즈 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/05/bEpm8UZTd3KP.png",
+      "brands": [],
+      "signature": "ef546b55aee93f697b891b13143c796b4356a8253ec3259b38b94e3d5c6ea986"
+    },
+    "신세계-SC00001|6F|6F 럭셔리 남성 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "6F",
+      "label": "6F 럭셔리 남성 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/09/04/8918p7rSjDgo.png",
+      "brands": [],
+      "signature": "4c4f56fce2fa256294d20453a8d9289c3244a88c9ff4fed06f841d48c1f2fa93"
+    },
+    "신세계-SC00001|5F|5F 어반캐주얼/스포츠 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "5F",
+      "label": "5F 어반캐주얼/스포츠 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/03/12/T1VkIrHRp6uh.png",
+      "brands": [
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "폴로",
+        "헤지스"
+      ],
+      "signature": "a7d449096490bf94a6d29f25a9f5defec25f6ca72891ece754cb182aa2faa362"
+    },
+    "신세계-SC00001|4F|4F 컨템포러리 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "4F",
+      "label": "4F 컨템포러리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/19/z3JuHZyHFuy1.png",
+      "brands": [],
+      "signature": "be46e9548ab2cf8d4a7da51a88866558c18b7b347c5848e19c5425b67a134903"
+    },
+    "신세계-SC00001|3F|3F 럭셔리 디자이너 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "3F",
+      "label": "3F 럭셔리 디자이너 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/19/mjO6JK84wSk5.png",
+      "brands": [],
+      "signature": "5e973dd14bce553fd086b42cef2711b93ce1083952f8f24aeef3df8a89e156da"
+    },
+    "신세계-SC00001|2F|2F 럭셔리 부티크 / 주얼리 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "2F",
+      "label": "2F 럭셔리 부티크 / 주얼리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/04/hv0oKRJY6l9X.png",
+      "brands": [],
+      "signature": "856ec6e9d75cb43401ded90e93953ba88dbb54e33958b5ee728d852fb0bea54d"
+    },
+    "신세계-SC00001|1F|1F 럭셔리 부티크 / 코스메틱 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "1F",
+      "label": "1F 럭셔리 부티크 / 코스메틱 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/23/0HAuHRbEdqNv.png",
+      "brands": [],
+      "signature": "b706898d508c048ec75f097231233afa3393d4d4a2982415caeb1bb616844fae"
+    },
+    "신세계-SC00001|B1F|B1 푸드마켓 / 코스메틱 안내도": {
+      "company": "신세계",
+      "store": "본점",
+      "storeId": "신세계-SC00001",
+      "floor": "B1F",
+      "label": "B1 푸드마켓 / 코스메틱 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/09/08/abvGUnhqihEu.png",
+      "brands": [],
+      "signature": "60fc81b54dcd62bd298660c78ed55a464a981138bb4931d98784059fccabccb4"
+    },
+    "신세계-SC00008|11F|11F 골프레인지 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "11F",
+      "label": "11F 골프레인지 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/08/06/11F-250731-01-20250806104407-20250806104410.jpg",
+      "brands": [],
+      "signature": "ac8e9ed5e7b960c3a7a16f0369f4a0d0718aa7274fc08648da1128f781520e85"
+    },
+    "신세계-SC00008|10F|10F 트리니티클럽&스파 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "10F",
+      "label": "10F 트리니티클럽&스파 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/08/06/10F-250731-01-20250806104343-20250806104346.jpg",
+      "brands": [],
+      "signature": "cf02b69511c84804023520d7b9550d0d105d0140aceaeea679fd77defc15f548"
+    },
+    "신세계-SC00008|9F|9F 전문식당가/문화홀/주라지/고객서비스센터 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "9F",
+      "label": "9F 전문식당가/문화홀/주라지/고객서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/12/11/9F-251127-20251211034306-20251211034310.jpg",
+      "brands": [],
+      "signature": "516195382d6b83eb6c2f423c91d7de5eb5413746b2a46c422b040938c7c84751"
+    },
+    "신세계-SC00008|8F|8F 생활(가구,인테리어) 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "8F",
+      "label": "8F 생활(가구,인테리어) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/10/8F-261110-20261110112620-20261110112622.jpg",
+      "brands": [],
+      "signature": "9b02757b8eace5dd05a970636deccf1370dadb4aad6a35017c501a0f3bcde78b"
+    },
+    "신세계-SC00008|7F|7F 생활(가전,홈패션)/CGV 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "7F",
+      "label": "7F 생활(가전,홈패션)/CGV 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/08/7F-261208-20261208095341-20261208095343.jpg",
+      "brands": [],
+      "signature": "4a27842011c24dc279fba8b6c593a884d3631936aa431d5a4a3464f8a2e0400c"
+    },
+    "신세계-SC00008|6F|6F 골프/아동/신세계 갤러리/신세계 아카데미 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "6F",
+      "label": "6F 골프/아동/신세계 갤러리/신세계 아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/08/25/6F-260825-20260825093752-20260825093754.jpg",
+      "brands": [],
+      "signature": "f8e8a97c6651a27088f8ed49e2263f08c594bb3828cfe4a4634b768a6b2707f2"
+    },
+    "신세계-SC00008|5F|5F 남성/씨네드쉐프 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "5F",
+      "label": "5F 남성/씨네드쉐프 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/15/5F-261015-20261015100725-20261015100728.jpg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "66fd582db013b2582b25afc0ce4782bc9c3df3b56c53b414718123342da91d5e"
+    },
+    "신세계-SC00008|4F|4F 뉴컨템퍼러리/아이스링크 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "4F",
+      "label": "4F 뉴컨템퍼러리/아이스링크 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/15/4F-261015-20261015100645-20261015100648.jpg",
+      "brands": [],
+      "signature": "64dea5ed5193ed4fe2246fc7e975db9919fcc8d07799d181191c86b0bbec0df6"
+    },
+    "신세계-SC00008|3F|3F 컨템퍼러리/란제리 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "3F",
+      "label": "3F 컨템퍼러리/란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/30/3F-261130-20261130102729-20261130102731.jpg",
+      "brands": [],
+      "signature": "4f77a02060ea5117347fbd869f871b6c054aba513eb63b55dc334a61dcac45dd"
+    },
+    "신세계-SC00008|2F|2F 해외유명브랜드/럭셔리 워치 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "2F",
+      "label": "2F 해외유명브랜드/럭셔리 워치 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/2F-261201-20261201095337-20261201095340.jpg",
+      "brands": [],
+      "signature": "2895f6586cac6b9b08e77c1900544b92301ec3f76dbf84f223c1583a68329a76"
+    },
+    "신세계-SC00008|1F|1F 해외유명브랜드/화장품/스파랜드 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "1F",
+      "label": "1F 해외유명브랜드/화장품/스파랜드 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-261201-20261201095311-20261201095314.jpg",
+      "brands": [],
+      "signature": "19cae8392e289c90f5e2d21deea5ac26ce2fa85f0bf7931a3e133a00f947ab7f"
+    },
+    "신세계-SC00008|B1F|B1 푸드마켓/패션잡화/핸드백/이벤트홀 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "B1F",
+      "label": "B1 푸드마켓/패션잡화/핸드백/이벤트홀 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/14/Lsp9PMF300O5.jpg",
+      "brands": [],
+      "signature": "0e3a4733972cbb1263689072dca6775079d9f116d31186645b6025932761b001"
+    },
+    "신세계-SC00008|B2F|B2 하이퍼그라운드/주차장 안내도": {
+      "company": "신세계",
+      "store": "센텀",
+      "storeId": "신세계-SC00008",
+      "floor": "B2F",
+      "label": "B2 하이퍼그라운드/주차장 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/09/11/B2-260911-20260911095742-20260911095744.jpg",
+      "brands": [],
+      "signature": "f4bd63b2b1b573cf970c7b98674975db4a7baa98dab967035a5fe9fc8e300cbc"
+    },
+    "신세계-SC00010|9F|9F 전문식당가/아카데미/고객서비스센터/신세계상품권/S가든 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "9F",
+      "label": "9F 전문식당가/아카데미/고객서비스센터/신세계상품권/S가든 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/0903_9f-20260903110134-20260903110136.png",
+      "brands": [],
+      "signature": "7ea3ccae442c400611feb71254b636df0d1e2ccb1efb19c646e1bc3d6f8a3d9a"
+    },
+    "신세계-SC00010|8F|8F 아동/생활 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "8F",
+      "label": "8F 아동/생활 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/17/p9gon4Vnp7I2.png",
+      "brands": [],
+      "signature": "a5945c2120a0eaeb1514246cce65e9dc46da5cc5c63028eafddb0b0869cb150c"
+    },
+    "신세계-SC00010|7F|7F 남성/골프/아웃도어 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "7F",
+      "label": "7F 남성/골프/아웃도어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/07/13/0713_7F-20260713095150-20260713095153.jpg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "앤드지",
+        "올젠",
+        "웰메이드",
+        "지이크",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "86e542d8e0f28ac0d5c039c40143f947c4a552302e4fc1a5b08a413ff466c6a8"
+    },
+    "신세계-SC00010|6F|6F 스포츠/스트리트캐주얼 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "6F",
+      "label": "6F 스포츠/스트리트캐주얼 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/05/19/5.19_6F-20260519093953-20260519093955.jpg",
+      "brands": [],
+      "signature": "afa6167be93ffd576a5b3ff4f6b19ab9582d574d98fbe87486e885412c72b1fb"
+    },
+    "신세계-SC00010|5F|5F 영패션 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "5F",
+      "label": "5F 영패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/30/0901_5f-20260901101221-20260901101223.jpg",
+      "brands": [],
+      "signature": "6e243513452bc305f732e4658a9483c102fe7cf8b67f1d4e962608cf79a4fce5"
+    },
+    "신세계-SC00010|4F|4F 여성/구두/란제리 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "4F",
+      "label": "4F 여성/구두/란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/JGmmJngaBs0H.png",
+      "brands": [],
+      "signature": "b24453a1cc10a9b2d4989832556106dbc06a87990dc5e8e8350bfed95dc467f9"
+    },
+    "신세계-SC00010|3F|3F 해외유명브랜드/화장품/패션잡화/식품관 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "3F",
+      "label": "3F 해외유명브랜드/화장품/패션잡화/식품관 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/30/11.10_3f-20261110095249-20261110095251.png",
+      "brands": [],
+      "signature": "fef5aabb709954d9fdd4000b5d3f0b41719794c0a71260faa7ac484cc8ba4d6a"
+    },
+    "신세계-SC00010|2F|2F 푸드홀/신세계 팩토리스토어 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "2F",
+      "label": "2F 푸드홀/신세계 팩토리스토어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/01/1201_2f-20261201095421-20261201095424.png",
+      "brands": [],
+      "signature": "7288609df4dd72e8b1242b7add5af21ff76660e13764901214e2399ac84d5fb8"
+    },
+    "신세계-SC00010|1F|1F 영풍문고 안내도": {
+      "company": "신세계",
+      "store": "의정부",
+      "storeId": "신세계-SC00010",
+      "floor": "1F",
+      "label": "1F 영풍문고 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/0723_1F-20260723093147-20260723093150.jpg",
+      "brands": [],
+      "signature": "3c22f2d313ee95e82bc8018ccbc767a96f0c62092c059f440e9e7145f8604534"
+    },
+    "신세계-SC00009|6F|6F 신세계아카데미/통합서비스센터 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "6F",
+      "label": "6F 신세계아카데미/통합서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-6-20260917021711-20260917021713.jpg",
+      "brands": [],
+      "signature": "8b00eefa4fc63e1fe38d9cfe632b9f9ba7234bbc91d1de524aec9ef7270c2576"
+    },
+    "신세계-SC00009|5F|5F 전문식당가/스카이파크 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "5F",
+      "label": "5F 전문식당가/스카이파크 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-5-20260917021655-20260917021657.jpg",
+      "brands": [],
+      "signature": "31f8c099485cb787b8faeee0ba0d976d3a2342c0071dd45458b75643424afa3d"
+    },
+    "신세계-SC00009|4F|4F 생활/아동 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "4F",
+      "label": "4F 생활/아동 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-4-20260917021637-20260917021640.jpg",
+      "brands": [],
+      "signature": "f2865715130dbd18370127d9b43cdda10eb82c0bcdd53a8d6a84142cff22c6d6"
+    },
+    "신세계-SC00009|3F|3F 남성/골프 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "3F",
+      "label": "3F 남성/골프 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/11/04/A-3-20261104053520-20261104053522.jpg",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "시리즈",
+        "앤드지",
+        "지이크",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "430c5d09ea5d0184e7eeb6600674710249e30d9dbb23cb52665b7f32e8c02a51"
+    },
+    "신세계-SC00009|2F|2F 여성패션 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "2F",
+      "label": "2F 여성패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-2-20260917021541-20260917021543.jpg",
+      "brands": [],
+      "signature": "f6ddf74721e792bc1fe4f1de78109d448afe367446f4ca62aadf2f49720bca6e"
+    },
+    "신세계-SC00009|1F|1F 화장품/해외유명브랜드/잡화 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "1F",
+      "label": "1F 화장품/해외유명브랜드/잡화 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-1-20260917021519-20260917021529.jpg",
+      "brands": [],
+      "signature": "4e10a6b99bcf28a29552937f74d7054c80b89854b7b528511de186f70c882809"
+    },
+    "신세계-SC00009|B1F|B1 시외버스터미널/이마트 안내도": {
+      "company": "신세계",
+      "store": "천안아산",
+      "storeId": "신세계-SC00009",
+      "floor": "B1F",
+      "label": "B1 시외버스터미널/이마트 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-B1-20260917021459-20260917021504.jpg",
+      "brands": [],
+      "signature": "d99a280ecc6dfa4bb029a81acaf4f1225b7419043fbd77d9948e2618fef6044f"
+    },
+    "신세계-SC00003|10F|10F 신세계카드센터 l VIP라운지 l 신세계상품권샵 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "10F",
+      "label": "10F 신세계카드센터 l VIP라운지 l 신세계상품권샵 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/04/ZWwldPJ41Otm.png",
+      "brands": [],
+      "signature": "a1ee3a0cc4288920d6b10cb691e926470b5d105dbb56df27018c64cc22180441"
+    },
+    "신세계-SC00003|9F|9F 전문식당가 l 아카데미 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "9F",
+      "label": "9F 전문식당가 l 아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2025/07/30/Y2Cyo2UQQqx4.jpg",
+      "brands": [],
+      "signature": "8cc21445a620bd643afe55e105b1c0e5406ce19456e6410c62e2ec61b9f2c49d"
+    },
+    "신세계-SC00003|8F|8F 아동 l 유아 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "8F",
+      "label": "8F 아동 l 유아 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/12/07/fXlZSACVxA5P.png",
+      "brands": [],
+      "signature": "78a484bac8535ca063a93a0a73980f15ed3b98059f7c37a9b66fa19aabbba1c4"
+    },
+    "신세계-SC00003|7F|7F 골프 l 아웃도어 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "7F",
+      "label": "7F 골프 l 아웃도어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/05/11/CFfbmDnL9exn.jpg",
+      "brands": [],
+      "signature": "8e164d4226856789b4f516f44c9c0365522364dc40409ce9a5776842e09782f2"
+    },
+    "신세계-SC00003|6F|6F 스포츠 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "6F",
+      "label": "6F 스포츠 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/04/2jf3qykU4cpe.png",
+      "brands": [],
+      "signature": "963c3645f0ded1bfe873f3d8901e5092dbd6b3536406cb538b23623bcb74ff30"
+    },
+    "신세계-SC00003|5F|5F 남성 패션 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "5F",
+      "label": "5F 남성 패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/09/17/vBrRCqw1Jgse.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "앤드지",
+        "올젠",
+        "커스텀멜로우",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "e7bf46b1f00860877f27285454729800bf6e76de7143b556d52120a1b4a6f53b"
+    },
+    "신세계-SC00003|4F|4F 여성캐주얼ㅣ잡화 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "4F",
+      "label": "4F 여성캐주얼ㅣ잡화 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/30/sTewsd7Be7L5.png",
+      "brands": [],
+      "signature": "8bc79517947b63af2f7f6cf283d0347645fe0ffd6404a2921385737550816a84"
+    },
+    "신세계-SC00003|3F|3F 여성 패션 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "3F",
+      "label": "3F 여성 패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/16/c2BAdnPRjvo7.png",
+      "brands": [],
+      "signature": "44fe80894126b2638dabb022a5f4ce3159e6ec932fff7c9a87caa600bf6749fa"
+    },
+    "신세계-SC00003|2F|2F 해외패션 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "2F",
+      "label": "2F 해외패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/02/4S0PeTHaZZvF.png",
+      "brands": [],
+      "signature": "05fc79899e7e88a4f1d511c19fbfddf2dd29fcbe5e0d1d5b927f9b51d23b7ba3"
+    },
+    "신세계-SC00003|1F|1F 화장품 l 주얼리 l 패션잡화 l 해외유명브랜드 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "1F",
+      "label": "1F 화장품 l 주얼리 l 패션잡화 l 해외유명브랜드 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/05/19/ZmM8FUm8l5Xr.png",
+      "brands": [],
+      "signature": "2b26c862a3393bf400ef87d6cb32602d65d83e616a54e850a8382ac92af60929"
+    },
+    "신세계-SC00003|B1F|B1 고메스트리트 l 스위트&델리 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "B1F",
+      "label": "B1 고메스트리트 l 스위트&델리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/30/nF5PztAiJJ3Z.png",
+      "brands": [],
+      "signature": "7fcaa96a4af53b2a5b318c92275e82dc2e76491c49b461bf432683cacdab61ff"
+    },
+    "신세계-SC00003|B2F|B2 패션스트리트 l 신세계 팩토리스토어 안내도": {
+      "company": "신세계",
+      "store": "타임스퀘어",
+      "storeId": "신세계-SC00003",
+      "floor": "B2F",
+      "label": "B2 패션스트리트 l 신세계 팩토리스토어 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/13/2FfaaLWXhvTv.jpg",
+      "brands": [],
+      "signature": "94600cc67ecb8e6a00de797e1673c8d96adfeb67bb2dd7ec661b1f31304f994e"
+    },
+    "신세계-SC00012|3F|3F 남성패션 I 스포츠·아웃도어 I 스트리트패션 I 신세계아카데미 I 고객서비스센터 안내도": {
+      "company": "신세계",
+      "store": "하남",
+      "storeId": "신세계-SC00012",
+      "floor": "3F",
+      "label": "3F 남성패션 I 스포츠·아웃도어 I 스트리트패션 I 신세계아카데미 I 고객서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/09/30/7WlmZ1yqXtCZ.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "빈폴",
+        "앤드지",
+        "올젠",
+        "지오지아",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "4845e5e7d9e3ecefce4be31e787adc4b0b5c673c1f2324b6d7a09383583758cc"
+    },
+    "신세계-SC00012|2F|2F 해외유명브랜드 I 화장품 I 패션잡화 I 슈즈 I 골프 안내도": {
+      "company": "신세계",
+      "store": "하남",
+      "storeId": "신세계-SC00012",
+      "floor": "2F",
+      "label": "2F 해외유명브랜드 I 화장품 I 패션잡화 I 슈즈 I 골프 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/10/02/ZMv50WXVsMBq.png",
+      "brands": [],
+      "signature": "1fd35d8ecb7377d56404b4c179e361ca068d3c66a601fa40a66f896826663825"
+    },
+    "신세계-SC00012|1F|1F 여성패션 I 여성캐주얼 I 아동·유아 (리틀신세계) 안내도": {
+      "company": "신세계",
+      "store": "하남",
+      "storeId": "신세계-SC00012",
+      "floor": "1F",
+      "label": "1F 여성패션 I 여성캐주얼 I 아동·유아 (리틀신세계) 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/04/JasJWMnRoYsr.png",
+      "brands": [],
+      "signature": "cd1b27a4bf0b4c430659475fab458e337b99c1d9b884664421f0240e33a9a498"
+    },
+    "신세계-SC00012|B1F|B1  푸드홀·식당가 (고메가든) I 생활 안내도": {
+      "company": "신세계",
+      "store": "하남",
+      "storeId": "신세계-SC00012",
+      "floor": "B1F",
+      "label": "B1  푸드홀·식당가 (고메가든) I 생활 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/15/PxzZkZ7XtwHC.png",
+      "brands": [],
+      "signature": "61c39596cc3e1f08f2df8fdb7db7ac774e9be1804fb9c43e39cdd16185549e2f"
+    },
+    "신세계-SC00007|10F|10F S 가든 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "10F",
+      "label": "10F S 가든 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/03/30/0WgaunBMESn8.png",
+      "brands": [],
+      "signature": "6939563ea86f3443692b3cf333565e77b2c25b1219342480d7440146f0052b39"
+    },
+    "신세계-SC00007|9F|9F CGV · 푸드홀 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "9F",
+      "label": "9F CGV · 푸드홀 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/06/16/IMG_9669.png",
+      "brands": [],
+      "signature": "29e8827318192c7abd44b2c829bca91cebe00f2ad985764d10e52e2f9d64b4eb"
+    },
+    "신세계-SC00007|8F|8F 아동 · 골프 · 아카데미 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "8F",
+      "label": "8F 아동 · 골프 · 아카데미 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/17/8F_261217-20261217114312-20261217114315.png",
+      "brands": [],
+      "signature": "9e8cab7d112e4171cfd29d202090c601adcb15930dc36f0cf8a9075c0d24cae6"
+    },
+    "신세계-SC00007|7F|7F 전문식당가 · 고객서비스센터 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "7F",
+      "label": "7F 전문식당가 · 고객서비스센터 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/06/12/F913yqCylKas.png",
+      "brands": [],
+      "signature": "1f683862a2b06efc0a6a94639d452711b816a1344ccc06a122e070930faf2883"
+    },
+    "신세계-SC00007|6F|6F 생활 <------> 스포츠 [주차동8F] 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "6F",
+      "label": "6F 생활 <------> 스포츠 [주차동8F] 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/6F_261201-20261201100055-20261201100058.png",
+      "brands": [],
+      "signature": "9b8d8ac18794fecdca78dddce2c1718bf4c3b52a1274321a5afe1456d17744ab"
+    },
+    "신세계-SC00007|5F|5F 남성패션 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "5F",
+      "label": "5F 남성패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/30/5F_261001-20260930071520-20260930071523.png",
+      "brands": [
+        "갤럭시라이프스타일",
+        "라코스테",
+        "브룩스브라더스",
+        "빈폴",
+        "시리즈",
+        "앤드지",
+        "올젠",
+        "커스텀멜로우",
+        "킨록앤더슨",
+        "타미힐피거",
+        "폴로",
+        "헤지스",
+        "헨리코튼"
+      ],
+      "signature": "aa34378d5edbe9e2b0cad6c9b064da30be2a321d3bd5838a5be2eab256d1d18d"
+    },
+    "신세계-SC00007|4F|4F 스트리트패션 · 스포츠 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "4F",
+      "label": "4F 스트리트패션 · 스포츠 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/4F_261201-20261201100029-20261201100032.png",
+      "brands": [],
+      "signature": "b090131ed61b88addef501176b2b43b57c27769632d9ff6baacde1ce3e0286d3"
+    },
+    "신세계-SC00007|3F|3F 여성 캐주얼 · 슈즈 · 핸드백 · 란제리 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "3F",
+      "label": "3F 여성 캐주얼 · 슈즈 · 핸드백 · 란제리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/17/3F_261217-20261217061520-20261217061523.png",
+      "brands": [],
+      "signature": "da5af3949cad7635e29f9e9047f08559cf97f0120c032558d55de4e6eea875d6"
+    },
+    "신세계-SC00007|2F|2F 여성패션 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "2F",
+      "label": "2F 여성패션 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/30/2F_261001-20260930071319-20260930071325.png",
+      "brands": [],
+      "signature": "ed94b205a54a1313ec0b09f2f8f8e4f3feab7a74522049101b1a2949cafb65cf"
+    },
+    "신세계-SC00007|1F|1F 화장품 · 해외유명브랜드 · 럭셔리 워치&주얼리 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "1F",
+      "label": "1F 화장품 · 해외유명브랜드 · 럭셔리 워치&주얼리 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/18/01RIo2qZ5ow2.png",
+      "brands": [],
+      "signature": "b91623011fabfcb7af3faed335940a58279c309f7cdbbd2516e031d18313161c"
+    },
+    "신세계-SC00007|B1F|B1 해외유명브랜드 · 럭셔리 퍼퓸&슈즈 <--> [주차동]  <--> [스타필드마켓 죽전] 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "B1F",
+      "label": "B1 해외유명브랜드 · 럭셔리 퍼퓸&슈즈 <--> [주차동]  <--> [스타필드마켓 죽전] 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/11/10/LOcTWL8YuwRF.png",
+      "brands": [],
+      "signature": "b7b0680beb8318e40419d0a12e5c75105b7d9bfc304487a4edadf24c8705afa4"
+    },
+    "신세계-SC00007|B2F|B2 푸드마켓 안내도": {
+      "company": "신세계",
+      "store": "경기",
+      "storeId": "신세계-SC00007",
+      "floor": "B2F",
+      "label": "B2 푸드마켓 안내도",
+      "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/04/30/GbD73vRm0TNW.png",
+      "brands": [],
+      "signature": "2bdc894c6f440f609ae7ce767b18b14620ef21431f047e983e3de6fba48475e8"
+    }
+  }
 }

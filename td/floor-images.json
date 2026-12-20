@@ -1,5 +1,4362 @@
 {
-  "lastUpdated": null,
-  "diagnostics": [],
-  "data": {}
+  "lastUpdated": "2026-12-20T09:34:17.850Z",
+  "diagnostics": [
+    {
+      "storeId": "현대-B00142000",
+      "store": "목동",
+      "status": "ok",
+      "floors": 14,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00122000",
+      "store": "무역센터",
+      "status": "ok",
+      "floors": 15,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00141000",
+      "store": "미아",
+      "status": "ok",
+      "floors": 16,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00121000",
+      "store": "본점",
+      "status": "ok",
+      "floors": 10,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00127000",
+      "store": "신촌",
+      "status": "ok",
+      "floors": 18,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00140000",
+      "store": "여의도",
+      "status": "ok",
+      "floors": 12,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00129000",
+      "store": "울산",
+      "status": "ok",
+      "floors": 20,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00143000",
+      "store": "중동",
+      "status": "ok",
+      "floors": 32,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00126000",
+      "store": "천호",
+      "status": "ok",
+      "floors": 18,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00147000",
+      "store": "충청",
+      "status": "ok",
+      "floors": 10,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00145000",
+      "store": "킨텍스",
+      "status": "ok",
+      "floors": 15,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00148000",
+      "store": "판교",
+      "status": "ok",
+      "floors": 16,
+      "format": "svg"
+    },
+    {
+      "storeId": "현대-B00146000",
+      "store": "대구",
+      "status": "ok",
+      "floors": 15,
+      "format": "svg"
+    },
+    {
+      "storeId": "신세계-SC00002",
+      "store": "강남",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00006",
+      "store": "광주",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00011",
+      "store": "김해",
+      "status": "ok",
+      "floors": 6
+    },
+    {
+      "storeId": "신세계-SC00013",
+      "store": "대구",
+      "status": "ok",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00060",
+      "store": "대전",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00005",
+      "store": "마산",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00001",
+      "store": "본점",
+      "status": "ok",
+      "floors": 15
+    },
+    {
+      "storeId": "신세계-SC00008",
+      "store": "센텀",
+      "status": "ok",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00010",
+      "store": "의정부",
+      "status": "ok",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00009",
+      "store": "천안아산",
+      "status": "ok",
+      "floors": 7
+    },
+    {
+      "storeId": "신세계-SC00003",
+      "store": "타임스퀘어",
+      "status": "ok",
+      "floors": 12
+    },
+    {
+      "storeId": "신세계-SC00012",
+      "store": "하남",
+      "status": "ok",
+      "floors": 4
+    },
+    {
+      "storeId": "신세계-SC00007",
+      "store": "경기",
+      "status": "ok",
+      "floors": 12
+    }
+  ],
+  "data": {
+    "B00142000": [
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "앤드지",
+          "지이크",
+          "타미힐피거",
+          "폴로",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      }
+    ],
+    "B00122000": [
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "폴로"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      }
+    ],
+    "B00141000": [
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브렌우드",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "지오지아",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      }
+    ],
+    "B00121000": [
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      }
+    ],
+    "B00127000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "브룩스브라더스",
+          "시리즈",
+          "앤드지",
+          "에디션",
+          "올젠",
+          "지오지아",
+          "지이크",
+          "커스텀멜로우"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      }
+    ],
+    "B00140000": [
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": [
+          "폴로"
+        ]
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      }
+    ],
+    "B00129000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "웰메이드",
+          "타미힐피거",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B7",
+        "label": "B7 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B7.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B7-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      }
+    ],
+    "B00143000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "웰메이드",
+          "지오지아",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "테일던",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "WEST 10F",
+        "label": "WEST 10F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 9F",
+        "label": "WEST 9F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 8F",
+        "label": "WEST 8F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 7F",
+        "label": "WEST 7F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 6F",
+        "label": "WEST 6F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 5F",
+        "label": "WEST 5F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 4F",
+        "label": "WEST 4F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 3F",
+        "label": "WEST 3F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 2F",
+        "label": "WEST 2F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 1F",
+        "label": "WEST 1F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B1",
+        "label": "WEST B1 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B2",
+        "label": "WEST B2 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B3",
+        "label": "WEST B3 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B4",
+        "label": "WEST B4 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B5",
+        "label": "WEST B5 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B6",
+        "label": "WEST B6 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      }
+    ],
+    "B00126000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "올젠",
+          "타미힐피거",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      }
+    ],
+    "B00147000": [
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "올젠",
+          "웰메이드",
+          "지이크",
+          "타미힐피거",
+          "파렌",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      }
+    ],
+    "B00145000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "커스텀멜로우",
+          "킨록앤더슨",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      }
+    ],
+    "B00148000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": [
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "커스텀멜로우",
+          "테일던",
+          "폴로",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": [
+          "타미힐피거"
+        ]
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      }
+    ],
+    "B00146000": [
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "테일던",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      }
+    ],
+    "SC00002": [
+      {
+        "floor": "11F",
+        "label": "11F S GARDEN/전문식당가 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/19/aelsFO7X4KMf.jpg",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 리틀신세계(아동,유아)/란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/22/AbB8151XlKhY.png",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 가구/홈패션/가전/키친웨어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/16/XauqyL5ybz7i.png",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 뉴스트리트/베이직 스포츠/스포츠/아웃도어  안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/08/25/q50Em0NqTGJa.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 골프/남성 캐주얼/남성 컨템포러리/정장 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/17/GY5FSwwKSZxi.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "38ed1adc1918db921fb60c0175cb66282385b7e972e0ab7d84db98008f658cd7",
+          "sourceHash": "3701729cddd90750c7e8d59b1cc6f20a064dc56d085f211012ba9a1391b6cfd1",
+          "matchedBrands": [
+            "빈폴",
+            "시리즈",
+            "지이크",
+            "타미힐피거",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "커스텀멜로우",
+            "폴로"
+          ],
+          "regions": [
+            {
+              "brand": "시리즈",
+              "left": 1745,
+              "top": 632,
+              "width": 74,
+              "height": 147,
+              "confidence": 97
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 723,
+              "top": 700,
+              "width": 122,
+              "height": 73,
+              "confidence": 94
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 723,
+              "top": 775,
+              "width": 60,
+              "height": 69,
+              "confidence": 94
+            },
+            {
+              "brand": "헤지스",
+              "left": 785,
+              "top": 775,
+              "width": 60,
+              "height": 69,
+              "confidence": 93
+            },
+            {
+              "brand": "빈폴",
+              "left": 881,
+              "top": 968,
+              "width": 88,
+              "height": 101,
+              "confidence": 97
+            },
+            {
+              "brand": "지이크",
+              "left": 1751,
+              "top": 1043,
+              "width": 103,
+              "height": 65,
+              "confidence": 89
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00002/38ed1adc1918db921fb6-managed.svg"
+      },
+      {
+        "floor": "6F",
+        "label": "6F 남성 부티크 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/10/22/ogKqbBuYpuah.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 여성 클래식/뉴 컨템포러리/핸드백 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/11/25/nfR19f2x0KZh.png",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 해외 컨템포러리/슈즈 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/10/Mi5nMtCO6X3u.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 인터내셔널 디자이너/럭셔리 워치&주얼리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/02/8GZEt98Wrw1Q.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 해외유명브랜드 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/71jjh2Df6dB9.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1M 액세서리/여행/F&B  안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/10/ZhFYZxopRHsM.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품/해외유명브랜드/잡화  안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/03/9FpT8dkycVeB.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 신세계 마켓 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00002/guide/floor/__icsFiles/afieldfile/2026/12/15/99hVBHQRhnA2.png",
+        "brands": []
+      }
+    ],
+    "SC00006": [
+      {
+        "floor": "9F",
+        "label": "9F VIP서비스시설 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/14/7OyNKZLsUZCn.png",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 생활 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/02/wMmk9Ds91NM4.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 남성/아웃도어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/02/13/hYdq4ikZw9Jj.jpg",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "커스텀멜로우",
+          "킨록앤더슨",
+          "타미힐피거",
+          "폴로",
+          "헤지스"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "d67add9988065d0dff9024af3ae321d2ee9770cca554b7727b27513908b3a6ff",
+          "sourceHash": "06985d7418473f2c7d3be32b28e8f62db73c7a046750991cfc677eaaa157c090",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "빈폴",
+            "시리즈",
+            "타미힐피거",
+            "폴로",
+            "헤지스"
+          ],
+          "unmatchedBrands": [
+            "커스텀멜로우",
+            "킨록앤더슨"
+          ],
+          "regions": [
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1740,
+              "top": 193,
+              "width": 229,
+              "height": 175,
+              "confidence": 91
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1793,
+              "top": 370,
+              "width": 176,
+              "height": 176,
+              "confidence": 94
+            },
+            {
+              "brand": "시리즈",
+              "left": 870,
+              "top": 528,
+              "width": 152,
+              "height": 157,
+              "confidence": 96
+            },
+            {
+              "brand": "라코스테",
+              "left": 1793,
+              "top": 549,
+              "width": 176,
+              "height": 175,
+              "confidence": 96
+            },
+            {
+              "brand": "폴로",
+              "left": 1793,
+              "top": 727,
+              "width": 176,
+              "height": 175,
+              "confidence": 97
+            },
+            {
+              "brand": "헤지스",
+              "left": 1793,
+              "top": 905,
+              "width": 176,
+              "height": 176,
+              "confidence": 92
+            },
+            {
+              "brand": "빈폴",
+              "left": 1740,
+              "top": 1083,
+              "width": 229,
+              "height": 176,
+              "confidence": 97
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00006/d67add9988065d0dff90-managed.svg"
+      },
+      {
+        "floor": "6F",
+        "label": "6F 골프/아동유아 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/12/11/evhK0SN2I2zj.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 영캐주얼/진캐주얼/영패션/이지 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/09/17/4ZtLbIgnZGBj.jpg",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 컨템퍼러리/커리어/언더웨어/멤버스바 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/07/9tpcWAfiOkSW.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 해외패션/여성클래식/슈즈/핸드백/잡화  안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/07/Ny2AmQRPWTwp.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 명품/화장품 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/10/nQX44bl2nMqd.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 명품/광장/신세계갤러리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/10/14/wEBsJ834tmia.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 신세계푸드마켓/푸드플라자/건강/사은행사장/카드센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/11/02/B4oJTwHVgl3H.png",
+        "brands": []
+      },
+      {
+        "floor": "B2F",
+        "label": "B2 발레 라운지  안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00006/guide/floor/__icsFiles/afieldfile/2026/04/08/uu7Ft49XBb7Z.jpg",
+        "brands": []
+      }
+    ],
+    "SC00011": [
+      {
+        "floor": "5F",
+        "label": "5F 뽀로로빌리지&플레이파크 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/07/25/ospXTcRDjwkc.jpg",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 생활/식당가/신세계아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/11/h8mpGr70fs2Q.jpg",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 남성/스포츠/캐주얼 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/10/15/oPMtNof53KKC.jpg",
+        "brands": [
+          "갤럭시라이프스타일",
+          "빈폴",
+          "시리즈",
+          "에디션",
+          "올젠",
+          "웰메이드",
+          "지오지아",
+          "타미힐피거",
+          "파렌",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "50fe86e87a5f32ae39c452180f921d575a5d66a5620c5c5046ecd8d1605d14a6",
+          "sourceHash": "718091cf09f6b09cccc87d4e50212fac623d51c8176444a2765569a98daca6ff",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "시리즈",
+            "에디션",
+            "올젠",
+            "웰메이드",
+            "지오지아",
+            "타미힐피거",
+            "파렌",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "빈폴"
+          ],
+          "regions": [
+            {
+              "brand": "파렌",
+              "left": 608,
+              "top": 882,
+              "width": 56,
+              "height": 93,
+              "confidence": 85
+            },
+            {
+              "brand": "지오지아",
+              "left": 668,
+              "top": 882,
+              "width": 58,
+              "height": 93,
+              "confidence": 93
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 381,
+              "top": 1008,
+              "width": 94,
+              "height": 66,
+              "confidence": 94
+            },
+            {
+              "brand": "시리즈",
+              "left": 862,
+              "top": 1009,
+              "width": 110,
+              "height": 65,
+              "confidence": 97
+            },
+            {
+              "brand": "헤지스",
+              "left": 614,
+              "top": 1104,
+              "width": 93,
+              "height": 120,
+              "confidence": 93
+            },
+            {
+              "brand": "웰메이드",
+              "left": 233,
+              "top": 1105,
+              "width": 84,
+              "height": 119,
+              "confidence": 90
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 385,
+              "top": 1105,
+              "width": 56,
+              "height": 119,
+              "confidence": 96
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 707,
+              "top": 1105,
+              "width": 75,
+              "height": 88,
+              "confidence": 93
+            },
+            {
+              "brand": "에디션",
+              "left": 317,
+              "top": 1106,
+              "width": 68,
+              "height": 118,
+              "confidence": 97
+            },
+            {
+              "brand": "올젠",
+              "left": 441,
+              "top": 1106,
+              "width": 87,
+              "height": 118,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00011/50fe86e87a5f32ae39c4-managed.svg"
+      },
+      {
+        "floor": "2F",
+        "label": "2F 여성/아동·유아/구두/라이프스타일 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/03/VDarZc1GcHYY.jpg",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품/패션잡화/해외유명브랜드/스위트·카페 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2026/12/17/CIeMT99ZVBnD.jpg",
+        "brands": [
+          "라코스테",
+          "폴로"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "f5997a67a5be8ee281ed913280aad0ca1c0d8cf142a64cc92c7ce1029f655fb4",
+          "sourceHash": "8ad399738fd32c4b46a81532c8293400ac322c932d34941a047b4523b5a295e1",
+          "matchedBrands": [
+            "라코스테",
+            "폴로"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "폴로",
+              "left": 927,
+              "top": 520,
+              "width": 172,
+              "height": 134,
+              "confidence": 97
+            },
+            {
+              "brand": "라코스테",
+              "left": 1276,
+              "top": 531,
+              "width": 183,
+              "height": 113,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00011/f5997a67a5be8ee281ed-managed.svg"
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 발렛 라운지 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00011/guide/floor/__icsFiles/afieldfile/2025/10/02/cT6rahRL1V61.jpg",
+        "brands": []
+      }
+    ],
+    "SC00013": [
+      {
+        "floor": "9F",
+        "label": "9F 주라지 테마파크｜대구 아쿠아리움 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/18/9F-20261218030513-20261218030516.png",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 식당가(루앙스트리트)｜메가박스｜이케아 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/8F-20261213093541-20261213093548.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 생활｜아동｜영캐주얼｜란제리｜슈즈｜핸드백 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/7F-20261101091238-20261101091240.png",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 여성 패션｜뉴컨템포러리｜스포츠｜골프 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/26/6F-20261126013406-20261126013408.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 럭셔리 부티크｜럭셔리 주얼리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/5F-20261217102605-20261217102607.png",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 럭셔리 패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/16/4F-20261216030111-20261216030114.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 패션｜시즌잡화 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/10/27/3F-20261027101026-20261027101028.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 남성 패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/17/2F-20261204023938-20261204023941.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "af78979eda5a7aff0021a100dc0cea491ea61bb7018268053dd35714bc201362",
+          "sourceHash": "5064de4380a42ffcc8156c149e4b37931f8bd714b0a6708c7042d87e48168951",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "브룩스브라더스",
+            "빈폴",
+            "시리즈",
+            "지이크",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "커스텀멜로우"
+          ],
+          "regions": [
+            {
+              "brand": "시리즈",
+              "left": 1098,
+              "top": 695,
+              "width": 131,
+              "height": 176,
+              "confidence": 97
+            },
+            {
+              "brand": "지이크",
+              "left": 1429,
+              "top": 714,
+              "width": 153,
+              "height": 77,
+              "confidence": 93
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1429,
+              "top": 794,
+              "width": 153,
+              "height": 77,
+              "confidence": 96
+            },
+            {
+              "brand": "헤지스",
+              "left": 1273,
+              "top": 923,
+              "width": 153,
+              "height": 147,
+              "confidence": 93
+            },
+            {
+              "brand": "브룩스브라더스",
+              "left": 1429,
+              "top": 923,
+              "width": 153,
+              "height": 147,
+              "confidence": 96
+            },
+            {
+              "brand": "라코스테",
+              "left": 618,
+              "top": 1111,
+              "width": 142,
+              "height": 161,
+              "confidence": 96
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 762,
+              "top": 1111,
+              "width": 118,
+              "height": 161,
+              "confidence": 94
+            },
+            {
+              "brand": "폴로",
+              "left": 882,
+              "top": 1111,
+              "width": 185,
+              "height": 161,
+              "confidence": 74
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1069,
+              "top": 1111,
+              "width": 143,
+              "height": 161,
+              "confidence": 94
+            },
+            {
+              "brand": "빈폴",
+              "left": 1214,
+              "top": 1111,
+              "width": 150,
+              "height": 161,
+              "confidence": 94
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00013/af78979eda5a7aff0021-managed.svg"
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품｜액세서리｜럭셔리 워치 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/12/16/1F-20261216030020-20261216030022.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 스위트파크｜푸드마켓｜푸드플라자 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2026/11/24/B1-20261124100156-20261124100158.png",
+        "brands": []
+      },
+      {
+        "floor": "B2F",
+        "label": "B2 발렛라운지 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00013/guide/floor/__icsFiles/afieldfile/2025/07/11/B2_20250327141117.jpg",
+        "brands": []
+      }
+    ],
+    "SC00060": [
+      {
+        "floor": "",
+        "label": "RF 하늘공원 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2025/07/03/jC2sBbBzRPJB.jpg",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 하이퍼그라운드｜신세계아카데미｜고객서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/F69uJI3v20Tf.png",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 하이퍼그라운드｜신세계갤러리｜메가박스(영화관)｜스몹 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/Gi2fUoWhzLEL.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 베로나 스트리트｜식당가｜한밭대식당 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/09/14/5F_260915-20260914051952-20260914051959.png",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 스포츠/아웃도어 ｜골프｜리틀신세계(아동/유아)｜란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/04/4F_261203-20261204101553-20261204101600.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 여성｜남성｜슈즈｜핸드백 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/02/3F_261201-20261202095300-20261202095307.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "7706a6a306abcba80788f86b893387c9047478fd82d4e2fcba180bd722409e3b",
+          "sourceHash": "3b0337d410351d0737a9b0f21aaba361a8f3b473461c0b38936bc0590881f65e",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "빈폴",
+            "시리즈",
+            "지이크",
+            "타미힐피거"
+          ],
+          "unmatchedBrands": [
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "regions": [
+            {
+              "brand": "지이크",
+              "left": 1610,
+              "top": 504,
+              "width": 62,
+              "height": 121,
+              "confidence": 92
+            },
+            {
+              "brand": "라코스테",
+              "left": 1689,
+              "top": 532,
+              "width": 79,
+              "height": 116,
+              "confidence": 95
+            },
+            {
+              "brand": "빈폴",
+              "left": 1408,
+              "top": 750,
+              "width": 62,
+              "height": 117,
+              "confidence": 94
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1409,
+              "top": 869,
+              "width": 61,
+              "height": 119,
+              "confidence": 96
+            },
+            {
+              "brand": "시리즈",
+              "left": 1689,
+              "top": 991,
+              "width": 79,
+              "height": 105,
+              "confidence": 96
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1399,
+              "top": 1083,
+              "width": 51,
+              "height": 148,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00060/7706a6a306abcba80788-managed.svg"
+      },
+      {
+        "floor": "2F",
+        "label": "2F 해외패션｜멘즈 럭셔리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/11/20/bdCqJjhGrlir.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 해외유명브랜드｜럭셔리워치&주얼리｜코스메틱｜액세서리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/11/1F_261210-20261211095820-20261211095827.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 푸드마켓｜푸드홀｜델리｜생활 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00060/guide/floor/__icsFiles/afieldfile/2026/12/10/B1_261211-20261210060243-20261210060250.png",
+        "brands": []
+      }
+    ],
+    "SC00005": [
+      {
+        "floor": "8F",
+        "label": "8F 가전 전문관/고객서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/02/03/8Dm7nAAWNWck.jpg",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 리틀신세계(유아,아동)/가전/가구/홈패션/키친웨어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/16/2Rmw68Nm3n9K.png",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 스포츠/아웃도어 전문관/신세계아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/03/06/6F-20260306090710-20260306090717.jpg",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 골프/남성 캐주얼/남성 컨템포러리/신세계아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/10/ml7eWwi2c7la.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "에디션",
+          "올젠",
+          "지오지아",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "페라로밀라노",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "63666c5c5e6a57138f7ee1a71460ff6e44c0862903730987f85d31f4da00ccc1",
+          "sourceHash": "f157825abbd846ee3a7d03db5f69cc118fef9f46bfa5d58faefb9dc469379109",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "시리즈",
+            "에디션",
+            "올젠",
+            "지오지아",
+            "지이크",
+            "타미힐피거",
+            "페라로밀라노",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "빈폴",
+            "커스텀멜로우"
+          ],
+          "regions": [
+            {
+              "brand": "헤지스",
+              "left": 1059,
+              "top": 188,
+              "width": 159,
+              "height": 151,
+              "confidence": 93
+            },
+            {
+              "brand": "라코스테",
+              "left": 1221,
+              "top": 188,
+              "width": 161,
+              "height": 152,
+              "confidence": 97
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1382,
+              "top": 188,
+              "width": 159,
+              "height": 151,
+              "confidence": 92
+            },
+            {
+              "brand": "올젠",
+              "left": 1544,
+              "top": 188,
+              "width": 173,
+              "height": 200,
+              "confidence": 97
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1336,
+              "top": 389,
+              "width": 113,
+              "height": 148,
+              "confidence": 96
+            },
+            {
+              "brand": "페라로밀라노",
+              "left": 1452,
+              "top": 389,
+              "width": 113,
+              "height": 148,
+              "confidence": 92
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 1613,
+              "top": 391,
+              "width": 104,
+              "height": 207,
+              "confidence": 89
+            },
+            {
+              "brand": "시리즈",
+              "left": 1336,
+              "top": 541,
+              "width": 113,
+              "height": 171,
+              "confidence": 97
+            },
+            {
+              "brand": "지이크",
+              "left": 1336,
+              "top": 796,
+              "width": 113,
+              "height": 187,
+              "confidence": 92
+            },
+            {
+              "brand": "에디션",
+              "left": 997,
+              "top": 965,
+              "width": 129,
+              "height": 153,
+              "confidence": 96
+            },
+            {
+              "brand": "지오지아",
+              "left": 1452,
+              "top": 987,
+              "width": 113,
+              "height": 132,
+              "confidence": 82
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00005/63666c5c5e6a57138f7e-managed.svg"
+      },
+      {
+        "floor": "4F",
+        "label": "4F 여성 클래식/슈즈 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/06/26/0626_4F-20260626113654-20260626113701.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 여성 컨템포러리/란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/10/6nAg8LvKP633.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 영캐주얼/스트리트 캐주얼 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/07/03/CPIMLCfrb4of.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품/핸드백/패션/잡화 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/12/11/XgxZWc4V3iRj.png",
+        "brands": [
+          "폴로"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "86ba79b3e89ed28de4aa81b649357e955a15d0bb4b764c7de031b3d116e29b14",
+          "sourceHash": "abd66c4b04f5a92a212dbb301733723984c0f70e5d776b39a602a50e7d206024",
+          "matchedBrands": [
+            "폴로"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "폴로",
+              "left": 861,
+              "top": 1076,
+              "width": 363,
+              "height": 173,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00005/86ba79b3e89ed28de4aa-managed.svg"
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 신세계 푸드마켓ㆍF&B 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00005/guide/floor/__icsFiles/afieldfile/2026/11/10/1SS0Kw9RDOYM.png",
+        "brands": []
+      }
+    ],
+    "SC00001": [
+      {
+        "floor": "14F",
+        "label": "14F 레스토랑 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/04/21/K9vPlruRubSc.png",
+        "brands": []
+      },
+      {
+        "floor": "13F",
+        "label": "13F 레스토랑/멤버십센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/07/14/13XbKftlkquE.png",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 엘지/삼성/밀레/상품권숍/면세점 고객센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/04/18/5NRZY6CvM5yp.jpg",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 면세점(패션잡화/식품/주류&담배/전자/캐릭터) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/07/18/DHXh2l872cG3.jpg",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 면세점(화장품&향수) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/02/19/DvBQcNaVZlT8.jpg",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 면세점(시계&주얼리/럭셔리패션/잡화/선글라스) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/04/08/caYfl1bDLwWy.jpg",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 면세점(럭셔리 부티크/패션잡화) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2025/08/01/bVi92bGbIyap.jpg",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 라이프 스타일/키즈 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/05/bEpm8UZTd3KP.png",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 럭셔리 남성 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/09/04/8918p7rSjDgo.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 어반캐주얼/스포츠 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/03/12/T1VkIrHRp6uh.png",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "폴로",
+          "헤지스"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "5201693975b16a3bd4020939c6c07605eaf4719fbeb8db64b26a9a85ed224391",
+          "sourceHash": "0310693634880273bcfdf817dd218a38f533c7c45cdcfe8686c14d765d5ac2dd",
+          "matchedBrands": [
+            "라코스테",
+            "빈폴",
+            "시리즈",
+            "폴로",
+            "헤지스"
+          ],
+          "unmatchedBrands": [],
+          "regions": [
+            {
+              "brand": "빈폴",
+              "left": 1484,
+              "top": 195,
+              "width": 131,
+              "height": 138,
+              "confidence": 96
+            },
+            {
+              "brand": "헤지스",
+              "left": 1736,
+              "top": 286,
+              "width": 161,
+              "height": 104,
+              "confidence": 92
+            },
+            {
+              "brand": "폴로",
+              "left": 1783,
+              "top": 334,
+              "width": 114,
+              "height": 250,
+              "confidence": 97
+            },
+            {
+              "brand": "라코스테",
+              "left": 1337,
+              "top": 393,
+              "width": 118,
+              "height": 188,
+              "confidence": 96
+            },
+            {
+              "brand": "시리즈",
+              "left": 1576,
+              "top": 393,
+              "width": 147,
+              "height": 141,
+              "confidence": 97
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00001/5201693975b16a3bd402-managed.svg"
+      },
+      {
+        "floor": "4F",
+        "label": "4F 컨템포러리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/19/z3JuHZyHFuy1.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 럭셔리 디자이너 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/19/mjO6JK84wSk5.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 럭셔리 부티크 / 주얼리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/04/hv0oKRJY6l9X.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 럭셔리 부티크 / 코스메틱 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/11/23/0HAuHRbEdqNv.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 푸드마켓 / 코스메틱 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00001/guide/floor/__icsFiles/afieldfile/2026/09/08/abvGUnhqihEu.png",
+        "brands": []
+      }
+    ],
+    "SC00008": [
+      {
+        "floor": "11F",
+        "label": "11F 골프레인지 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/08/06/11F-250731-01-20250806104407-20250806104410.jpg",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 트리니티클럽&스파 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/08/06/10F-250731-01-20250806104343-20250806104346.jpg",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 전문식당가/문화홀/주라지/고객서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2025/12/11/9F-251127-20251211034306-20251211034310.jpg",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 생활(가구,인테리어) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/10/8F-261110-20261110112620-20261110112622.jpg",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 생활(가전,홈패션)/CGV 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/08/7F-261208-20261208095341-20261208095343.jpg",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 골프/아동/신세계 갤러리/신세계 아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/08/25/6F-260825-20260825093752-20260825093754.jpg",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 남성/씨네드쉐프 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/15/5F-261015-20261015100725-20261015100728.jpg",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "unmatched",
+          "version": 2,
+          "cacheKey": "24ddb67fd4a6e5dadbaa317d31abf56e4500db85d09214213e1246a06e1021fb",
+          "sourceHash": "4bacadffabee1cbf0dd65dddc01a16a821e302a158734a74b78a84fa4d3b434d",
+          "matchedBrands": [],
+          "unmatchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "빈폴",
+            "시리즈",
+            "지이크",
+            "커스텀멜로우",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "regions": []
+        }
+      },
+      {
+        "floor": "4F",
+        "label": "4F 뉴컨템퍼러리/아이스링크 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/10/15/4F-261015-20261015100645-20261015100648.jpg",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 컨템퍼러리/란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/11/30/3F-261130-20261130102729-20261130102731.jpg",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 해외유명브랜드/럭셔리 워치 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/2F-261201-20261201095337-20261201095340.jpg",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 해외유명브랜드/화장품/스파랜드 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/01/1F-261201-20261201095311-20261201095314.jpg",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 푸드마켓/패션잡화/핸드백/이벤트홀 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/12/14/Lsp9PMF300O5.jpg",
+        "brands": []
+      },
+      {
+        "floor": "B2F",
+        "label": "B2 하이퍼그라운드/주차장 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00008/guide/floor/__icsFiles/afieldfile/2026/09/11/B2-260911-20260911095742-20260911095744.jpg",
+        "brands": []
+      }
+    ],
+    "SC00010": [
+      {
+        "floor": "9F",
+        "label": "9F 전문식당가/아카데미/고객서비스센터/신세계상품권/S가든 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/0903_9f-20260903110134-20260903110136.png",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 아동/생활 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/17/p9gon4Vnp7I2.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 남성/골프/아웃도어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/07/13/0713_7F-20260713095150-20260713095153.jpg",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "올젠",
+          "웰메이드",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "1f427ebbe1b1568e9a293e4a2a8fe6108ee67a76aba7ba70039f1ca14edb9fcf",
+          "sourceHash": "ffc6cd6e228f22c723da0e5042d9fa73ad2cd011b073f3402f62a1eecad5f43b",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "시리즈",
+            "앤드지",
+            "올젠",
+            "웰메이드",
+            "지이크"
+          ],
+          "unmatchedBrands": [
+            "라코스테",
+            "빈폴",
+            "커스텀멜로우",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "regions": [
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1206,
+              "top": 177,
+              "width": 143,
+              "height": 98,
+              "confidence": 94
+            },
+            {
+              "brand": "올젠",
+              "left": 1061,
+              "top": 312,
+              "width": 161,
+              "height": 135,
+              "confidence": 96
+            },
+            {
+              "brand": "웰메이드",
+              "left": 1225,
+              "top": 312,
+              "width": 159,
+              "height": 135,
+              "confidence": 95
+            },
+            {
+              "brand": "앤드지",
+              "left": 1387,
+              "top": 312,
+              "width": 160,
+              "height": 135,
+              "confidence": 92
+            },
+            {
+              "brand": "지이크",
+              "left": 1225,
+              "top": 450,
+              "width": 159,
+              "height": 135,
+              "confidence": 93
+            },
+            {
+              "brand": "시리즈",
+              "left": 862,
+              "top": 752,
+              "width": 141,
+              "height": 166,
+              "confidence": 97
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00010/1f427ebbe1b1568e9a29-managed.svg"
+      },
+      {
+        "floor": "6F",
+        "label": "6F 스포츠/스트리트캐주얼 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/05/19/5.19_6F-20260519093953-20260519093955.jpg",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 영패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/30/0901_5f-20260901101221-20260901101223.jpg",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 여성/구두/란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/JGmmJngaBs0H.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 해외유명브랜드/화장품/패션잡화/식품관 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/30/11.10_3f-20261110095249-20261110095251.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 푸드홀/신세계 팩토리스토어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/12/01/1201_2f-20261201095421-20261201095424.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 영풍문고 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00010/guide/floor/__icsFiles/afieldfile/2026/11/27/0723_1F-20260723093147-20260723093150.jpg",
+        "brands": []
+      }
+    ],
+    "SC00009": [
+      {
+        "floor": "6F",
+        "label": "6F 신세계아카데미/통합서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-6-20260917021711-20260917021713.jpg",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 전문식당가/스카이파크 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-5-20260917021655-20260917021657.jpg",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 생활/아동 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-4-20260917021637-20260917021640.jpg",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 남성/골프 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/11/04/A-3-20261104053520-20261104053522.jpg",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "지이크",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "013d9962f2cebe51467942615a5d78a0bcd4b39b5e1b9bc3a02b7d5c80488fd7",
+          "sourceHash": "d8047255359f3db2cd62556f04385ea94280bbe4ae1b5b9deeae72a1c40db908",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "빈폴",
+            "시리즈",
+            "앤드지",
+            "지이크",
+            "타미힐피거",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "폴로"
+          ],
+          "regions": [
+            {
+              "brand": "시리즈",
+              "left": 2314,
+              "top": 1331,
+              "width": 313,
+              "height": 323,
+              "confidence": 97
+            },
+            {
+              "brand": "지이크",
+              "left": 2683,
+              "top": 1503,
+              "width": 316,
+              "height": 151,
+              "confidence": 92
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 3055,
+              "top": 1503,
+              "width": 310,
+              "height": 151,
+              "confidence": 90
+            },
+            {
+              "brand": "앤드지",
+              "left": 2683,
+              "top": 1711,
+              "width": 316,
+              "height": 173,
+              "confidence": 93
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 2861,
+              "top": 1940,
+              "width": 255,
+              "height": 304,
+              "confidence": 92
+            },
+            {
+              "brand": "라코스테",
+              "left": 1839,
+              "top": 1941,
+              "width": 249,
+              "height": 303,
+              "confidence": 96
+            },
+            {
+              "brand": "빈폴",
+              "left": 2094,
+              "top": 1941,
+              "width": 249,
+              "height": 303,
+              "confidence": 96
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 2350,
+              "top": 1941,
+              "width": 249,
+              "height": 303,
+              "confidence": 90
+            },
+            {
+              "brand": "헤지스",
+              "left": 2605,
+              "top": 1941,
+              "width": 249,
+              "height": 303,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00009/013d9962f2cebe514679-managed.svg"
+      },
+      {
+        "floor": "2F",
+        "label": "2F 여성패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-2-20260917021541-20260917021543.jpg",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품/해외유명브랜드/잡화 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-1-20260917021519-20260917021529.jpg",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 시외버스터미널/이마트 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00009/guide/floor/__icsFiles/afieldfile/2026/09/17/A-B1-20260917021459-20260917021504.jpg",
+        "brands": []
+      }
+    ],
+    "SC00003": [
+      {
+        "floor": "10F",
+        "label": "10F 신세계카드센터 l VIP라운지 l 신세계상품권샵 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/04/ZWwldPJ41Otm.png",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 전문식당가 l 아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2025/07/30/Y2Cyo2UQQqx4.jpg",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 아동 l 유아 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/12/07/fXlZSACVxA5P.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 골프 l 아웃도어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/05/11/CFfbmDnL9exn.jpg",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 스포츠 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/04/2jf3qykU4cpe.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 남성 패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/09/17/vBrRCqw1Jgse.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "올젠",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "8b706c4910c85938b4edecc5fae7fd801a9e6e0bf79027c5aaa790e47556c259",
+          "sourceHash": "1a19e4404caa4ff853f60e96b136a362ed477985cc445880f896ef59fcd047ad",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "브룩스브라더스",
+            "빈폴",
+            "시리즈",
+            "앤드지",
+            "올젠",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "라코스테",
+            "커스텀멜로우"
+          ],
+          "regions": [
+            {
+              "brand": "헤지스",
+              "left": 1431,
+              "top": 193,
+              "width": 151,
+              "height": 172,
+              "confidence": 92
+            },
+            {
+              "brand": "빈폴",
+              "left": 1737,
+              "top": 219,
+              "width": 207,
+              "height": 203,
+              "confidence": 97
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1809,
+              "top": 425,
+              "width": 135,
+              "height": 193,
+              "confidence": 93
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 1266,
+              "top": 433,
+              "width": 155,
+              "height": 160,
+              "confidence": 94
+            },
+            {
+              "brand": "브룩스브라더스",
+              "left": 1424,
+              "top": 433,
+              "width": 155,
+              "height": 160,
+              "confidence": 96
+            },
+            {
+              "brand": "시리즈",
+              "left": 1041,
+              "top": 434,
+              "width": 155,
+              "height": 159,
+              "confidence": 97
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1642,
+              "top": 434,
+              "width": 100,
+              "height": 159,
+              "confidence": 97
+            },
+            {
+              "brand": "폴로",
+              "left": 1808,
+              "top": 621,
+              "width": 136,
+              "height": 181,
+              "confidence": 97
+            },
+            {
+              "brand": "앤드지",
+              "left": 1263,
+              "top": 691,
+              "width": 155,
+              "height": 125,
+              "confidence": 93
+            },
+            {
+              "brand": "올젠",
+              "left": 1420,
+              "top": 691,
+              "width": 155,
+              "height": 125,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00003/8b706c4910c85938b4ed-managed.svg"
+      },
+      {
+        "floor": "4F",
+        "label": "4F 여성캐주얼ㅣ잡화 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/30/sTewsd7Be7L5.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 여성 패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/16/c2BAdnPRjvo7.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 해외패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/02/4S0PeTHaZZvF.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품 l 주얼리 l 패션잡화 l 해외유명브랜드 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/05/19/ZmM8FUm8l5Xr.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 고메스트리트 l 스위트&델리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/11/30/nF5PztAiJJ3Z.png",
+        "brands": []
+      },
+      {
+        "floor": "B2F",
+        "label": "B2 패션스트리트 l 신세계 팩토리스토어 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00003/guide/floor/__icsFiles/afieldfile/2026/10/13/2FfaaLWXhvTv.jpg",
+        "brands": []
+      }
+    ],
+    "SC00012": [
+      {
+        "floor": "3F",
+        "label": "3F 남성패션 I 스포츠·아웃도어 I 스트리트패션 I 신세계아카데미 I 고객서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/09/30/7WlmZ1yqXtCZ.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "앤드지",
+          "올젠",
+          "지오지아",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "2d7279227b7e84d2fc52403dce0b965ee018d5ef2a9b2697b5a67d177dbb1d7c",
+          "sourceHash": "e1117c9a0a4a73a6d150c86b4653c7fbc16c1e33ab3d324f58b4b22af5da613a",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "빈폴",
+            "앤드지",
+            "올젠",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "지오지아"
+          ],
+          "regions": [
+            {
+              "brand": "폴로",
+              "left": 826,
+              "top": 641,
+              "width": 141,
+              "height": 66,
+              "confidence": 96
+            },
+            {
+              "brand": "빈폴",
+              "left": 826,
+              "top": 709,
+              "width": 141,
+              "height": 63,
+              "confidence": 97
+            },
+            {
+              "brand": "라코스테",
+              "left": 826,
+              "top": 774,
+              "width": 141,
+              "height": 65,
+              "confidence": 95
+            },
+            {
+              "brand": "헤지스",
+              "left": 826,
+              "top": 842,
+              "width": 141,
+              "height": 65,
+              "confidence": 91
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 1004,
+              "top": 984,
+              "width": 96,
+              "height": 41,
+              "confidence": 94
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 1004,
+              "top": 1027,
+              "width": 96,
+              "height": 81,
+              "confidence": 94
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 1004,
+              "top": 1135,
+              "width": 96,
+              "height": 63,
+              "confidence": 96
+            },
+            {
+              "brand": "앤드지",
+              "left": 1181,
+              "top": 1179,
+              "width": 47,
+              "height": 84,
+              "confidence": 93
+            },
+            {
+              "brand": "올젠",
+              "left": 1004,
+              "top": 1200,
+              "width": 96,
+              "height": 63,
+              "confidence": 96
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00012/2d7279227b7e84d2fc52-managed.svg"
+      },
+      {
+        "floor": "2F",
+        "label": "2F 해외유명브랜드 I 화장품 I 패션잡화 I 슈즈 I 골프 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/10/02/ZMv50WXVsMBq.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 여성패션 I 여성캐주얼 I 아동·유아 (리틀신세계) 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/04/JasJWMnRoYsr.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1  푸드홀·식당가 (고메가든) I 생활 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00012/guide/floor/__icsFiles/afieldfile/2026/12/15/PxzZkZ7XtwHC.png",
+        "brands": []
+      }
+    ],
+    "SC00007": [
+      {
+        "floor": "10F",
+        "label": "10F S 가든 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/03/30/0WgaunBMESn8.png",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F CGV · 푸드홀 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/06/16/IMG_9669.png",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 아동 · 골프 · 아카데미 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/17/8F_261217-20261217114312-20261217114315.png",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 전문식당가 · 고객서비스센터 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/06/12/F913yqCylKas.png",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 생활 <------> 스포츠 [주차동8F] 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/6F_261201-20261201100055-20261201100058.png",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 남성패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/30/5F_261001-20260930071520-20260930071523.png",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "올젠",
+          "커스텀멜로우",
+          "킨록앤더슨",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ],
+        "autoHighlight": {
+          "status": "ok",
+          "version": 2,
+          "cacheKey": "bea9fb5a1c693c02622e6c1eb8f4b6c9bd044be92f62e6c415399b71308b01db",
+          "sourceHash": "c423077a3510f0c65a0184315c3554faea565e15b1ac6f5cfd2296a888ee49a5",
+          "matchedBrands": [
+            "갤럭시라이프스타일",
+            "라코스테",
+            "브룩스브라더스",
+            "빈폴",
+            "시리즈",
+            "앤드지",
+            "올젠",
+            "타미힐피거",
+            "폴로",
+            "헤지스",
+            "헨리코튼"
+          ],
+          "unmatchedBrands": [
+            "커스텀멜로우",
+            "킨록앤더슨"
+          ],
+          "regions": [
+            {
+              "brand": "폴로",
+              "left": 931,
+              "top": 346,
+              "width": 109,
+              "height": 176,
+              "confidence": 97
+            },
+            {
+              "brand": "헤지스",
+              "left": 1042,
+              "top": 346,
+              "width": 107,
+              "height": 176,
+              "confidence": 93
+            },
+            {
+              "brand": "헨리코튼",
+              "left": 381,
+              "top": 379,
+              "width": 141,
+              "height": 236,
+              "confidence": 93
+            },
+            {
+              "brand": "타미힐피거",
+              "left": 589,
+              "top": 379,
+              "width": 169,
+              "height": 143,
+              "confidence": 94
+            },
+            {
+              "brand": "빈폴",
+              "left": 761,
+              "top": 379,
+              "width": 167,
+              "height": 143,
+              "confidence": 96
+            },
+            {
+              "brand": "올젠",
+              "left": 588,
+              "top": 564,
+              "width": 196,
+              "height": 84,
+              "confidence": 96
+            },
+            {
+              "brand": "라코스테",
+              "left": 943,
+              "top": 564,
+              "width": 126,
+              "height": 137,
+              "confidence": 96
+            },
+            {
+              "brand": "시리즈",
+              "left": 1300,
+              "top": 564,
+              "width": 86,
+              "height": 137,
+              "confidence": 97
+            },
+            {
+              "brand": "갤럭시라이프스타일",
+              "left": 588,
+              "top": 650,
+              "width": 196,
+              "height": 76,
+              "confidence": 94
+            },
+            {
+              "brand": "앤드지",
+              "left": 588,
+              "top": 1093,
+              "width": 194,
+              "height": 78,
+              "confidence": 93
+            },
+            {
+              "brand": "브룩스브라더스",
+              "left": 1392,
+              "top": 1108,
+              "width": 127,
+              "height": 67,
+              "confidence": 93
+            }
+          ]
+        },
+        "highlightUrl": "floor-maps/shinsegae/SC00007/bea9fb5a1c693c02622e-managed.svg"
+      },
+      {
+        "floor": "4F",
+        "label": "4F 스트리트패션 · 스포츠 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/01/4F_261201-20261201100029-20261201100032.png",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 여성 캐주얼 · 슈즈 · 핸드백 · 란제리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/12/17/3F_261217-20261217061520-20261217061523.png",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 여성패션 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/30/2F_261001-20260930071319-20260930071325.png",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 화장품 · 해외유명브랜드 · 럭셔리 워치&주얼리 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/09/18/01RIo2qZ5ow2.png",
+        "brands": []
+      },
+      {
+        "floor": "B1F",
+        "label": "B1 해외유명브랜드 · 럭셔리 퍼퓸&슈즈 <--> [주차동]  <--> [스타필드마켓 죽전] 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/11/10/LOcTWL8YuwRF.png",
+        "brands": []
+      },
+      {
+        "floor": "B2F",
+        "label": "B2 푸드마켓 안내도",
+        "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/04/30/GbD73vRm0TNW.png",
+        "brands": []
+      }
+    ]
+  }
 }

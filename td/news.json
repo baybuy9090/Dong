@@ -1,8 +1,499 @@
 {
-  "lastUpdated": null,
+  "lastUpdated": "2026-12-20T09:32:44.685Z",
   "windowDays": 14,
-  "coverage": { "total": 0, "withNews": 0 },
-  "diagnostics": [],
-  "industry": [],
-  "data": {}
+  "coverage": {
+    "total": 21,
+    "withNews": 7
+  },
+  "diagnostics": [
+    {
+      "brand": "폴로",
+      "queries": [
+        "폴로 랄프로렌",
+        "폴로랄프로렌 남성"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "라코스테",
+      "queries": [
+        "라코스테",
+        "라코스테 패션 브랜드"
+      ],
+      "candidates": 3,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "빈폴",
+      "queries": [
+        "빈폴 패션",
+        "빈폴맨"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "헤지스",
+      "queries": [
+        "헤지스",
+        "헤지스 패션 브랜드"
+      ],
+      "candidates": 6,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "헨리코튼",
+      "queries": [
+        "헨리코튼",
+        "헨리코튼 패션 브랜드"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "타미힐피거",
+      "queries": [
+        "타미힐피거",
+        "타미힐피거 패션 브랜드"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "브룩스브라더스",
+      "queries": [
+        "브룩스브라더스",
+        "브룩스브라더스 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "에디션",
+      "queries": [
+        "에디션 센서빌리티",
+        "에디션 남성복"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "페라로밀라노",
+      "queries": [
+        "페라로 밀라노",
+        "페라로밀라노 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "지이크",
+      "queries": [
+        "지이크",
+        "지이크 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "올젠",
+      "queries": [
+        "올젠",
+        "올젠 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "앤드지",
+      "queries": [
+        "앤드지",
+        "앤드지 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "지오지아",
+      "queries": [
+        "지오지아 남성복",
+        "신성통상 지오지아"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "파렌",
+      "queries": [
+        "파렌하이트 남성복",
+        "지이크 파렌하이트"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "커스텀멜로우",
+      "queries": [
+        "커스텀멜로우",
+        "커스텀멜로우 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "시리즈",
+      "queries": [
+        "코오롱 시리즈 남성복",
+        "시리즈 SERIES 패션"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "갤럭시라이프스타일",
+      "queries": [
+        "갤럭시라이프스타일",
+        "갤럭시라이프스타일 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "웰메이드",
+      "queries": [
+        "세정 웰메이드",
+        "웰메이드 남성복"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "브렌우드",
+      "queries": [
+        "브렌우드",
+        "브렌우드 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "테일던",
+      "queries": [
+        "테일던",
+        "테일던 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "킨록앤더슨",
+      "queries": [
+        "킨록앤더슨",
+        "킨록앤더슨 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    }
+  ],
+  "industry": [
+    {
+      "title": "프룻오브더룸, 달라진 남성복 수요 주목···첫 수트 두 차례 연속 소진",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrLVIxQVVzN1NfWVlfTEVqWGpJSDRoSEU4Qk5jUzh3cnVyODB5amFCSUtMcWUtUE9PQ2RicXhzeklJMjh4SGlXb1ZEdW93ZEdmaE52bW0tU0N6VzQyRFHSAWNBVV95cUxNbi1kQkxmenhnU0ZmWXlHUk9vLUFsdkgyaW4tVVZfTV9OM3JFeGpDUHljWl9nVXhNcDVMbjl4Yms0Y1ItX2lXZ0szQk5jbmFSOGtFZldMOUVZbnJBY2lrTk5wTmM?oc=5",
+      "source": "스포츠경향",
+      "pubDate": "2026-12-17T21:42:00.000Z",
+      "sentiment": "positive",
+      "events": []
+    },
+    {
+      "title": "에스티오, 충북혁신도시에 STCO 직영점 운영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SeE90LTgzcW5NemU4N1VZbzVRdDZubWdCTUNINzlWel9zcjkzYTNsckgxdmpNcXdoS2lmZzRmQnhKWERQNjQzTzB2enVQTENKelFMYUNybDA5M2pQQzZRNWpkNEo5elU2?oc=5",
+      "source": "공감신문",
+      "pubDate": "2026-12-17T05:21:08.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "마리떼 프랑소와 저버, 롯데百 인천터미널점 그랜드 오픈",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91UVVNTC0zY3k0WWhrdWNBNWJ6d3preEd6LVNWbEZ4VUhDSG9aVk9JemNGY0lKcHlMMGtyb052WTBocUsxb041OVVsSGVpU3RpV0hENUZBSDctZU1rSlRQMkJNT1Vjc2QzWkhPQlZ4OGJsa0E2NFE?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-17T00:22:30.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
+      "title": "[Biz 포커스] 옷보다 취향, 상품보다 경험…2026 패션업계, 새로운 성장 방정식",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWbGNtbjl5VlZndTRIQ01VUTNiWkpIVFNuZ3FsZ3kxQVFVQTBLVDduTFpadFNDZEI5dHYwYUVJVHpYNExmUTRwa3QteDBzQm5ZaWdKRk16aVJNYmkyTDlxVkJmeE5NdUJ6ZHczdg?oc=5",
+      "source": "뉴시안",
+      "pubDate": "2026-12-16T23:33:49.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "포근한 12월, 백화점도 ‘직격탄’…연말 특수 무색",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XQ2tPZnJrS0ktTVViVUc1emctdXZNUGVBbmFPN0RnRURnd2Uyd29jQXRvdDFWNzlxbXBFNS1RcmtKc2Y4NHdjRUVtcGRiZlBjWGVuSUh4c1c3bFQ3QjVzVTI0bkh3NU5r?oc=5",
+      "source": "한국섬유신문",
+      "pubDate": "2026-12-16T08:22:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "라코스테, '클럽하우스 성수'에 미래 전략 담았다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvS3NOeEs2Yk9DM3J0QzJZQVJmcjM3OXpVTEdSLVB3RFM0Znd0cVRDeElzRHlBMVR5ZlFFWGZRV2V2QmhQSFdpVTh2VnZjWEYxbWxFNHNLd0FBanh5SHREOHBReHZ5a2s?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-15T15:00:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "‘헨리코튼’ 프리미엄 캐주얼로 승부",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfVmgxTGNBamNpVVFyY0lVbGtXM0pMdHgtc1lkRkFWLURTalJXV0M0V2NESzRPaGhQcy1jU051TjlkUWhwN2NvYnltdTdFeHNsU0l4TWN2bFhMUDhTbWpQVllYdVhLMXkxNnVUVXd1YjM2VkNmUUE?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-15T14:26:15.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "지오지아, 25SS 캠페인 공개",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YWNSYjY2T29RbkQ5NTJWenozZW5ZRGRJWjBGdS1fbjJfZzlvb2VzVDRHZnFTRGtmSDZRUkdockFyRFZZbkstT2dqeVBSdm91VUdfOTlldlBWUEppX1FTZVRxakdKb2ZYWjBUOG5MVXpmLXk4eXc?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-15T02:07:40.000Z",
+      "sentiment": "neutral",
+      "events": []
+    }
+  ],
+  "data": {
+    "폴로": [
+      {
+        "title": "폴로 랄프로렌 코튼라운지팬츠 커플 남자 여자 잠옷 파자마 홈웨어 바지",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kZFRFa0pYb241N3VhaGFObUFsLXl0RTMzMTBoY3lRdmVDX2hIRl9TVnplNWxEWHJUd0FpUXU4LXlhbVRpdXZZ?oc=5",
+        "source": "판다랭크",
+        "pubDate": "2026-12-18T12:29:33.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "라코스테": [
+      {
+        "title": "라코스테, 인천국제공항 제2여객터미널(T2)에 프리미엄 쇼케이스 매장 오픈",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnhpRkNsdlMwQjJ4SWt6eDk3T0MxQUI5VTIxVVVMNjdvdkI4WEJPZk9lZDVPbmNxUjQza3ZRTjEwdkZiMzhKSHFsM2FmanVGUFE3TFZtWW05LTJEY1MtZlFyb2dFajJKRlFBMnlnclBWRkZuNGR3UTZn?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-18T20:17:33.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "라코스테, '클럽하우스 성수'에 미래 전략 담았다",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvS3NOeEs2Yk9DM3J0QzJZQVJmcjM3OXpVTEdSLVB3RFM0Znd0cVRDeElzRHlBMVR5ZlFFWGZRV2V2QmhQSFdpVTh2VnZjWEYxbWxFNHNLd0FBanh5SHREOHBReHZ5a2s?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-15T15:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "라코스테 LACOSTE",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IM0kzY0J4YjJwSFh4SFhZOFF5cDZGdldReHpBNk1TSDZoVHNzdjkxc0xpRVJLQ01sdndVS3pBdExsSmNXZndXWkVEcHQ?oc=5",
+        "source": "테넌트뉴스",
+        "pubDate": "2026-12-13T15:22:04.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "빈폴": [],
+    "헤지스": [
+      {
+        "title": "“달라진 브랜드 접근법”… LF 헤지스, 외국인 ‘팬덤 커뮤니티’ 글로벌 확장세",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Eak91eWNQQ00wT2JnYkZqc3l0czA4VkEwOUVZNW1hQTk1NWQ2bnBzamFsQ2VHTXpOcksyZVVZOWVTMlFyQXRUQ0xWbDJjVjVmZTNQZkotaTdialdUdW1yT1Z3azVkQ0VqQ0MyR1JB?oc=5",
+        "source": "이코노미톡뉴스",
+        "pubDate": "2026-12-16T05:35:50.000Z",
+        "sentiment": "positive",
+        "events": [
+          "리뉴얼·확장"
+        ]
+      },
+      {
+        "title": "외국인 크리에이터가 알리는 K패션…LF 헤지스, 글로벌 팬덤 키운다",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kR3pBUGt3bnI1NEVtQ2hVeVdjb2lMMnlXSk4wam8wZmxJYTg1dmJiQ3IwTW9GQkZSa0xEa0cwa09DQmtQQThEc1ktblFnRTFaYlVaQw?oc=5",
+        "source": "이투데이",
+        "pubDate": "2026-12-15T06:46:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "헤지스, 글로벌 커뮤니티 마케팅 강화",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PRXU3ZmQ2cllsRVNPbUhiajkyZzF1VW1wMC1fbWx3T3g1bFBJZ1pZQU5FNFdTUUM1OG9xN01yMnlBbFFHN09vbG1qNjh5Q1lxUkNsQnZGdW4xZldaYm1CNHFKZVpKR2M?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-14T15:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "세계 각지 일상이 콘텐츠로…LF 헤지스, 글로벌 공감대 넓힌다",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiR0JlVDhvOS1PamRPd3hPVUlwR1YzMVRmU3ZVRDdwUDBUWFVycnI2VGlrdXFPc2lvODE3SkctaHhpM1FDRGY0MXJLanFxUU52cVlidS1aQ1ZBbVhTVk1j?oc=5",
+        "source": "뉴스1",
+        "pubDate": "2026-12-07T08:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[똑똑한쇼핑] 롯데마트, 신세계몰, G마켓, 11번가, 에이블리, 지그재그, 신세계백화점, 한섬, LF 헤지스, 무신사 스탠다드",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRVBLejVfdENRZ1U1ZkplQVBLVDdETjNjR0o1WWxKNi1hUHlBRVUzTS1hZVBfVmw1RWFjZHkzRHFiaU50LVI1TV9Kdjd6NmIyeUJCMVBvd1BXUW8?oc=5",
+        "source": "에너지경제신문",
+        "pubDate": "2026-12-07T01:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "LF 헤지스, 세계인의 일상을 자사몰 콘텐츠로…해외 18개국 고객 유입",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3bEhoVkRjTm91NFhncXhEMHZBT2tRb0syNHBqaUJDUTlEYnVqQXJSOXB6VnhaeFlDelVBd3hHcnl2a2dTU1RvN2Y4eExZc1VwMEtydHpsSUZ3LUk0NkZRSW1LVlE1NTJHZ2c?oc=5",
+        "source": "한국면세뉴스",
+        "pubDate": "2026-12-07T00:28:47.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "헨리코튼": [
+      {
+        "title": "‘헨리코튼’ 프리미엄 캐주얼로 승부",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfVmgxTGNBamNpVVFyY0lVbGtXM0pMdHgtc1lkRkFWLURTalJXV0M0V2NESzRPaGhQcy1jU051TjlkUWhwN2NvYnltdTdFeHNsU0l4TWN2bFhMUDhTbWpQVllYdVhLMXkxNnVUVXd1YjM2VkNmUUE?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-15T14:26:15.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "타미힐피거": [
+      {
+        "title": "[타미힐피거] TOMMYNOW SS20 | Runway Show LIVE from London",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wY2FoRTFCVWJaWFAyZ0xPSVRlVTJkTWRTZDJONzg4ZEdkdFphYzd0cHotUDZOMllVbElJLVZxTm1HQUx0WEMxLTVrYlBuZFdyWXhHTC1jRl9mazV0Y19qbjZ1bWk5NVhUZDhlbDV0NG9XbU1YNEw2ekctcw?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-17T07:34:18.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "브룩스브라더스": [],
+    "에디션": [],
+    "페라로밀라노": [],
+    "지이크": [],
+    "올젠": [],
+    "앤드지": [],
+    "지오지아": [
+      {
+        "title": "지오지아, 25SS 캠페인 공개",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YWNSYjY2T29RbkQ5NTJWenozZW5ZRGRJWjBGdS1fbjJfZzlvb2VzVDRHZnFTRGtmSDZRUkdockFyRFZZbkstT2dqeVBSdm91VUdfOTlldlBWUEppX1FTZVRxakdKb2ZYWjBUOG5MVXpmLXk4eXc?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-15T02:07:40.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "파렌": [],
+    "커스텀멜로우": [],
+    "시리즈": [],
+    "갤럭시라이프스타일": [],
+    "웰메이드": [
+      {
+        "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰메이드, 하이모레이디, 지그재그, 영원무역",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hZ0U2MDRkRnM3SEF5SEJHMTN4ZkpDNlZlOVNlUkFSZ25tU25hRzR1R082VzFYWHJDLWQwZlZfZlNJR3liSzZsUGlnYURvZU9NUWxEV19UMk1XcUE?oc=5",
+        "source": "에너지경제신문",
+        "pubDate": "2026-12-08T16:58:09.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
+    "브렌우드": [],
+    "테일던": [],
+    "킨록앤더슨": []
+  }
 }

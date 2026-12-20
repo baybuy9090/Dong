@@ -35,8 +35,17 @@ TD 브랜드는 같은 이름의 여성·아동·골프·잡화 라인(빈폴레
 - `.github/workflows/td-floor.yml` — 도면 10:30 KST
 - `.github/workflows/td-news.yml` — 뉴스 08:30 KST
 
+## 수집 차단 시 (2026-12 현재)
+
+GitHub Actions 서버에서 신세계는 2026-12-08부터 연결 시간 초과, 롯데는 2026-12-16부터 HTTP 403(봇 차단)으로 실패한다(컨템도 동일). 실패한 점포는 직전 정상값을 유지하고 `수집 지연`으로 표시한다.
+
+- 신세계·현대는 개인 PC에서는 정상 응답하므로 로컬에서 `node td/crawler.js`로 수집할 수 있다.
+- 롯데는 개인 PC의 스크립트 요청도 차단되어, 실제 브라우저에서 같은 해석 로직으로 수집한 결과를 넣는다:
+  `node td/crawler.js --lotte-results 롯데결과.json`
+  (형식: `{ "0001": { "brands": ["폴로", …], "successfulPages": 10, "expectedPages": 10 }, … }`, 진단에 `source: "browser"`로 남음)
+- 한 번도 정상 수집되지 않은 점포는 처음 정상 수집된 결과가 그 점포의 비교 기준이 되므로, 차단이 풀린 날 전 브랜드가 신규 입점으로 잡히지 않는다.
+
 ## 로컬 확인
 
 - 테스트: 저장소 루트에서 `npm run test:td`
-- 롯데 사이트는 로컬 스크립트 요청을 차단하는 경우가 있어 실제 수집은 GitHub Actions에서 한다.
 - 화면의 검토 결정·즐겨찾기는 컨템과 다른 브라우저 저장소 키(`dongTd…`)를 쓴다. 영구 반영은 `td/review-decisions.json`.

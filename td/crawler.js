@@ -402,13 +402,26 @@ async function main() {
   const reviews = loadReviewDecisions();
   const diagnostics = [];
   let results = [];
+  // 롯데가 수집 서버 요청을 차단할 때, 실제 브라우저에서 같은 해석기로 수집한 결과를
+  // 넣을 수 있다: node td/crawler.js --lotte-results 파일.json
+  // 형식 { "0001": { "brands": ["폴로", ...], "successfulPages": 10, "expectedPages": 10 }, ... }
+  const lotteArg = process.argv.indexOf('--lotte-results');
+  const lotteResults = lotteArg >= 0 ? JSON.parse(fs.readFileSync(path.resolve(process.argv[lotteArg + 1]), 'utf8')) : null;
 
   for (let i = 0; i < jobs.length; i++) {
     const job = jobs[i];
     const previousStoreRows = previousRows.filter(r => r.storeId === job.storeId && isPresent(r));
     try {
       let crawlResult;
-      if (job.type === 'lotte') crawlResult = await fetchLotteBrands(job.code, job.store);
+      if (job.type === 'lotte' && lotteResults) {
+        const provided = lotteResults[job.code];
+        if (!provided) throw new Error('브라우저 수집 결과에 없는 점포');
+        crawlResult = {
+          found: provided.brands.filter(brand => CONFIG.brands.includes(brand)),
+          successfulPages: provided.successfulPages, failedPages: provided.failedPages || 0,
+          expectedPages: provided.expectedPages, source: 'browser',
+        };
+      } else if (job.type === 'lotte') crawlResult = await fetchLotteBrands(job.code, job.store);
       else if (job.type === 'hyundai') crawlResult = await fetchHyundaiBrands(job.store, job.code);
       else crawlResult = await fetchShinsegaeBrands(job.code);
 
@@ -421,6 +434,7 @@ async function main() {
         status: preservePrevious ? 'stale' : partialFailure ? 'partial' : 'ok', brands: crawlResult.found.length,
         successfulPages: crawlResult.successfulPages, failedPages: crawlResult.failedPages,
         expectedPages: crawlResult.expectedPages,
+        ...(crawlResult.source ? { source: crawlResult.source } : {}),
       });
 
       if (preservePrevious) {
@@ -490,6 +504,11 @@ async function main() {
   const monthStartRows = monthStart.rows.map(normalizeRow);
   const monthStartSet = observedSet(monthStartRows);
   const currentSet = presenceSet(results);
+  // 비교 기준에서 한 번도 정상 수집되지 않은 점포(수집 차단·신규 추가 점포)는
+  // 처음 정상 수집된 결과가 그 점포의 기준이 된다. 전 브랜드가 신규로 잡히지 않게 한다.
+  const baselineStores = new Set(monthStartRows
+    .filter(row => row.brand !== '(오류)' && row.dataQuality !== 'stale')
+    .map(row => row.storeId));
 
   results = results.map(row => {
     const key = CONFIG.rowKey(row);
@@ -506,6 +525,7 @@ async function main() {
       };
     }
     if (!isObserved(row)) return row;
+    if (!baselineStores.has(row.storeId)) return row;
     if (!monthStartSet.has(key)) {
       return { ...row, note: additionNote(key, monthStartSet, previousObserved), changeMonth: monthKey };
     }

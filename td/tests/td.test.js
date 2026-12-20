@@ -126,3 +126,15 @@ test('TD 화면은 컨템과 별도 저장소 키·티어·문구를 사용하�
   assert.doesNotMatch(html, /SA급|POTTERY/);
   assert.match(html, /href="\.\.\/"/);
 });
+
+test('한 번도 정상 수집되지 않은 점포는 처음 수집된 결과를 기준으로 삼아 신규로 표시하지 않는다', () => {
+  const source = fs.readFileSync(path.join(__dirname, '..', 'crawler.js'), 'utf8');
+  assert.match(source, /const baselineStores = new Set\(monthStartRows/);
+  assert.match(source, /if \(!baselineStores\.has\(row\.storeId\)\) return row;/);
+});
+
+test('롯데 수집 차단 시 브라우저 수집 결과 파일을 입력으로 받을 수 있다', () => {
+  const source = fs.readFileSync(path.join(__dirname, '..', 'crawler.js'), 'utf8');
+  assert.match(source, /--lotte-results/);
+  assert.match(source, /source: 'browser'/);
+});
