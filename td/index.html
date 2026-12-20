@@ -1,0 +1,2782 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>정재의 동업계 남성 TD·캐주얼 브랜드 현황</title>
+  <meta name="description" content="롯데·현대·신세계 전 점포 남성 TD·캐주얼 브랜드 입점 현황 자동 데이터 수집 대시보드">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="정재의 동업계 남성 TD·캐주얼 브랜드 현황">
+  <meta property="og:description" content="롯데·현대·신세계 전 점포 남성 TD·캐주얼 브랜드 입점 현황 자동 데이터 수집 대시보드">
+  <meta property="og:image" content="https://baybuy9090.github.io/Dong/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://dongup.site/td/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="정재의 동업계 남성 TD·캐주얼 브랜드 현황">
+  <meta name="twitter:description" content="롯데·현대·신세계 전 점포 남성 TD·캐주얼 브랜드 입점 현황 자동 데이터 수집 대시보드">
+  <meta name="twitter:image" content="https://baybuy9090.github.io/Dong/og-image.jpg">
+  <style>
+    :root {
+      --company-lotte: #c8102e;
+      --company-hyundai: #1a9d4c;
+      --company-shinsegae: #004990;
+      --status-new: #1a9d4c;
+      --status-removed: #d9363e;
+      --status-warning: #d97e0e;
+      --status-review: #8b2fc9;
+      --status-neutral: #777;
+      --action-primary: #2c2c34;
+      --action-primary-hover: #3d3d47;
+      --action-secondary: #e8e8ec;
+      --action-secondary-hover: #dcdce2;
+      --action-floor: #004990;
+      --surface-muted: #f5f6f8;
+      --border-muted: #e4e4e8;
+      --focus-ring: rgba(0, 73, 144, 0.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Malgun Gothic', -apple-system, sans-serif;
+      margin: 0; padding: 0 20px 20px; background: #f5f6f8; color: #1a1a1a;
+    }
+    .header-bar {
+      position: relative;
+      margin: 0 -20px 18px; padding: 22px 20px 18px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #2c2c54 100%);
+      color: white;
+    }
+    .header-topright {
+      position: absolute; top: 12px; right: 16px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .header-topright .contact-btn {
+      color: white; text-decoration: none; background: rgba(255,255,255,0.15);
+      padding: 4px 10px; border-radius: 12px; font-size: 11px; white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .header-topright .contact-btn:hover { background: rgba(255,255,255,0.28); }
+    .header-topright .copyright { font-size: 10.5px; color: rgba(255,255,255,0.55); white-space: nowrap; }
+    .header-bar h1 { font-size: 19px; margin: 0 0 4px; color: white; }
+    .header-bar .subtitle { color: rgba(255,255,255,0.65); margin-bottom: 6px; }
+    .last-updated {
+      font-size: 11px; color: rgba(255,255,255,0.55);
+      display: flex; align-items: center; gap: 5px;
+    }
+    .last-updated .dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; display: inline-block; }
+
+    .subtitle { color: #777; font-size: 12px; margin-bottom: 16px; }
+
+    .summary { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+    .card {
+      background: white; border-radius: 10px; padding: 12px 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08); min-width: 100px; flex: 1;
+      border: 0; border-left: 3px solid #ddd; font: inherit; text-align: left;
+    }
+    .card .num { font-size: 22px; font-weight: 700; line-height: 1.2; }
+    .card .label { font-size: 11px; color: #888; margin-top: 2px; }
+    .card.new { border-left-color: var(--status-new); }
+    .card.new .num { color: var(--status-new); }
+    .card.removed { border-left-color: var(--status-removed); }
+    .card.removed .num { color: var(--status-removed); }
+    .card.warn { border-left-color: var(--status-warning); }
+    .card.warn .num { color: var(--status-warning); }
+    .card.suspect { border-left-color: var(--status-review); }
+    .card.suspect .num { color: var(--status-review); }
+    .card.clickable { cursor: pointer; transition: box-shadow 0.15s; }
+    .card.clickable:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+
+    .skeleton {
+      background: linear-gradient(90deg, #eee 25%, #f5f5f5 50%, #eee 75%);
+      background-size: 200% 100%; animation: shimmer 1.4s infinite;
+      border-radius: 6px; height: 14px; margin-bottom: 8px;
+    }
+    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+    .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+    .tab-btn {
+      padding: 7px 14px; border: none; background: var(--action-secondary); border-radius: 8px;
+      cursor: pointer; font-size: 13px; color: #444; transition: background 0.15s;
+    }
+    .tab-btn:hover { background: var(--action-secondary-hover); }
+    .tab-btn.active { background: var(--action-primary); color: white; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      min-height: 30px; padding: 6px 11px; border: 1px solid transparent; border-radius: 8px;
+      cursor: pointer; font: inherit; font-size: 12px; font-weight: 650; text-decoration: none;
+      transition: background 0.15s, box-shadow 0.15s, transform 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--focus-ring); }
+    .btn-primary { background: var(--action-primary); color: white; }
+    .btn-primary:hover { background: var(--action-primary-hover); }
+    .btn-secondary { background: var(--action-secondary); color: #444; border-color: var(--border-muted); }
+    .btn-secondary:hover { background: var(--action-secondary-hover); }
+    .btn-floor { background: var(--action-floor); color: white; }
+    .btn-floor-link { min-height:24px; padding:3px 7px; font-size:10.5px; white-space:nowrap; flex-shrink:0; }
+    .btn-success { background: var(--status-new); color: white; }
+    .btn-danger { background: var(--status-removed); color: white; }
+    .btn-sm { min-height: 25px; padding: 3px 9px; font-size: 10.5px; }
+
+    .chip {
+      display: inline-block; padding: 4px 10px; margin: 2px 3px 2px 0; border-radius: 12px;
+      background: #eee; color: #555; font-size: 11.5px; cursor: pointer; border: 1px solid transparent;
+      user-select: none;
+    }
+    .chip:hover { background: #e2e2e6; }
+    .chip.active { background: #2c2c34; color: white; }
+
+    .map-filter-line { display: flex; align-items: center; gap: 8px; }
+    .map-filter-label {
+      flex-shrink: 0; width: 40px; font-size: 11.5px; font-weight: 700; color: #888;
+    }
+    .map-chip-row {
+      display: flex; flex-wrap: nowrap; overflow-x: auto; padding: 4px 2px 8px; flex: 1;
+      white-space: nowrap; -webkit-overflow-scrolling: touch;
+    }
+    .map-chip-row .chip { flex-shrink: 0; }
+    .chip-arrow {
+      flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; border: 1px solid #ddd;
+      background: white; color: #666; font-size: 14px; line-height: 1; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .chip-arrow:hover { background: #f0f0f0; }
+
+    @keyframes mapPopIn { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .map-circle {
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      border: 2.5px solid #fff; color: #fff; font-weight: 800; cursor: pointer;
+      transition: transform 0.15s ease; animation: mapPopIn 0.3s cubic-bezier(.34,1.56,.64,1);
+    }
+    .map-circle:hover { transform: scale(1.15); }
+    .map-label-pill {
+      margin-top: 3px; font-size: 10px; font-weight: 700; color: #222;
+      background: rgba(255,255,255,0.95); padding: 2px 8px; border-radius: 20px;
+      white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .controls { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    select, input {
+      padding: 7px 10px; border: 1px solid #ddd; border-radius: 8px;
+      font-size: 13px; background: white;
+    }
+    input { flex: 1; min-width: 140px; }
+    mark { background: #fff176; padding: 0 1px; border-radius: 2px; }
+
+    table { width: 100%; border-collapse: collapse; background: white;
+      border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    th, td { text-align: left; padding: 9px 10px; font-size: 12.5px; border-bottom: 1px solid #f0f0f0; }
+    th { background: #2c2c34; color: white; position: sticky; top: 0; font-weight: 600; }
+    th.sortable { cursor: pointer; user-select: none; }
+    th.sortable:hover { background: #3d3d47; }
+    th.sortable .arrow { font-size: 9px; opacity: 0.6; margin-left: 3px; }
+    tr.row-new { background: #eaf7ee; }
+    tr.row-removed { background: #fdecec; }
+    tr.row-warn { background: #fff6e0; }
+    tr.row-newPending, tr.row-exitPending, tr.row-stale { background: #fff6e0; }
+    tr.row-suspect { background: #f5ecfb; }
+    .badge {
+      display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 10.5px;
+      font-weight: 600; margin-right: 3px;
+    }
+    .badge-new { background: var(--status-new); color: white; }
+    .badge-removed { background: var(--status-removed); color: white; }
+    .badge-warn { background: var(--status-warning); color: white; }
+    .badge-suspect { background: var(--status-review); color: white; }
+    .badge-none { background: #eee; color: #999; }
+    .badge-ok { background: #dff3e4; color: #1a9d4c; }
+
+    .company-롯데 { color: var(--company-lotte); font-weight: 700; }
+    .company-현대 { color: var(--company-hyundai); font-weight: 700; }
+    .company-신세계 { color: var(--company-shinsegae); font-weight: 700; }
+
+    .tier-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; flex-shrink: 0; }
+    .brand-link { cursor: pointer; text-decoration: underline dotted; }
+    .brand-link:hover { color: #004990; }
+    .star-btn { cursor: pointer; font-size: 13px; margin-right: 4px; opacity: 0.35; }
+    .star-btn.active { opacity: 1; }
+
+    .empty { padding: 40px; text-align: center; color: #999; font-size: 13px; }
+
+    .archive-kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:14px; }
+    .archive-kpis > div { background:#f7f8fa; border-radius:8px; padding:9px 11px; }
+    .archive-kpis span { display:block; font-size:10.5px; color:#888; }
+    .archive-kpis b { font-size:16px; }
+    .archive-chart { display:flex; gap:10px; align-items:stretch; overflow-x:auto; padding:4px 2px 2px; }
+    .archive-col { flex:1 1 0; min-width:56px; max-width:200px; display:flex; flex-direction:column; align-items:stretch; }
+    .archive-col.is-current .archive-seg { opacity:.45; }
+    .archive-half { height:78px; display:flex; flex-direction:column; gap:2px; padding:0 18%; }
+    .archive-half.up { justify-content:flex-end; }
+    .archive-half.down { justify-content:flex-start; }
+    .archive-seg { display:block; width:100%; min-height:3px; border-radius:3px; }
+    .archive-axis { height:1px; background:#bbb; margin:2px 0; }
+    .archive-num { font-size:11px; font-weight:700; text-align:center; height:15px; }
+    .archive-num.up { color:#1a9d4c; } .archive-num.down { color:#d9363e; }
+    .archive-month { text-align:center; font-size:11px; color:#555; margin-top:4px; font-weight:600; }
+    .archive-month small { display:block; font-size:9.5px; color:#d97e0e; font-weight:600; }
+    .archive-legend { display:flex; gap:12px; flex-wrap:wrap; font-size:11px; color:#666; margin-top:8px; align-items:center; }
+    .archive-legend i { display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:4px; vertical-align:-1px; }
+    .archive-legend-note { margin-left:auto; color:#999; }
+    .archive-subhead { font-size:12.5px; margin:18px 0 8px; color:#444; }
+    .archive-subhead small { font-weight:400; color:#999; margin-left:6px; }
+    .archive-movers { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:4px 18px; }
+    .archive-mover { display:grid; grid-template-columns:120px 1fr 1fr 36px; align-items:center; gap:6px; font-size:12px; padding:3px 0; }
+    .archive-mover-name { display:flex; align-items:center; overflow:hidden; white-space:nowrap; }
+    .archive-mover-bar { height:10px; background:#f2f2f4; border-radius:3px; display:flex; }
+    .archive-mover-bar.down { justify-content:flex-end; }
+    .archive-mover-bar i { display:block; height:100%; border-radius:3px; }
+    .archive-mover-bar i { border-radius:0; } .archive-mover-bar i:first-child { border-radius:3px 0 0 3px; } .archive-mover-bar i:last-child { border-radius:0 3px 3px 0; } .archive-mover-bar i:only-child { border-radius:3px; }
+    .archive-mover-bar.down { box-shadow:inset -1px 0 0 #bbb; } .archive-mover-bar.up { box-shadow:inset 1px 0 0 #bbb; }
+    .archive-mover-head { font-size:10.5px; color:#999; padding-bottom:0; }
+    .archive-mover-head span:nth-child(2) { text-align:right; } .archive-mover-head span:last-child { text-align:right; }
+    .archive-range { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; font-size:12px; }
+    .archive-range label { display:flex; align-items:center; gap:6px; font-weight:600; color:#555; }
+    .archive-range select { padding:5px 8px; font-size:12px; }
+    .archive-presets { display:flex; gap:4px; flex-wrap:wrap; }
+    .archive-presets button { border:1px solid #ddd; background:white; border-radius:14px; padding:4px 10px; font-size:11px; cursor:pointer; color:#555; }
+    .archive-presets button.active { background:#2c2c34; border-color:#2c2c34; color:white; }
+    .archive-legend-top { margin:0 0 0 auto; font-weight:600; color:#444; }
+    .archive-mover-net { text-align:right; font-size:12px; } .archive-mover-net.pos { color:#1a9d4c; } .archive-mover-net.neg { color:#d9363e; }
+    #tableMatrixView, #floorView, #mapView, #newsView { display: none; }
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .news-card { background: white; border: 1px solid #eee; border-radius: 10px; padding: 14px 16px; }
+    .news-card h4 { margin: 0 0 8px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; }
+    .news-card .tier-label { font-size: 10px; color: #aaa; font-weight: 500; }
+    .news-card ul { list-style: none; margin: 0; padding: 0; }
+    .news-card li { margin-bottom: 9px; }
+    .news-card li:last-child { margin-bottom: 0; }
+    .news-card a { color: #2c2c34; font-weight: 600; text-decoration: none; font-size: 12.5px; line-height: 1.4; display: block; }
+    .news-card a:hover { text-decoration: underline; }
+    .news-card .news-meta { font-size: 11px; color: #999; margin-top: 2px; }
+    .news-card .news-empty { color: #bbb; font-size: 12px; }
+    .news-card-industry { grid-column: 1 / -1; background: #2c2c34; border-color: #2c2c34; }
+    .news-card-industry h4 { color: white; }
+    .news-card-industry a { color: #cfe8ff; }
+    .news-card-industry .news-meta { color: #9aa0a6; }
+    .news-card-coverage { grid-column:1 / -1; background:#f7f8fa; border-style:dashed; color:#777; font-size:11.5px; line-height:1.6; }
+    .matrix-table { min-width: 900px; }
+    .matrix-table th.brand-col, .matrix-table td.brand-col {
+      position: sticky; left: 0; background: white; z-index: 1;
+      font-weight: 600; white-space: nowrap;
+    }
+    .matrix-table th.brand-col { background: #2c2c34; color: white; z-index: 2; }
+    .matrix-cell { text-align: center; }
+    .heatmap-region-th {
+      padding: 8px 4px; font-size: 10.5px; font-weight: 600; background: #2c2c34; color: white;
+      min-width: 58px; max-width: 70px; white-space: normal; line-height: 1.3; text-align: center; vertical-align: bottom;
+    }
+
+    /* 가로 스크롤(overflow-x)이 걸린 박스 안에서는 CSS position:sticky가 페이지
+       기준이 아니라 그 박스 기준이 되어버려 원하는 대로 동작하지 않음(스펙상
+       overflow-x/y 중 하나라도 visible이 아니면 둘 다 스크롤 컨테이너가 됨).
+       그래서 헤더는 CSS sticky 대신 JS로 복제해서 고정하는 방식(아래 스크립트의
+       refreshHeatmapStickyHeaderContent/updateHeatmapStickyHeader)을 사용함. */
+    #regionRanking { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .heatmap-table { border-collapse: separate; border-spacing: 3px; }
+    #regionRankingStickyHeader table { margin: 0; }
+    .heatmap-table td.matrix-cell {
+      min-width:54px; border-radius: 6px; transition: filter 0.12s ease, box-shadow 0.12s ease;
+      font-variant-numeric:tabular-nums;
+    }
+    .heatmap-table tbody tr:nth-child(even) td { background-color:#fafafa; }
+    .heatmap-table tbody tr:hover td { box-shadow:0 0 0 2px rgba(44,44,52,0.18) inset; }
+    .heatmap-table tbody tr:hover td.matrix-cell:not(:empty) {
+      filter: brightness(1.1); box-shadow: 0 0 0 2px rgba(0,0,0,0.25) inset;
+    }
+    .heatmap-table tbody tr:hover td.brand-col { background:#f0f0f2; }
+    .heatmap-table td.brand-col { min-width:154px; transition:background 0.12s ease; }
+    .heatmap-rank { display:inline-flex; width:22px; height:22px; margin-right:6px; align-items:center; justify-content:center; border-radius:7px; background:#f0f0f2; color:#666; font-size:10px; font-weight:800; }
+    .heatmap-tier { display:block; margin:2px 0 0 33px; color:#999; font-size:9.5px; font-weight:500; }
+    .heatmap-table .total-col { min-width:48px; text-align:center; font-weight:800; color:#222; background:#f3f4f6; }
+    .heatmap-zero { color:#d2d4d8; font-size:14px; }
+    .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+    .dot-yes { background: #444; }
+    .dot-new { background: #1a9d4c; }
+    .dot-removed { background: #d9363e; opacity: 0.5; }
+    .dot-suspect { background: #8b2fc9; }
+    #matrixWrap {
+      overflow: auto; max-height: calc(100vh - 225px); min-height: 360px;
+      position: relative; overscroll-behavior: contain; border-radius: 10px;
+      background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    #matrixWrap .matrix-table {
+      box-shadow:none; border-radius:0; overflow:visible;
+      border-collapse:separate; border-spacing:0;
+    }
+    #matrixWrap .matrix-table thead th { position: sticky; top: 0; z-index: 3; }
+    #matrixWrap .matrix-table thead th.brand-col { z-index: 5; }
+    .matrix-toolbar { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+    .matrix-toolbar .matrix-hint { color:#777; font-size:11.5px; }
+    .matrix-zoom-label {
+      display:inline-flex; align-items:center; min-height:30px; padding:4px 8px;
+      border-radius:8px; background:#f5f6f8; color:#666; font-size:11px; font-weight:700;
+    }
+
+    .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 700px) { .overview-grid { grid-template-columns: 1fr; } }
+    .panel { background: white; border-radius: 10px; padding: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .panel h3 { font-size: 13px; margin: 0 0 10px; color: #444; }
+    .bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; font-size: 12px; }
+    .bar-label { width: 70px; flex-shrink: 0; color: #555; display: flex; align-items: center; }
+    .bar-track { flex: 1; background: #f0f0f0; border-radius: 5px; height: 16px; overflow: hidden; }
+    .bar-fill {
+      height: 100%; border-radius: 5px; transform-origin: left;
+      animation: growBar 0.5s ease-out;
+    }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .bar-num { width: 34px; text-align: right; font-weight: 600; color: #333; }
+
+    .store-brand-row {
+      display: grid; grid-template-columns: 28px minmax(135px, 180px) 54px minmax(0, 1fr);
+      gap: 9px; align-items: start; padding: 10px 4px; border-bottom: 1px solid #f0f0f0;
+    }
+    .store-brand-row:last-child { border-bottom: 0; }
+    .store-brand-rank {
+      display: inline-flex; width: 24px; height: 24px; align-items: center; justify-content: center;
+      border-radius: 8px; background: #f0f0f2; color: #666; font-size: 10.5px; font-weight: 800;
+    }
+    .store-brand-name { font-size: 12.5px; font-weight: 700; line-height: 24px; }
+    .store-brand-name a { color: inherit; text-decoration: none; }
+    .store-brand-name a:hover { text-decoration: underline; }
+    .store-brand-count {
+      justify-self: end; border-radius: 12px; padding: 4px 8px; background: #f5f6f8;
+      color: #444; font-size: 10.5px; font-weight: 800; white-space: nowrap;
+    }
+    .store-brand-chips { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; }
+    .store-brand-chip {
+      border: 1px solid #e2e3e6; border-radius: 10px; padding: 3px 7px; background: #fff;
+      color: #555; font-size: 10.5px; line-height: 1.25; cursor: pointer;
+    }
+    .store-brand-chip:hover { border-color: #aaa; background: #f7f7f8; color: #222; }
+
+    .region-item { border-bottom: 1px solid #f0f0f0; }
+    .region-header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 9px 4px; cursor: pointer; font-size: 12.5px;
+    }
+    .region-header:hover { background: #fafafa; }
+    .region-header .name { font-weight: 700; }
+    .region-header .meta { color: #888; font-size: 11px; }
+    .region-body { display: none; padding: 6px 4px 12px 12px; }
+    .region-body.open { display: block; }
+    .region-company-block { margin-bottom: 8px; }
+    .region-company-block .cname { font-weight: 700; font-size: 12px; margin-bottom: 3px; }
+    .region-store-line { font-size: 11.5px; color: #444; margin-bottom: 2px; padding-left: 6px; }
+    .region-store-line b { color: #222; }
+    .managed-brand-list { display:flex; flex-wrap:wrap; gap:4px; margin:5px 0 7px; }
+    .managed-brand-chip {
+      display:inline-flex; align-items:center; border-radius:10px; padding:2px 7px;
+      background:#fff7df; color:#8a4b00; border:1px solid #f6c15c; font-size:10.5px; font-weight:700;
+    }
+    .floor-item { margin-bottom:14px; padding:7px; border-radius:10px; transition:background 0.2s, box-shadow 0.2s; }
+    .floor-item.floor-target { background:#fff7df; box-shadow:0 0 0 2px #f59e0b inset; }
+    .floor-map-frame { position:relative; overflow:hidden; border:1px solid #eee; border-radius:8px; background:#f7f8f7; }
+    .floor-map-image { display:block; width:100%; max-width:100%; }
+    .floor-history summary { cursor:pointer; font-size:12.5px; font-weight:700; color:#444; }
+    .floor-history-row { padding:7px 0; border-bottom:1px solid #f2f2f2; font-size:11.5px; }
+
+    /* ── 모바일 반응형 ── */
+    /* 모바일 전용 하단 탭바 / 필터 바텀시트 — PC 폭에서는 항상 숨김 */
+    .mobile-tabbar, .mobile-filter-trigger, .filter-backdrop, .mobile-sheet-header { display: none; }
+
+    @media (max-width: 680px) {
+      .archive-kpis { grid-template-columns:repeat(2,1fr); }
+      .archive-half { height:60px; }
+      .archive-mover { grid-template-columns:96px 1fr 1fr 32px; }
+      .archive-legend-note { margin-left:0; }
+      .archive-legend-top { margin-left:0; width:100%; }
+      .archive-range select { font-size:16px; }
+      body { padding: 0 12px 84px; font-size: 14px; }
+      .header-bar { margin: 0 -12px 16px; padding: 18px 16px 16px; border-radius: 0 0 14px 14px; }
+      .header-bar h1 { font-size: 17px; padding-right: 76px; line-height: 1.35; }
+      .subtitle { font-size: 12.5px; color: #666; line-height: 1.5; }
+      .header-topright { top: 12px; right: 12px; flex-direction: column; align-items: flex-end; gap: 4px; }
+      .header-topright .contact-btn { font-size: 10.5px; padding: 4px 9px; }
+      .header-topright .copyright { font-size: 9.5px; }
+      .last-updated { font-size: 11.5px; flex-wrap: wrap; }
+
+      /* 핵심 지표 카드: 5개라 2열로 하면 마지막 한 장이 혼자 남아 자리를 많이
+         차지해서(빈 공간 큼) 3열 그리드로 바꿔 2줄(3+2)에 꽉 차게 배치 */
+      .summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .card { min-width: 0; flex: none; padding: 10px 10px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.09); }
+      .card .num { font-size: 18px; }
+      .card .label { font-size: 10.5px; line-height: 1.3; }
+
+      /* PC용 상단 탭 줄은 숨기고 하단 고정 탭바를 씀. "즐겨찾기만"은
+         이제 탭이 아니라 .controls(필터) 안에 항상 들어있어 따로 옮길 필요 없음 */
+      .tabs { display: none; }
+      .view-subtabs { display:flex; flex-wrap:nowrap; overflow-x:auto; }
+      .view-subtabs .tab-btn { flex-shrink:0; }
+
+      .mobile-tabbar {
+        display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+        background: white; border-top: 1px solid #eee; box-shadow: 0 -2px 14px rgba(0,0,0,0.1);
+        padding: 6px 2px calc(6px + env(safe-area-inset-bottom));
+      }
+      .mobile-tabbar-btn {
+        flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;
+        background: none; border: none; padding: 6px 2px; border-radius: 10px;
+        font-size: 10.5px; color: #888; font-weight: 600;
+      }
+      .mobile-tabbar-btn .mtb-icon { font-size: 18px; line-height: 1; }
+      .mobile-tabbar-btn.active { color: #2c2c34; background: #f0f0f2; }
+
+      /* 필터 트리거 + 바텀시트 */
+      .mobile-filter-trigger {
+        display: flex; width: 100%; justify-content: space-between; align-items: center;
+        padding: 11px 14px; background: white; border: 1px solid #ddd; border-radius: 10px;
+        margin-bottom: 12px; font-size: 13.5px; font-weight: 700; color: #2c2c34;
+      }
+      .filter-badge {
+        background: #2c2c34; color: white; font-size: 11px; font-weight: 700;
+        border-radius: 10px; padding: 1px 8px;
+      }
+      .filter-backdrop {
+        display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 72;
+      }
+      .filter-backdrop.mobile-open { display: block; }
+
+      .controls {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 80;
+        flex-direction: column; align-items: stretch; gap: 8px;
+        background: white; border-radius: 16px 16px 0 0;
+        padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+        box-shadow: 0 -6px 24px rgba(0,0,0,0.18);
+        max-height: 75vh; overflow-y: auto;
+        transform: translateY(100%); transition: transform 0.25s ease;
+      }
+      .controls.mobile-open { transform: translateY(0); }
+      .mobile-sheet-header {
+        display: flex; justify-content: space-between; align-items: center;
+        font-size: 15px; font-weight: 700; margin-bottom: 4px;
+      }
+      .mobile-sheet-close {
+        background: #f0f0f2; border: none; border-radius: 8px; padding: 6px 10px; font-size: 12px;
+      }
+      .controls #favToggle { width: 100%; text-align: left; }
+      .controls select, .controls input,
+      #newsSearchInput { width: 100%; min-width: 0; font-size: 16px; padding: 10px 12px; min-height: 42px; border-radius: 9px; }
+
+      .panel { padding: 16px; border-radius: 12px; }
+      .panel h3 { font-size: 14px; margin-bottom: 12px; }
+
+      /* 브랜드 랭킹 막대: 좁은 폭에 억지로 가로스크롤 시키는 대신
+         라벨+건수 한 줄 → 막대 한 줄 → 상세 수치 한 줄로 세로 배치 */
+      #brandRanking { overflow-x: visible; }
+      .bar-row { flex-wrap: wrap; row-gap: 4px; }
+      .bar-label { order: 1; width: auto; flex: 1 1 auto; font-size: 13px; }
+      .bar-num { order: 2; }
+      .bar-track { order: 3; flex-basis: 100%; height: 22px; }
+      .bar-detail-text { order: 4; flex-basis: 100%; font-size: 12px !important; color: #555 !important; }
+
+      .store-brand-row { grid-template-columns: 26px minmax(0, 1fr) auto; gap: 7px; padding: 11px 2px; }
+      .store-brand-name { font-size: 13px; }
+      .store-brand-chips { grid-column: 2 / -1; gap: 4px; }
+      .store-brand-chip { font-size: 10.5px; padding: 4px 7px; }
+
+      .region-header { padding: 11px 4px; font-size: 13px; }
+      .region-header .meta { font-size: 12px; }
+      .region-store-line { font-size: 12.5px; }
+
+      table:not(.heatmap-table):not(.matrix-table) { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      th, td { font-size: 13px; padding: 10px 10px; }
+      .badge { font-size: 11px; }
+      .btn-floor-link { min-height:22px; padding:2px 6px; font-size:9.5px; }
+
+      /* 갭 분석 등 일반 표: min-width 없이 display:block만 걸면 스크롤 대신
+         칸이 짜부라져서 "롯" "데"처럼 세로로 쪼개져 보이던 문제 수정 —
+         스크롤이 실제로 걸리도록 최소 너비 지정 */
+      .gap-table { min-width: 460px; }
+      .badge-suspect { white-space: nowrap; }
+
+      /* 히트맵: 상권 컬럼이 필요 이상으로 넓게 늘어나던 걸 줄여서 한 화면에
+         더 많은 상권이 보이게 함 (#regionRanking 자체 스크롤은 그대로 유지) */
+      .heatmap-table { border-spacing: 2px; }
+      .heatmap-region-th { min-width: 40px; max-width: 46px; font-size: 9.5px; padding: 6px 2px; }
+      .heatmap-table td.matrix-cell { padding: 6px 3px !important; font-size: 10px !important; }
+      .matrix-table th.brand-col, .matrix-table td.brand-col {
+        min-width: 126px; max-width: 126px; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px;
+      }
+      .heatmap-rank { width:20px; height:20px; margin-right:4px; }
+      .heatmap-tier { margin-left:29px; }
+
+      .overview-grid { gap: 10px; }
+
+      #kakaoMap { height: 420px !important; border-radius: 12px; }
+      .map-filter-label { width: 32px; font-size: 10.5px; }
+      .chip { padding: 6px 12px; font-size: 12.5px; }
+      .chip-arrow { width: 28px; height: 28px; }
+
+      #storeModal > div { margin: 16px !important; max-height: 85vh !important; border-radius: 14px !important; }
+      #modalTitle { font-size: 14.5px !important; }
+
+      .matrix-table { min-width: 700px; }
+      #matrixWrap { max-height:calc(100vh - 190px); min-height:340px; }
+      .matrix-toolbar .matrix-hint { flex-basis:100%; }
+
+      .news-grid { gap: 10px; }
+      .news-card { padding: 14px; border-radius: 12px; }
+      .news-card h4 { font-size: 13.5px; }
+      .news-card a { font-size: 13px; }
+    }
+  </style>
+  <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=8bd8d20b20b6e21a2865e280d779164e"></script>
+  <link rel="stylesheet" href="market.css">
+</head>
+<body>
+  <div class="header-bar">
+    <div class="header-topright">
+      <a class="contact-btn" href="mailto:lee.jj@lotte.net">✉️ 문의하기</a>
+      <span class="copyright">© 이정재</span>
+    </div>
+    <h1>동업계 남성 TD·캐주얼 브랜드 현황</h1>
+    <div class="subtitle">롯데·현대·신세계 전 점포 자동 데이터 수집 · <a href="../" style="color:inherit;font-weight:700;">컨템 현황 보기 →</a></div>
+    <div class="last-updated" id="lastUpdated"><span class="dot"></span> 최종 업데이트 확인 중...</div>
+  </div>
+
+  <div id="globalError" style="display:none;background:#fdecec;border:1px solid #f5b5b5;color:#a11;padding:10px 14px;border-radius:8px;margin-bottom:14px;font-size:12.5px;"></div>
+
+  <div class="summary" id="summary">
+    <div class="skeleton" style="width:100%;height:56px;"></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn tabnav-btn active" data-tab="overview" id="tabOverview" onclick="switchTab('overview')">📊 한눈에 보기</button>
+    <button class="tab-btn tabnav-btn" data-tab="map" id="tabMap" onclick="switchTab('map')">📍 상권 지도</button>
+    <button class="tab-btn tabnav-btn" data-tab="market" id="tabMarket" onclick="switchTab('market')">🏬 점별 비교</button>
+    <button class="tab-btn tabnav-btn" data-tab="floor" id="tabFloor" onclick="switchTab('floor')">🗺️ 층 도면 보기</button>
+    <button class="tab-btn tabnav-btn" data-tab="news" id="tabNews" onclick="switchTab('news')">📰 브랜드 뉴스</button>
+    <button class="tab-btn tabnav-btn" data-tab="table" id="tabTable" onclick="switchTab('table')">📋 표·매트릭스</button>
+  </div>
+
+  <!-- 모바일 전용 하단 고정 탭바 (680px 이하에서만 표시, PC용 .tabs는 그대로 유지) -->
+  <nav class="mobile-tabbar" id="mobileTabbar">
+    <button class="mobile-tabbar-btn tabnav-btn active" data-tab="overview" onclick="switchTab('overview')"><span class="mtb-icon">📊</span><span class="mtb-label">한눈에</span></button>
+    <button class="mobile-tabbar-btn tabnav-btn" data-tab="map" onclick="switchTab('map')"><span class="mtb-icon">📍</span><span class="mtb-label">지도</span></button>
+    <button class="mobile-tabbar-btn tabnav-btn" data-tab="market" onclick="switchTab('market')"><span class="mtb-icon">🏬</span><span class="mtb-label">점별</span></button>
+    <button class="mobile-tabbar-btn tabnav-btn" data-tab="floor" onclick="switchTab('floor')"><span class="mtb-icon">🗺️</span><span class="mtb-label">도면</span></button>
+    <button class="mobile-tabbar-btn tabnav-btn" data-tab="news" onclick="switchTab('news')"><span class="mtb-icon">📰</span><span class="mtb-label">뉴스</span></button>
+    <button class="mobile-tabbar-btn tabnav-btn" data-tab="table" onclick="switchTab('table')"><span class="mtb-icon">📋</span><span class="mtb-label">표</span></button>
+  </nav>
+
+  <!-- 모바일 전용 필터 트리거 (누르면 아래 .controls가 바텀시트로 올라옴) -->
+  <button class="mobile-filter-trigger" id="mobileFilterTrigger" onclick="openMobileFilterSheet()">
+    <span>🔍 필터</span><span class="filter-badge" id="mobileFilterBadge" style="display:none;"></span>
+  </button>
+  <div class="filter-backdrop" id="filterBackdrop" onclick="closeMobileFilterSheet()"></div>
+
+  <div class="controls" id="controlsBar">
+    <div class="mobile-sheet-header">
+      <b>필터</b>
+      <button class="mobile-sheet-close" onclick="closeMobileFilterSheet()">✕ 닫기</button>
+    </div>
+    <button class="tab-btn" id="favToggle" onclick="toggleFavOnly()">☆ 즐겨찾기만</button>
+    <select id="monthFilter" onchange="loadMonth(this.value)"><option value="">최신 (이번 달)</option></select>
+    <select id="companyFilter"><option value="">전체 회사</option></select>
+    <select id="storeFilter"><option value="">전체 지점</option></select>
+    <select id="regionFilter"><option value="">전체 상권</option></select>
+    <input id="brandSearch" placeholder="브랜드명 검색" oninput="render()">
+  </div>
+
+  <!-- 한눈에 보기 -->
+  <div id="overviewView">
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>브랜드별 입점 수 랭킹 (전체 지점 기준, 롯데/현대/신세계 구간 표시)</h3>
+      <div id="brandRanking"></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>월별 입·퇴점 추이</h3>
+      <div class="subtitle" style="margin-bottom:10px;">월말 정상 데이터를 직전 월과 비교한 신규 입점(위)·퇴점(아래) 건수입니다. 기간을 고르면 아래 브랜드별 순증감도 같은 기간으로 바뀝니다. 이번 달은 확정 전이라 옅게 표시하며, 막대에 마우스를 올리면 내역이 나옵니다.</div>
+      <div id="monthlyArchiveRange" class="archive-range"></div>
+      <div id="monthlyArchiveChart"></div>
+      <div id="monthlyBrandMovers"></div>
+      <div style="padding-top:10px;margin-top:12px;border-top:1px solid #eee;">
+        <button type="button" id="monthlyOverviewToggle" aria-expanded="false" onclick="toggleMonthlyOverview()" style="width:100%;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;text-align:left;">
+          <span id="monthlyOverviewSummary" style="font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">월별 입·퇴점 아카이브 불러오는 중</span>
+          <span id="monthlyOverviewToggleLabel" style="font-size:11px;color:#777;white-space:nowrap;">상세 펼치기 ▾</span>
+        </button>
+        <div id="monthlyOverviewDetails" hidden style="padding-top:12px;margin-top:10px;border-top:1px solid #eee;">
+          <div class="subtitle" id="monthlyChangeSubtitle" style="margin-bottom:8px;">각 월의 마지막 정상 데이터와 직전 월을 비교합니다. 월을 누르면 입·퇴점 내역이 열립니다.</div>
+          <div id="monthlyArchiveList"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>점포별 TD·캐주얼 브랜드 리스트</h3>
+      <div class="subtitle" style="margin-bottom:8px;">현재 입점한 TD·캐주얼 브랜드가 많은 점포부터 보여줍니다. 점포명과 브랜드를 누르면 상세 정보를 볼 수 있습니다.</div>
+      <div id="storeBrandRanking"></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>갭 분석 — 회사별 입점 격차가 큰 브랜드 (입점 확대 후보)</h3>
+      <div class="subtitle" style="margin-bottom:10px;">한 회사에는 다수 입점했지만 다른 회사에는 입점 사례가 없는 브랜드입니다. 신규 입점 제안 시 참고하세요.</div>
+      <div style="overflow-x:auto;">
+        <table class="gap-table">
+          <thead><tr><th>티어</th><th>브랜드</th><th>롯데</th><th>현대</th><th>신세계</th><th>격차</th><th>입점 공백</th></tr></thead>
+          <tbody id="gapTable"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>상권별 브랜드 입점 수 랭킹</h3>
+      <div class="subtitle" style="margin-bottom:8px;">전체 입점 수가 많은 브랜드 순입니다. 합계와 상권별 입점 지점 수를 함께 보여주며, 숫자에 마우스를 올리면 실제 지점명이 나옵니다. <span id="regionRankingLegend"></span></div>
+      <div id="regionRanking"></div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>갭 분석 — 상권 간 입점 격차가 큰 브랜드</h3>
+      <div class="subtitle" style="margin-bottom:10px;">특정 상권엔 몰려있는데 다른 상권엔 없는 브랜드. 오픈 제안 시 참고용.</div>
+      <div style="overflow-x:auto;">
+        <table class="gap-table">
+          <thead><tr><th>티어</th><th>브랜드</th><th>가장 강한 상권</th><th>건수</th><th>미입점 상권 후보</th></tr></thead>
+          <tbody id="regionGapTable"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>상권별 상세 — 어느 백화점에 무슨 브랜드가 있는지</h3>
+      <div class="subtitle" style="margin-bottom:10px;">상권을 클릭하면 회사별·지점별 브랜드 목록이 펼쳐집니다.</div>
+      <div id="regionDetailList"></div>
+    </div>
+
+    <div class="overview-grid">
+      <div class="panel">
+        <h3>회사별 확인 건수</h3>
+        <div id="companyBars"></div>
+      </div>
+      <div class="panel">
+        <h3>상태별 건수</h3>
+        <div id="statusBars"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 표 / 매트릭스 -->
+  <div id="tableMatrixView">
+    <div class="tabs view-subtabs" style="margin-bottom:12px;">
+      <button class="tab-btn active" id="tableSubTable" onclick="switchTableSub('table')">📋 표로 보기</button>
+      <button class="tab-btn" id="tableSubMatrix" onclick="switchTableSub('matrix')">🔲 매트릭스</button>
+    </div>
+
+    <div id="tableView">
+      <div style="margin-bottom:10px;">
+        <button class="btn btn-primary" onclick="exportTableExcel()">엑셀로 내보내기</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table style="min-width:640px;">
+          <thead>
+            <tr>
+              <th class="sortable" onclick="setSortKey('company')">회사<span class="arrow" id="arrow-company"></span></th>
+              <th class="sortable" onclick="setSortKey('store')">지점<span class="arrow" id="arrow-store"></span></th>
+              <th class="sortable" onclick="setSortKey('region')">상권<span class="arrow" id="arrow-region"></span></th>
+              <th class="sortable" onclick="setSortKey('brand')">브랜드<span class="arrow" id="arrow-brand"></span></th>
+              <th>매출</th>
+              <th class="sortable" onclick="setSortKey('status')">상태<span class="arrow" id="arrow-status"></span></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div id="emptyMsg" class="empty" style="display:none;">
+        데이터가 없습니다. GitHub Actions의 "브랜드 입점 크롤링 (매일)"을 먼저 실행해주세요.
+      </div>
+    </div>
+
+    <div id="matrixView" style="display:none;">
+      <div class="matrix-toolbar">
+        <button class="btn btn-primary" onclick="exportMatrixExcel()">엑셀로 내보내기</button>
+        <button class="btn btn-secondary" id="matrixFitToggle" aria-pressed="false" onclick="toggleMatrixFit()">↔ 전체 점포 맞춤</button>
+        <span class="matrix-zoom-label" id="matrixZoomLabel">100%</span>
+        <span class="matrix-hint">표 안을 위아래로 움직여도 지점 머리글과 브랜드 열이 고정됩니다.</span>
+      </div>
+      <div id="matrixWrap">
+        <table class="matrix-table" id="matrixTable">
+          <thead><tr id="matrixHeader"></tr></thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 층 도면 보기 -->
+  <div id="floorView">
+    <div class="tabs view-subtabs" style="margin-bottom:12px;">
+      <button class="tab-btn active" id="floorSubStore" onclick="switchFloorSub('store')">지점별</button>
+      <button class="tab-btn" id="floorSubBrand" onclick="switchFloorSub('brand')">브랜드별</button>
+    </div>
+    <div id="floorHighlightControls" style="display:flex;justify-content:flex-end;margin-bottom:10px;">
+      <button class="btn btn-floor" id="floorHighlightToggle" aria-pressed="true" onclick="toggleFloorHighlights()">★ 남성 TD·캐주얼 브랜드 강조 켜짐</button>
+    </div>
+    <details class="panel floor-history" style="margin-bottom:12px;">
+      <summary id="floorHistorySummary">최근 도면 변경 이력</summary>
+      <div id="floorHistoryList" style="margin-top:9px;"></div>
+    </details>
+    <div class="panel">
+      <div id="floorList"></div>
+    </div>
+  </div>
+
+  <!-- 상권 지도 -->
+  <div id="mapView">
+    <div class="panel">
+      <h3>상권/지점 위치</h3>
+      <div class="subtitle" style="margin-bottom:8px;">
+        많이 축소하면 광역(서울·경기권/부산·경남권 등)으로 묶여 보이고, 조금 확대하면 세부 상권별, 더 확대하면 지점별로 자동 전환됩니다. 원을 클릭하면 그쪽으로 확대되고, 지점을 클릭하면 입점 브랜드 목록이 뜹니다.
+        원 크기·색 진하기 = 입점 규모 (지점 단위는 브랜드 수, 상권·광역 단위는 총 입점 매장 수). 좌표는 실제 주소 기준 근사치입니다.
+        <span id="mapLegendInline" style="margin-left:8px;"></span>
+      </div>
+      <div class="map-filter-line">
+        <span class="map-filter-label">브랜드</span>
+        <button class="chip-arrow" onclick="scrollChipRow('mapBrandChips',-1)">‹</button>
+        <div id="mapBrandChips" class="map-chip-row"></div>
+        <button class="chip-arrow" onclick="scrollChipRow('mapBrandChips',1)">›</button>
+      </div>
+      <div class="map-filter-line">
+        <span class="map-filter-label">상권</span>
+        <button class="chip-arrow" onclick="scrollChipRow('mapRegionChips',-1)">‹</button>
+        <div id="mapRegionChips" class="map-chip-row"></div>
+        <button class="chip-arrow" onclick="scrollChipRow('mapRegionChips',1)">›</button>
+      </div>
+      <div class="map-filter-line"><span class="map-filter-label">회사</span><div id="mapCompanyChips" class="map-chip-row"></div></div>
+      <div id="mapFilterStatus" style="font-size:11.5px;color:#666;margin-bottom:8px;"></div>
+      <div id="kakaoMap" style="width:100%;height:600px;border-radius:10px;background:#f0f0f0;"></div>
+    </div>
+  </div>
+
+  <div id="marketView" aria-label="점별 비교"></div>
+
+  <!-- 브랜드 뉴스 -->
+  <div id="newsView">
+    <div class="panel" style="margin-bottom:14px;">
+      <h3>브랜드별 뉴스</h3>
+      <div class="subtitle" style="margin-bottom:8px;">
+        네이버/구글 뉴스에서 최근 기사를 모아 신규 매장·입점·철수·리뉴얼·협업·실적 등 사업 이벤트로 분류합니다. 일부 기사는 무관할 수 있어 참고용으로 봐주세요.
+        <span id="newsUpdated" style="display:block;margin-top:4px;color:#888;font-size:11.5px;"></span>
+      </div>
+      <input id="newsSearchInput" placeholder="브랜드명 검색" oninput="renderNews()" style="width:220px;padding:6px 10px;border:1px solid #ddd;border-radius:6px;margin-bottom:12px;">
+      <div id="newsList" class="news-grid"></div>
+    </div>
+  </div>
+
+  <!-- 지점 드릴다운 모달 -->
+  <div id="storeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:100;" onclick="closeStoreDetail()">
+    <div style="background:white;max-width:480px;margin:40px auto;border-radius:12px;padding:20px;max-height:80vh;overflow-y:auto;" onclick="event.stopPropagation()">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 id="modalTitle" style="margin:0;font-size:15px;"></h3>
+        <button onclick="closeStoreDetail()" style="border:none;background:none;font-size:18px;cursor:pointer;">✕</button>
+      </div>
+      <div id="modalSubtitle" class="subtitle" style="margin-bottom:12px;"></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="market.js"></script>
+  <script>
+    let allData = [];
+    let marketUI = null;
+    function renderMarket() {
+      if (!marketUI) marketUI = Market.createUI(DONG_CONFIG, {
+        overrides: () => baselineOverrides,
+        tier: tierOf, color: companyColor, export: downloadExcel,
+        tierColor: name => TIER_COLORS[name] || '#999',
+      });
+      else marketUI.refresh();
+    }
+    let comparisonAsOf = '';
+    let currentMonthKey = '';
+    let monthStartSnapshot = '';
+    let crawlDiagnostics = [];
+    let monthlyArchive = [];
+    let currentTab = 'overview';
+    let sortKey = null, sortDir = 1;
+    let favOnly = false;
+    let rankingExpanded = false;
+    let storeRankingExpanded = false;
+    let matrixFitAll = false;
+    const favorites = new Set((() => { try { return JSON.parse(localStorage.getItem('dongTdFavBrands') || '[]'); } catch (e) { return []; } })());
+
+    // 입·퇴점/확인필요 항목에 대해 사람이 내린 결정 ("confirm"=정상 처리, "reject"=삭제 확정).
+    // 이 브라우저에 임시 저장되며 review-decisions.json으로 내보내 커밋하면 영구 반영됨.
+    function readLocalJson(key, fallback) {
+      try { return JSON.parse(localStorage.getItem(key) || '') || fallback; } catch (e) { return fallback; }
+    }
+    let baselineOverrides = readLocalJson('dongTdBaselineOverrides', {});
+    Object.entries({ ...baselineOverrides }).forEach(([key, decision]) => {
+      const parts = key.split('|');
+      if (parts.length === 3) {
+        const [company, store, brand] = parts;
+        baselineOverrides[`${DONG_CONFIG.storeId(company, store)}|${brand}`] = decision;
+        delete baselineOverrides[key];
+      }
+    });
+    let committedReviewDecisions = [];
+    function saveBaselineOverrides() { localStorage.setItem('dongTdBaselineOverrides', JSON.stringify(baselineOverrides)); }
+
+    function saveFavorites() {
+      localStorage.setItem('dongTdFavBrands', JSON.stringify([...favorites]));
+    }
+    function toggleFavorite(brand, ev) {
+      if (ev) ev.stopPropagation();
+      if (favorites.has(brand)) favorites.delete(brand);
+      else favorites.add(brand);
+      saveFavorites();
+      render();
+    }
+    function toggleFavOnly() {
+      favOnly = !favOnly;
+      document.getElementById('favToggle').classList.toggle('active', favOnly);
+      document.getElementById('favToggle').textContent = favOnly ? '★ 즐겨찾기만 (켜짐)' : '☆ 즐겨찾기만';
+      render();
+    }
+
+    function openMobileFilterSheet() {
+      document.getElementById('controlsBar').classList.add('mobile-open');
+      document.getElementById('filterBackdrop').classList.add('mobile-open');
+    }
+    function closeMobileFilterSheet() {
+      document.getElementById('controlsBar').classList.remove('mobile-open');
+      document.getElementById('filterBackdrop').classList.remove('mobile-open');
+    }
+    function updateMobileFilterBadge() {
+      const badge = document.getElementById('mobileFilterBadge');
+      if (!badge) return;
+      let count = 0;
+      ['companyFilter','storeFilter','regionFilter'].forEach(id => {
+        if (document.getElementById(id).value) count++;
+      });
+      if (document.getElementById('brandSearch').value.trim()) count++;
+      if (favOnly) count++;
+      badge.style.display = count > 0 ? 'inline-flex' : 'none';
+      badge.textContent = count;
+    }
+
+    const TIER_COLORS = {
+      'TD':'#004990','캐주얼':'#d97e0e','미분류':'#999',
+    };
+    const DESIGN_COLORS = {
+      company: { '롯데':'#c8102e', '현대':'#1a9d4c', '신세계':'#004990' },
+      status: { new:'#1a9d4c', removed:'#d9363e', warning:'#d97e0e', review:'#8b2fc9' },
+    };
+    function tierColor(brand) { return TIER_COLORS[tierOf(brand)] || '#999'; }
+
+    function setSortKey(key) {
+      if (sortKey === key) sortDir *= -1; else { sortKey = key; sortDir = 1; }
+      ['company','store','region','brand','status'].forEach(k => {
+        document.getElementById('arrow-'+k).textContent = (k === sortKey) ? (sortDir === 1 ? '▲' : '▼') : '';
+      });
+      render();
+    }
+
+    function highlightMatch(text, query) {
+      if (!query) return text;
+      const idx = text.toLowerCase().indexOf(query.toLowerCase());
+      if (idx === -1) return text;
+      return text.slice(0, idx) + '<mark>' + text.slice(idx, idx+query.length) + '</mark>' + text.slice(idx+query.length);
+    }
+
+    // TD·캐주얼 구분은 config.js의 brandTiers 기준
+    const BRAND_TIERS = DONG_CONFIG.brandTiers;
+    const TIER_ORDER = ['TD','캐주얼','미분류'];
+    const BRAND_TO_TIER = {};
+    Object.entries(BRAND_TIERS).forEach(([tier, brands]) => {
+      brands.forEach(b => { BRAND_TO_TIER[b] = tier; });
+    });
+    function tierOf(brand) { return BRAND_TO_TIER[brand] || '미분류'; }
+    const ALL_BRANDS_ORDERED = Object.values(BRAND_TIERS).flat();
+
+    // 상권 그룹 (2026-07 확정본, 15개)
+    const STORE_REGIONS = Object.fromEntries(DONG_CONFIG.storeRows.map(s => [`${s.company}|${s.name}`, s.region]));
+    function regionOf(company, store) { return STORE_REGIONS[`${company}|${store}`] || '미분류'; }
+
+    // ── 상권 지도 (카카오맵) ──
+    // 각 지점의 위경도는 실제 주소 기준 근사치입니다. 정확한 좌표가 필요하면 STORE_COORDS 값을 보정하세요.
+    const STORE_COORDS = {};
+    DONG_CONFIG.storeRows.forEach(s => {
+      (STORE_COORDS[s.company] ||= {})[s.name] = s.coords;
+    });
+    const SEQ_RAMP = ['#86b6ef','#5598e7','#2a78d6','#1c5cab','#104281','#0d366b'];
+
+    // 상권 중심 좌표 = 그 상권에 속한 지점들의 좌표 평균 (실제 좌표 기반, 하드코딩 아님)
+    const REGION_CENTROIDS = (() => {
+      const acc = {};
+      Object.entries(STORE_COORDS).forEach(([company, stores]) => {
+        Object.entries(stores).forEach(([store, coords]) => {
+          const region = regionOf(company, store);
+          if (!acc[region]) acc[region] = { latSum: 0, lngSum: 0, n: 0 };
+          acc[region].latSum += coords.lat;
+          acc[region].lngSum += coords.lng;
+          acc[region].n++;
+        });
+      });
+      const out = {};
+      Object.entries(acc).forEach(([region, a]) => { out[region] = { lat: a.latSum / a.n, lng: a.lngSum / a.n }; });
+      return out;
+    })();
+
+    function storeMagnitude(company, store, filtered) {
+      return new Set(filtered.filter(r => r.company === company && r.store === store).map(r => r.brand)).size;
+    }
+    function regionMagnitude(region, filtered) {
+      return filtered.filter(r => regionOf(r.company, r.store) === region).length;
+    }
+    function radiusFor(value, max, minR, maxR) {
+      if (max <= 0) return minR;
+      return minR + Math.sqrt(value / max) * (maxR - minR);
+    }
+    function seqBucket(value, max) {
+      if (max <= 0) return 0;
+      return Math.min(SEQ_RAMP.length - 1, Math.floor((value / max) * SEQ_RAMP.length));
+    }
+
+    function regionStoreCoordsList(region) {
+      const list = [];
+      Object.entries(STORE_COORDS).forEach(([company, stores]) => {
+        Object.entries(stores).forEach(([store, coords]) => {
+          if (regionOf(company, store) === region) list.push(coords);
+        });
+      });
+      return list;
+    }
+
+    // 축소했을 때 서울·경기권/부산·경남권처럼 서로 가까운 상권끼리 원이 겹쳐서 안 보이는
+    // 문제를 해결하기 위한 광역 클러스터. 이 두 그룹에 안 들어간 상권은 그대로 개별 노드로 표시.
+    const COARSE_GROUPS = {
+      '서울·경기권': ['명동상권','강남·잠실상권','영등포상권','경기남부·동남부상권','서울동북·경기북부상권','서울서부·일산상권','서울동북상권','서울서북상권','인천·부천상권'],
+      '부산·경남권': ['부산·경남상권','경남상권'],
+    };
+    function coarseGroupOf(region) {
+      for (const [coarse, list] of Object.entries(COARSE_GROUPS)) {
+        if (list.includes(region)) return coarse;
+      }
+      return region;
+    }
+    const COARSE_CENTROIDS = (() => {
+      const acc = {};
+      Object.entries(STORE_COORDS).forEach(([company, stores]) => {
+        Object.entries(stores).forEach(([store, coords]) => {
+          const group = coarseGroupOf(regionOf(company, store));
+          if (!acc[group]) acc[group] = { latSum: 0, lngSum: 0, n: 0 };
+          acc[group].latSum += coords.lat;
+          acc[group].lngSum += coords.lng;
+          acc[group].n++;
+        });
+      });
+      const out = {};
+      Object.entries(acc).forEach(([g, a]) => { out[g] = { lat: a.latSum / a.n, lng: a.lngSum / a.n }; });
+      return out;
+    })();
+    function coarseMagnitude(group, filtered) {
+      return filtered.filter(r => coarseGroupOf(regionOf(r.company, r.store)) === group).length;
+    }
+
+    function zoomToCoordsList(coordsList) {
+      if (coordsList.length === 0) return;
+      let targetLevel, targetCenter;
+      if (coordsList.length === 1) {
+        targetLevel = MAP_STORE_ZOOM_THRESHOLD - 2;
+        targetCenter = new kakao.maps.LatLng(coordsList[0].lat, coordsList[0].lng);
+      } else {
+        // setBounds는 애니메이션이 없어서, 목표 레벨/중심을 미리 계산한 뒤 원래 위치로
+        // 되돌리고 panTo + 애니메이션 setLevel로 부드럽게 이동시킴
+        const prevLevel = kakaoMap.getLevel();
+        const prevCenter = kakaoMap.getCenter();
+        const bounds = new kakao.maps.LatLngBounds();
+        coordsList.forEach(c => bounds.extend(new kakao.maps.LatLng(c.lat, c.lng)));
+        kakaoMap.setBounds(bounds, 80, 80, 80, 80);
+        targetLevel = kakaoMap.getLevel();
+        targetCenter = kakaoMap.getCenter();
+        kakaoMap.setCenter(prevCenter);
+        kakaoMap.setLevel(prevLevel);
+      }
+      // center를 먼저 확정한 뒤 그 자리에서 확대 애니메이션만 걸어야 정확한 위치로 줌됨.
+      // (panTo와 setLevel(animate)를 동시에 걸면 setLevel이 아직 안 옮겨간 이전 중심을
+      // 기준으로 확대돼서 엉뚱한 곳으로 줌되는 문제가 있었음)
+      kakaoMap.setCenter(targetCenter);
+      kakaoMap.setLevel(targetLevel, { animate: { duration: 500 } });
+    }
+    function zoomToRegion(region) { zoomToCoordsList(regionStoreCoordsList(region)); }
+    function zoomToCoarseGroup(group) {
+      const regions = COARSE_GROUPS[group] || [group];
+      zoomToCoordsList(regions.flatMap(rg => regionStoreCoordsList(rg)));
+    }
+
+    let selectedMapBrands = new Set();
+    let selectedMapRegion = '';
+    let selectedMapCompany = '';
+    function mapFilteredRows(filtered) {
+      let rows = filtered;
+      if (selectedMapBrands.size > 0) rows = rows.filter(r => selectedMapBrands.has(r.brand));
+      if (selectedMapRegion) rows = rows.filter(r => regionOf(r.company, r.store) === selectedMapRegion);
+      if (selectedMapCompany) rows = rows.filter(r => r.company === selectedMapCompany);
+      return rows;
+    }
+    function updateMapFilterStatus() {
+      const parts = [];
+      if (selectedMapBrands.size) parts.push(`브랜드 ${[...selectedMapBrands].join(', ')}`);
+      if (selectedMapRegion) parts.push(`상권 ${selectedMapRegion}`);
+      if (selectedMapCompany) parts.push(`회사 ${selectedMapCompany}`);
+      const el = document.getElementById('mapFilterStatus');
+      el.innerHTML = parts.length
+        ? `🔍 필터 적용 중: ${parts.join(' · ')} <a href="#" onclick="resetMapFilters();return false;" style="color:#c8102e;margin-left:6px;">전체 초기화</a>`
+        : '';
+    }
+    function resetMapFilters() {
+      selectedMapBrands.clear();
+      selectedMapRegion = '';
+      selectedMapCompany = '';
+      document.querySelectorAll('#mapBrandChips .chip, #mapRegionChips .chip, #mapCompanyChips .chip').forEach(c => c.classList.remove('active'));
+      const allRegionChip = document.getElementById('regionchip-');
+      if (allRegionChip) allRegionChip.classList.add('active');
+      const allCompanyChip = document.getElementById('companychip-');
+      if (allCompanyChip) allCompanyChip.classList.add('active');
+      updateMapFilterStatus();
+      if (kakaoMap) {
+        kakaoMap.setCenter(new kakao.maps.LatLng(36.5, 127.6));
+        kakaoMap.setLevel(13, { animate: { duration: 500 } });
+        renderMapMarkers();
+      }
+    }
+    function toggleMapBrand(brand, safeId) {
+      if (selectedMapBrands.has(brand)) selectedMapBrands.delete(brand);
+      else selectedMapBrands.add(brand);
+      const chip = document.getElementById('chip-' + safeId);
+      if (chip) chip.classList.toggle('active', selectedMapBrands.has(brand));
+      updateMapFilterStatus();
+      if (kakaoMap) renderMapMarkers();
+    }
+    function setMapRegion(region) {
+      selectedMapRegion = region;
+      document.querySelectorAll('#mapRegionChips .chip').forEach(c => c.classList.remove('active'));
+      const safeId = region.replace(/[^a-zA-Z0-9가-힣]/g, '');
+      const chip = document.getElementById('regionchip-' + safeId);
+      if (chip) chip.classList.add('active');
+      updateMapFilterStatus();
+      if (kakaoMap) {
+        if (region) zoomToRegion(region);
+        renderMapMarkers();
+      }
+    }
+    function setMapCompany(company) {
+      selectedMapCompany = company;
+      document.querySelectorAll('#mapCompanyChips .chip').forEach(c => c.classList.remove('active'));
+      const chip = document.getElementById('companychip-' + company);
+      if (chip) chip.classList.add('active');
+      updateMapFilterStatus();
+      if (kakaoMap) renderMapMarkers();
+    }
+    function scrollChipRow(id, dir) {
+      document.getElementById(id).scrollBy({ left: dir * 220, behavior: 'smooth' });
+    }
+    let mapChipsBuilt = false;
+    function renderMapBrandChips() {
+      if (mapChipsBuilt) return;
+      mapChipsBuilt = true;
+      const brands = orderedBrands(allData.filter(r => r.brand !== '(확인된 브랜드 없음)' && r.brand !== '(오류)' && !['removed','exitPending'].includes(statusOf(r))));
+      document.getElementById('mapBrandChips').innerHTML = brands.map(b => {
+        const safeId = b.replace(/[^a-zA-Z0-9가-힣]/g, '');
+        return `<span class="chip" id="chip-${safeId}" onclick="toggleMapBrand('${b}','${safeId}')">${b}</span>`;
+      }).join('');
+
+      const regions = [...new Set(Object.entries(STORE_COORDS).flatMap(([c, stores]) => Object.keys(stores).map(s => regionOf(c, s))))]
+        .sort((a, b) => a.localeCompare(b, 'ko'));
+      document.getElementById('mapRegionChips').innerHTML =
+        `<span class="chip active" id="regionchip-" onclick="setMapRegion('')">전체</span>` +
+        regions.map(r => {
+          const safeId = r.replace(/[^a-zA-Z0-9가-힣]/g, '');
+          return `<span class="chip" id="regionchip-${safeId}" onclick="setMapRegion('${r}')">${r}</span>`;
+        }).join('');
+
+      document.getElementById('mapCompanyChips').innerHTML =
+        `<span class="chip active" id="companychip-" onclick="setMapCompany('')">전체</span>` +
+        ['롯데', '현대', '신세계'].map(c => `<span class="chip" id="companychip-${c}" onclick="setMapCompany('${c}')">${c}</span>`).join('');
+    }
+
+    function lightenHex(hex, amt) {
+      const n = parseInt(hex.slice(1), 16);
+      const r = Math.round(((n >> 16) & 255) + (255 - ((n >> 16) & 255)) * amt);
+      const g = Math.round(((n >> 8) & 255) + (255 - ((n >> 8) & 255)) * amt);
+      const b = Math.round((n & 255) + (255 - (n & 255)) * amt);
+      return `rgb(${r},${g},${b})`;
+    }
+    function hexToRgba(hex, alpha) {
+      const n = parseInt(hex.slice(1), 16);
+      return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${alpha})`;
+    }
+    function mapCircleHtml(val, r, fill, fontSize) {
+      const textColor = '#ffffff';
+      const gradient = `radial-gradient(circle at 32% 28%, ${lightenHex(fill, 0.4)}, ${fill})`;
+      const glow = `0 3px 10px ${hexToRgba(fill, 0.55)}, 0 1px 3px rgba(0,0,0,0.35)`;
+      return `<div class="map-circle" style="width:${r*2}px;height:${r*2}px;background:${gradient};` +
+        `box-shadow:${glow};color:${textColor};font-size:${fontSize}px;">${val}</div>`;
+    }
+
+    function bubbleLabelEl(circleHtml, labelHtml, onClick, titleText) {
+      const wrap = document.createElement('div');
+      wrap.style.cssText = 'display:flex;flex-direction:column;align-items:center;cursor:pointer;';
+      wrap.title = titleText;
+      wrap.innerHTML = circleHtml + `<div class="map-label-pill">${labelHtml}</div>`;
+      wrap.onclick = onClick;
+      return wrap;
+    }
+
+    const MAP_STORE_ZOOM_THRESHOLD = 8; // 이 레벨 이하(더 확대)면 지점별
+    const COARSE_ZOOM_THRESHOLD = 11; // 이 레벨 초과(더 축소)면 광역 클러스터, 그 사이면 세부 상권별
+
+    let kakaoMap = null;
+    let kakaoOverlays = [];
+
+    function renderMap() {
+      const legend = document.getElementById('mapLegendInline');
+      legend.innerHTML = '적음 ' + SEQ_RAMP.map(c =>
+        `<span style="display:inline-block;width:14px;height:14px;background:${c};vertical-align:middle;margin:0 1px;"></span>`
+      ).join('') + ' 많음';
+
+      const container = document.getElementById('kakaoMap');
+      if (typeof kakao === 'undefined' || !kakao.maps) {
+        container.innerHTML = '<div class="empty">카카오맵 SDK를 불러오지 못했습니다. index.html의 API 키/도메인 등록(developers.kakao.com)을 확인해주세요.</div>';
+        return;
+      }
+      renderMapBrandChips();
+
+      if (!kakaoMap) {
+        kakaoMap = new kakao.maps.Map(container, {
+          center: new kakao.maps.LatLng(36.5, 127.6),
+          level: 13,
+        });
+        kakao.maps.event.addListener(kakaoMap, 'zoom_changed', renderMapMarkers);
+      }
+      renderMapMarkers();
+    }
+
+    function renderMapMarkers() {
+      kakaoOverlays.forEach(o => o.setMap(null));
+      kakaoOverlays = [];
+
+      const filtered = mapFilteredRows(currentFiltered().filter(r => !['removed','exitPending'].includes(statusOf(r))));
+      const level = kakaoMap.getLevel();
+      // 상권을 콕 집어 선택했으면 그 상권 지점들이 지리적으로 흩어져 있어 확대해도
+      // 임계 레벨을 못 넘는 경우가 있으므로, 줌 레벨과 무관하게 무조건 지점별로 보여줌
+      let mode;
+      if (selectedMapRegion || level <= MAP_STORE_ZOOM_THRESHOLD) mode = 'store';
+      else if (level <= COARSE_ZOOM_THRESHOLD) mode = 'region';
+      else mode = 'coarse';
+
+      if (mode === 'store') {
+        let maxVal = 1;
+        Object.entries(STORE_COORDS).forEach(([company, stores]) => {
+          Object.keys(stores).forEach(store => { maxVal = Math.max(maxVal, storeMagnitude(company, store, filtered)); });
+        });
+        Object.entries(STORE_COORDS).forEach(([company, stores]) => {
+          Object.entries(stores).forEach(([store, coords]) => {
+            const val = storeMagnitude(company, store, filtered);
+            if (val === 0) return;
+            const r = radiusFor(val, maxVal, 12, 24);
+            const bucketIdx = seqBucket(val, maxVal);
+            const fill = SEQ_RAMP[bucketIdx];
+            const circleHtml = mapCircleHtml(val, r, fill, 10.5);
+            const labelHtml = `<span style="color:${companyColor(company)};">${company}</span> ${store}`;
+            const el = bubbleLabelEl(circleHtml, labelHtml, () => openStoreDetail(company, store), `${company} ${store} · 고유 브랜드 ${val}개`);
+            const overlay = new kakao.maps.CustomOverlay({
+              position: new kakao.maps.LatLng(coords.lat, coords.lng),
+              content: el,
+              yAnchor: 0.5,
+            });
+            overlay.setMap(kakaoMap);
+            kakaoOverlays.push(overlay);
+          });
+        });
+      } else if (mode === 'region') {
+        const regions = Object.keys(REGION_CENTROIDS);
+        let maxVal = 1;
+        regions.forEach(rg => { maxVal = Math.max(maxVal, regionMagnitude(rg, filtered)); });
+        regions.forEach(rg => {
+          const val = regionMagnitude(rg, filtered);
+          if (val === 0) return;
+          const coords = REGION_CENTROIDS[rg];
+          const r = radiusFor(val, maxVal, 16, 34);
+          const bucketIdx = seqBucket(val, maxVal);
+          const fill = SEQ_RAMP[bucketIdx];
+          const circleHtml = mapCircleHtml(val, r, fill, 12);
+          const el = bubbleLabelEl(circleHtml, rg, () => setMapRegion(rg), `${rg} · 총 입점 매장 ${val}건 (클릭하면 확대)`);
+          const overlay = new kakao.maps.CustomOverlay({
+            position: new kakao.maps.LatLng(coords.lat, coords.lng),
+            content: el,
+            yAnchor: 0.5,
+          });
+          overlay.setMap(kakaoMap);
+          kakaoOverlays.push(overlay);
+        });
+      } else {
+        // 광역 클러스터: 서울/경기, 부산/경남처럼 가까운 상권끼리 원이 겹치는 걸 막기 위해 하나로 묶어서 표시
+        const groups = [...new Set(Object.keys(REGION_CENTROIDS).map(coarseGroupOf))];
+        let maxVal = 1;
+        groups.forEach(g => { maxVal = Math.max(maxVal, coarseMagnitude(g, filtered)); });
+        groups.forEach(g => {
+          const val = coarseMagnitude(g, filtered);
+          if (val === 0) return;
+          const coords = COARSE_CENTROIDS[g];
+          const r = radiusFor(val, maxVal, 18, 38);
+          const bucketIdx = seqBucket(val, maxVal);
+          const fill = SEQ_RAMP[bucketIdx];
+          const circleHtml = mapCircleHtml(val, r, fill, 13);
+          const el = bubbleLabelEl(circleHtml, g, () => zoomToCoarseGroup(g), `${g} · 총 입점 매장 ${val}건 (클릭하면 확대)`);
+          const overlay = new kakao.maps.CustomOverlay({
+            position: new kakao.maps.LatLng(coords.lat, coords.lng),
+            content: el,
+            yAnchor: 0.5,
+          });
+          overlay.setMap(kakaoMap);
+          kakaoOverlays.push(overlay);
+        });
+      }
+    }
+
+    // 실제 층별 안내 페이지 링크 생성용 지점 코드 (Code.gs와 동일하게 유지)
+    const STORE_CODES = {};
+    DONG_CONFIG.storeRows.forEach(s => {
+      (STORE_CODES[s.company] ||= {})[s.name] = s.code;
+    });
+
+    function isMobileDevice() {
+      if (navigator.userAgentData && navigator.userAgentData.mobile === true) return true;
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+    }
+
+    function floorGuideUrl(company, store) {
+      const code = STORE_CODES[company] && STORE_CODES[company][store];
+      if (!code) {
+        return null;
+      }
+      let url = null;
+      if (company === '롯데') {
+        url = 'https://www.lotteshopping.com/store/floor?cstrCd=' + code;
+      }
+      if (company === '현대') {
+        url = isMobileDevice()
+          ? 'https://m.ehyundai.com/mobile/branch/DP/branch.do?branchCd=' + code + '&branchType=&menuType=floorList'
+          : 'https://home.ehyundai.com/newPortal/DP/FG/FG000000_V.do?branchCd=' + code;
+      }
+      if (company === '신세계') {
+        url = 'https://www.shinsegae.com/store/floor.do?storeCd=' + code;
+      }
+      return url;
+    }
+
+    function decisionKey(r) { return `${r.storeId || DONG_CONFIG.storeId(r.company, r.store)}|${r.brand}`; }
+    function statusOf(r) {
+      // 사람이 "정상 처리" 또는 "삭제 확정"으로 결정한 항목은 더 이상 신규/누락/확인필요로 잡지 않음
+      if (baselineOverrides[decisionKey(r)]) return 'none';
+      const note = r.note || '';
+      if (r.dataQuality === 'stale' || note.includes('캐시 의심') || note.includes('수집 오류') || note.includes('수집 지연')) return 'stale';
+      if (note.includes('신규 입점 재확인')) return 'newPending';
+      if (note.includes('퇴점 재확인')) return 'exitPending';
+      // 신규/누락 후보는 직전 월 스냅샷과 비교해 한 가지 상태로만 표시한다.
+      if (note.includes('퇴점') || note.includes('누락')) return 'removed';
+      if (note.includes('신규 입점')) return 'new';
+      return 'none';
+    }
+    // 요약 카드/필터용: 첫 변화 감지와 수집 지연을 "사람이 확인해야 하는 것"으로 묶음
+    function statusGroup(r) {
+      const s = statusOf(r);
+      if (s === 'stale' || s === 'newPending' || s === 'exitPending') return 'verify';
+      return s;
+    }
+    function statusBadge(status) {
+      const map = {
+        new: ['badge-new', '이번 달 신규 입점'],
+        removed: ['badge-removed', '이번 달 퇴점'],
+        newPending: ['badge-warn', '신규 재확인 중'],
+        exitPending: ['badge-warn', '퇴점 재확인 중'],
+        stale: ['badge-warn', '수집 지연'],
+        none: ['badge-none', '확인됨'],
+      };
+      const [cls, label] = map[status];
+      return `<span class="badge ${cls}">${label}</span>`;
+    }
+    function companyClass(c) { return 'company-' + c; }
+    function companyColor(c) {
+      return DESIGN_COLORS.company[c] || DESIGN_COLORS.company.신세계;
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      if (tab === 'market') history.replaceState(null, '', '#market');
+      else if (location.hash === '#market') history.replaceState(null, '', location.pathname + location.search);
+      document.querySelectorAll('.tabnav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+        btn.setAttribute('aria-selected', btn.dataset.tab === tab ? 'true' : 'false');
+      });
+      document.getElementById('overviewView').style.display = tab === 'overview' ? 'block' : 'none';
+      document.getElementById('tableMatrixView').style.display = tab === 'table' ? 'block' : 'none';
+      document.getElementById('floorView').style.display = tab === 'floor' ? 'block' : 'none';
+      document.getElementById('mapView').style.display = tab === 'map' ? 'block' : 'none';
+      document.getElementById('newsView').style.display = tab === 'news' ? 'block' : 'none';
+      document.getElementById('marketView').style.display = tab === 'market' ? 'block' : 'none';
+      document.getElementById('summary').style.display = '';
+      document.getElementById('controlsBar').style.display = (tab === 'map' || tab === 'news' || tab === 'market') ? 'none' : 'flex';
+      document.getElementById('mobileFilterTrigger').style.display = (tab === 'map' || tab === 'news' || tab === 'market') ? 'none' : '';
+      closeMobileFilterSheet();
+      if (tab === 'table' && tableSub === 'matrix') renderMatrix();
+      if (tab === 'overview') renderOverview();
+      if (tab === 'floor') renderFloorView();
+      if (tab === 'map') renderMap();
+      if (tab === 'news') renderNews();
+      if (tab === 'market') renderMarket();
+      if (tab !== 'overview') {
+        const stickyHeader = document.getElementById('regionRankingStickyHeader');
+        if (stickyHeader) stickyHeader.style.display = 'none';
+      }
+    }
+
+    let tableSub = 'table';
+    function switchTableSub(sub) {
+      tableSub = sub;
+      document.getElementById('tableSubTable').classList.toggle('active', sub === 'table');
+      document.getElementById('tableSubMatrix').classList.toggle('active', sub === 'matrix');
+      document.getElementById('tableView').style.display = sub === 'table' ? 'block' : 'none';
+      document.getElementById('matrixView').style.display = sub === 'matrix' ? 'block' : 'none';
+      if (sub === 'matrix') renderMatrix();
+    }
+
+    let floorSub = 'store';
+    let floorHighlightsOn = true;
+    function switchFloorSub(sub) {
+      floorSub = sub;
+      document.getElementById('floorSubStore').classList.toggle('active', sub === 'store');
+      document.getElementById('floorSubBrand').classList.toggle('active', sub === 'brand');
+      renderFloorView();
+    }
+
+    function floorDomId(value) {
+      return encodeURIComponent(String(value || '')).replace(/%/g, '_');
+    }
+
+    function floorRefsFor(row) {
+      const storeId = row.storeId || DONG_CONFIG.storeId(row.company, row.store);
+      return floorBrandIndex[`${storeId}|${row.brand}`] || [];
+    }
+
+    function compactFloorLabel(floor) {
+      return String(floor || '').replace(/^0+(?=\d)/, '');
+    }
+
+    function floorButtonHtml(row, compact = false) {
+      const refs = floorRefsFor(row);
+      if (refs.length) {
+        const first = refs[0];
+        const floorLabel = compactFloorLabel(first.floor);
+        const suffix = refs.length > 1 ? `${floorLabel} 외 ${refs.length - 1}개 층` : floorLabel;
+        return `<button class="btn btn-floor btn-floor-link ${compact ? 'btn-sm' : ''}" onclick="openFloorAt('${encodeURIComponent(first.storeId)}','${encodeURIComponent(row.brand)}','${encodeURIComponent(first.floorKey || `${first.floor}|${first.label}`)}')">해당 층 도면 보기 · ${suffix}</button>`;
+      }
+      const url = floorGuideUrl(row.company, row.store);
+      return url
+        ? `<a class="btn btn-secondary ${compact ? 'btn-sm' : ''}" href="${url}" target="_blank" rel="noopener">도면 웹페이지로 이동</a>`
+        : '<span style="font-size:11px;color:#aaa;">도면 정보 없음</span>';
+    }
+
+    function openFloorAt(encodedStoreId, encodedBrand, encodedFloor) {
+      const storeId = decodeURIComponent(encodedStoreId);
+      const brand = decodeURIComponent(encodedBrand);
+      const floorKey = decodeURIComponent(encodedFloor);
+      const store = DONG_CONFIG.storeRows.find(item => item.id === storeId);
+      if (!store) return;
+      closeStoreDetail();
+      floorSub = 'store';
+      switchTab('floor');
+      const gallery = document.getElementById(`floorImgs-${store.code}`);
+      if (gallery) gallery.style.display = 'block';
+      const target = document.getElementById(`floorItem-${store.code}-${floorDomId(floorKey)}`);
+      if (target) {
+        target.classList.add('floor-target');
+        target.querySelectorAll('.managed-brand-chip').forEach(chip => {
+          if (chip.textContent.replace('★ ', '') === brand) chip.style.boxShadow = '0 0 0 2px #f59e0b';
+        });
+        setTimeout(() => target.scrollIntoView({ behavior:'smooth', block:'center' }), 30);
+        setTimeout(() => target.classList.remove('floor-target'), 3500);
+      }
+    }
+
+    function toggleFloorHighlights() {
+      floorHighlightsOn = !floorHighlightsOn;
+      const button = document.getElementById('floorHighlightToggle');
+      button.setAttribute('aria-pressed', String(floorHighlightsOn));
+      button.textContent = floorHighlightsOn ? '★ 남성 TD·캐주얼 브랜드 강조 켜짐' : '☆ 남성 TD·캐주얼 브랜드 강조 꺼짐';
+      button.classList.toggle('btn-floor', floorHighlightsOn);
+      button.classList.toggle('btn-secondary', !floorHighlightsOn);
+      document.querySelectorAll('.floor-map-image').forEach(img => {
+        img.src = floorHighlightsOn && img.dataset.highlightUrl ? img.dataset.highlightUrl : img.dataset.normalUrl;
+      });
+      document.querySelectorAll('.managed-brand-list').forEach(list => {
+        list.style.display = floorHighlightsOn ? 'flex' : 'none';
+      });
+    }
+
+    function renderFloorView() {
+      const filtered = currentFiltered().filter(r => !['removed','exitPending'].includes(statusOf(r)));
+      const container = document.getElementById('floorList');
+      const hasHighlightableFloor = floorSub === 'store' && filtered.some(row => {
+        const code = STORE_CODES[row.company] && STORE_CODES[row.company][row.store];
+        return code && (floorImages[code] || []).some(floor => floor.highlightUrl);
+      });
+      document.getElementById('floorHighlightControls').style.display = hasHighlightableFloor ? 'flex' : 'none';
+
+      if (floorSub === 'store') {
+        const storeMap = {};
+        filtered.forEach(r => {
+          const key = `${r.company}|${r.store}`;
+          if (!storeMap[key]) storeMap[key] = { company: r.company, store: r.store, brands: [] };
+          storeMap[key].brands.push(r.brand);
+        });
+        // 3사 모두 도면 이미지가 있으므로 대시보드의 기본 회사 순서로 정렬한다.
+        const companyPriority = { '롯데': 0, '현대': 1, '신세계': 2 };
+        const entries = Object.values(storeMap).sort((a,b) =>
+          (companyPriority[a.company] ?? 9) - (companyPriority[b.company] ?? 9) || a.store.localeCompare(b.store,'ko'));
+
+        container.innerHTML = entries.map(e => {
+          const url = floorGuideUrl(e.company, e.store);
+          const linkHtml = url
+            ? `<a class="btn btn-secondary btn-sm" href="${url}" target="_blank" rel="noopener">도면 웹페이지로 이동</a>`
+            : `<span style="font-size:11px;color:#bbb;">링크 없음</span>`;
+          const code = STORE_CODES[e.company] && STORE_CODES[e.company][e.store];
+          const floors = code ? (floorImages[code] || []) : [];
+          const imgToggleHtml = floors.length
+            ? `<button class="btn btn-floor btn-sm" style="margin-left:6px;" onclick="toggleFloorImages('${code}')">도면 이미지 (${floors.length}개층)</button>`
+            : '';
+          const galleryHtml = floors.length
+            ? `<div id="floorImgs-${code}" style="display:none;padding:10px 4px 14px;">
+                ${floors.map(f => {
+                  const ext = (f.url.match(/\.(svg|jpg|jpeg|png|gif|webp)(?:\?.*)?$/i) || ['', 'jpg'])[1];
+                  const filename = `${e.company}_${e.store}_${f.floor || f.label}.${ext}`.replace(/[\\/:*?"<>|]/g, '');
+                  const highlightedBrands = f.autoHighlight ? f.autoHighlight.matchedBrands : f.brands;
+                  const brandChips = f.highlightUrl ? (highlightedBrands || []).map(brand => `<span class="managed-brand-chip">★ ${brand}</span>`).join('') : '';
+                  const imageUrl = floorHighlightsOn && f.highlightUrl ? f.highlightUrl : f.url;
+                  return `
+                  <div class="floor-item" id="floorItem-${code}-${floorDomId(`${f.floor}|${f.label}`)}">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                      <div style="font-size:12px;font-weight:700;color:#444;">${f.label}</div>
+                      <button class="btn btn-primary btn-sm" onclick="downloadFloorImage('${f.url}', '${filename}')">다운로드</button>
+                    </div>
+                    ${brandChips ? `<div class="managed-brand-list" aria-label="이 층의 관리 브랜드" style="display:${floorHighlightsOn ? 'flex' : 'none'};">${brandChips}</div>` : ''}
+                    ${f.autoHighlight ? `<div style="font-size:11px;color:#777;margin:4px 0;">TD·캐주얼 브랜드 자동 강조 ${f.autoHighlight.matchedBrands.length}/${(f.brands || []).length}개 · 도면에서 위치가 확인된 브랜드만 표시${f.autoHighlight.status === 'error' ? ' · 이미지 분석 재확인 필요' : ''}</div>` : ''}
+                    <div class="floor-map-frame">
+                      <img class="floor-map-image" src="${imageUrl}" data-normal-url="${f.url}" data-highlight-url="${f.highlightUrl || ''}" alt="${f.label}" loading="lazy">
+                    </div>
+                  </div>`;
+                }).join('')}
+              </div>`
+            : '';
+          return `<div class="region-item" id="floorStore-${code}">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:9px 4px;flex-wrap:wrap;">
+              <div>
+                <span class="${companyClass(e.company)}">${e.company}</span> ${e.store}
+                <span style="color:#888;font-size:11px;"> · ${regionOf(e.company,e.store)} · 브랜드 ${e.brands.length}개</span>
+              </div>
+              <div>${linkHtml}${imgToggleHtml}</div>
+            </div>
+            ${galleryHtml}
+          </div>`;
+        }).join('') || '<div class="empty">표시할 지점이 없습니다</div>';
+      } else {
+        const brandMap = {};
+        filtered.forEach(r => {
+          if (!brandMap[r.brand]) brandMap[r.brand] = [];
+          brandMap[r.brand].push(r);
+        });
+        const brands = Object.keys(brandMap).sort((a,b) => a.localeCompare(b,'ko'));
+
+        container.innerHTML = brands.map(brand => {
+          const rows = brandMap[brand].sort((a,b) => a.company.localeCompare(b.company,'ko') || a.store.localeCompare(b.store,'ko'));
+          const links = rows.map(r => {
+            return `<span style="display:inline-flex;align-items:center;gap:5px;margin:2px 8px 2px 0;"><span class="${companyClass(r.company)}" style="font-size:11.5px;">${r.company} ${r.store}</span>${floorButtonHtml(r, true)}</span>`;
+          }).join(' ');
+          return `<div class="region-item">
+            <div style="padding:9px 4px;">
+              <div style="margin-bottom:5px;">
+                <span class="tier-dot" style="background:${tierColor(brand)};"></span>
+                <b>${brand}</b> <span style="color:#888;font-size:11px;">(${rows.length}개 지점)</span>
+              </div>
+              <div style="line-height:2;">${links}</div>
+            </div>
+          </div>`;
+        }).join('') || '<div class="empty">표시할 브랜드가 없습니다</div>';
+      }
+    }
+
+    function currentFiltered() {
+      const company = document.getElementById('companyFilter').value;
+      const store = document.getElementById('storeFilter').value;
+      const region = document.getElementById('regionFilter').value;
+      const q = document.getElementById('brandSearch').value.trim().toLowerCase();
+      return allData.filter(r => {
+        if (r.brand === '(확인된 브랜드 없음)' || r.brand === '(오류)') return false;
+        if (baselineOverrides[decisionKey(r)] === 'reject') return false;
+        if (company && r.company !== company) return false;
+        if (store && r.store !== store) return false;
+        if (region && regionOf(r.company, r.store) !== region) return false;
+        if (favOnly && !favorites.has(r.brand)) return false;
+        if (q && !r.brand.toLowerCase().includes(q)) return false;
+        return true;
+      });
+    }
+
+    function render() {
+      if (currentTab === 'market' && marketUI) marketUI.refresh();
+      const filtered = currentFiltered();
+      const q = document.getElementById('brandSearch').value.trim();
+      updateMobileFilterBadge();
+
+      if (sortKey) {
+        filtered.sort((a, b) => {
+          let va, vb;
+          if (sortKey === 'region') { va = regionOf(a.company, a.store); vb = regionOf(b.company, b.store); }
+          else if (sortKey === 'status') { va = statusOf(a); vb = statusOf(b); }
+          else { va = a[sortKey] || ''; vb = b[sortKey] || ''; }
+          return va.localeCompare(vb, 'ko') * sortDir;
+        });
+      }
+
+      const tbody = document.getElementById('tbody');
+      tbody.innerHTML = filtered.map(r => {
+        const status = statusOf(r);
+        const rowClass = status !== 'none' ? 'row-' + status : '';
+        const isFav = favorites.has(r.brand);
+        return `<tr class="${rowClass}">
+          <td class="${companyClass(r.company)}">${r.company}</td>
+          <td><a href="#" onclick="openStoreDetail('${r.company}','${r.store}');return false;" style="color:inherit;text-decoration:underline;">${r.store}</a></td>
+          <td style="font-size:11px;color:#888;">${regionOf(r.company, r.store)}</td>
+          <td>
+            <span class="star-btn ${isFav?'active':''}" onclick="toggleFavorite('${r.brand}', event)">${isFav?'★':'☆'}</span>
+            <span class="tier-dot" style="background:${tierColor(r.brand)};"></span>
+            <span class="brand-link" onclick="openBrandDetail('${r.brand}')">${highlightMatch(r.brand, q)}</span>
+          </td>
+          <td>${r.sales || '-'}</td>
+          <td>${statusBadge(status)}</td>
+        </tr>`;
+      }).join('');
+      document.getElementById('emptyMsg').style.display = allData.length === 0 ? 'block' : 'none';
+
+      const notRejected = allData.filter(r => baselineOverrides[decisionKey(r)] !== 'reject');
+      const newCount = notRejected.filter(r => statusOf(r) === 'new').length;
+      const removedCount = notRejected.filter(r => statusOf(r) === 'removed').length;
+      const verifyCount = notRejected.filter(r => statusGroup(r) === 'verify').length;
+      const uniqueBrands = new Set(notRejected.filter(r =>
+        !['(확인된 브랜드 없음)','(오류)'].includes(r.brand) && !['removed','exitPending'].includes(statusOf(r))
+      ).map(r => r.brand)).size;
+      const totalBrandCount = notRejected.filter(r =>
+        r.brand !== '(확인된 브랜드 없음)' && r.brand !== '(오류)' &&
+        !['removed','exitPending'].includes(statusOf(r))
+      ).length;
+
+      document.getElementById('summary').innerHTML = `
+        <div class="card"><div class="num">${totalBrandCount}</div><div class="label">총 입점 매장 수</div></div>
+        <button type="button" class="card clickable" onclick="openSummaryDetail('brands')"><div class="num">${uniqueBrands}</div><div class="label">총 브랜드 수</div></button>
+        <button type="button" class="card new clickable" onclick="openSummaryDetail('new')"><div class="num">${newCount}</div><div class="label">이번 달 신규 입점</div></button>
+        <button type="button" class="card removed clickable" onclick="openSummaryDetail('removed')"><div class="num">${removedCount}</div><div class="label">이번 달 퇴점</div></button>
+        <button type="button" class="card suspect clickable" onclick="openSummaryDetail('verify')"><div class="num">${verifyCount}</div><div class="label">재확인·수집 지연</div></button>
+      `;
+
+      if (currentTab === 'table' && tableSub === 'matrix') renderMatrix();
+      if (currentTab === 'overview') renderOverview();
+      if (currentTab === 'floor') renderFloorView();
+      if (currentTab === 'map' && kakaoMap) renderMapMarkers();
+    }
+
+    // 상권별 브랜드 입점 수 히트맵의 헤더 행을 페이지 스크롤 기준으로 고정.
+    // 가로 스크롤 박스 안에서는 CSS position:sticky가 안정적으로 안 먹혀서
+    // (박스 자체가 스크롤 컨테이너가 되어버림), thead를 복제해 JS로 위치를 맞춤.
+    function updateHeatmapStickyHeader() {
+      const container = document.getElementById('regionRanking');
+      const overlay = document.getElementById('regionRankingStickyHeader');
+      const table = container && container.querySelector('table.heatmap-table');
+      if (!container || !overlay || !table) { if (overlay) overlay.style.display = 'none'; return; }
+      const thead = table.querySelector('thead');
+      const containerRect = container.getBoundingClientRect();
+      const theadRect = thead.getBoundingClientRect();
+      const show = theadRect.top < 0 && containerRect.bottom > theadRect.height;
+      if (show) {
+        overlay.style.display = 'block';
+        overlay.style.left = containerRect.left + 'px';
+        overlay.style.width = containerRect.width + 'px';
+        overlay.scrollLeft = container.scrollLeft;
+      } else {
+        overlay.style.display = 'none';
+      }
+    }
+    function refreshHeatmapStickyHeaderContent() {
+      const container = document.getElementById('regionRanking');
+      const table = container && container.querySelector('table.heatmap-table');
+      let overlay = document.getElementById('regionRankingStickyHeader');
+      if (!overlay) {
+        overlay = document.createElement('div');
+        overlay.id = 'regionRankingStickyHeader';
+        overlay.style.cssText = 'display:none;position:fixed;top:0;overflow:hidden;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,0.25);';
+        document.body.appendChild(overlay);
+        window.addEventListener('scroll', updateHeatmapStickyHeader, { passive: true });
+        window.addEventListener('resize', updateHeatmapStickyHeader);
+        container.addEventListener('scroll', () => { overlay.scrollLeft = container.scrollLeft; }, { passive: true });
+      }
+      if (!table) { overlay.style.display = 'none'; return; }
+      // 복제 표는 원본과 따로 열 너비를 계산하기 때문에 그대로 복제하면 폭이 어긋남.
+      // 실제 렌더링된 th 너비를 측정해서 그대로 고정시켜야 두 표가 정확히 맞음.
+      const theadCells = table.querySelectorAll('thead th');
+      const widths = [...theadCells].map(th => th.getBoundingClientRect().width);
+      const cloneThead = table.querySelector('thead').cloneNode(true);
+      cloneThead.querySelectorAll('th').forEach((th, i) => {
+        th.style.width = widths[i] + 'px';
+        th.style.minWidth = widths[i] + 'px';
+        th.style.maxWidth = widths[i] + 'px';
+      });
+      overlay.innerHTML = '';
+      const cloneTable = document.createElement('table');
+      cloneTable.className = 'matrix-table heatmap-table';
+      cloneTable.style.cssText = 'border-spacing:3px; table-layout:fixed; margin:0;';
+      cloneTable.appendChild(cloneThead);
+      overlay.appendChild(cloneTable);
+      updateHeatmapStickyHeader();
+    }
+
+    function renderMonthlyChanges() {
+      const rows = currentFiltered().filter(r => statusOf(r) !== 'none');
+      const monthLabel = currentMonthKey || '선택한 달';
+      const statusCounts = rows.reduce((counts, row) => {
+        const status = statusOf(row);
+        counts[status] = (counts[status] || 0) + 1;
+        return counts;
+      }, {});
+      const archiveCount = monthlyArchive.filter(item => item.month !== currentMonthKey).length;
+      document.getElementById('monthlyOverviewSummary').textContent =
+        `월별 입·퇴점 아카이브 · ${monthLabel} 신규 ${(statusCounts.new || 0) + (statusCounts.newPending || 0)} · 퇴점 ${(statusCounts.removed || 0) + (statusCounts.exitPending || 0)}${statusCounts.stale ? ` · 수집 지연 ${statusCounts.stale}` : ''} · 과거 ${archiveCount}개월`;
+      document.getElementById('monthlyChangeSubtitle').textContent = monthStartSnapshot
+        ? `각 월의 마지막 정상 데이터와 직전 월을 비교합니다. 현재 비교 기준: ${monthStartSnapshot}`
+        : '각 월의 마지막 정상 데이터와 직전 월을 비교합니다.';
+    }
+
+    function toggleMonthlyOverview() {
+      const details = document.getElementById('monthlyOverviewDetails');
+      const button = document.getElementById('monthlyOverviewToggle');
+      const label = document.getElementById('monthlyOverviewToggleLabel');
+      details.hidden = !details.hidden;
+      button.setAttribute('aria-expanded', String(!details.hidden));
+      label.textContent = details.hidden ? '상세 펼치기 ▾' : '상세 접기 ▴';
+    }
+
+    function renderMonthlyArchive() {
+      const container = document.getElementById('monthlyArchiveList');
+      const currentRows = currentFiltered().filter(row => statusOf(row) !== 'none');
+      const current = currentMonthKey ? {
+        month:currentMonthKey, current:true,
+        new:currentRows.filter(row => ['new','newPending'].includes(statusOf(row))),
+        exit:currentRows.filter(row => ['removed','exitPending'].includes(statusOf(row))),
+        delayed:currentRows.filter(row => statusOf(row) === 'stale'),
+      } : null;
+      const past = monthlyArchive.filter(item => item.month !== currentMonthKey).sort((a,b) => b.month.localeCompare(a.month));
+      const months = current ? [current, ...past] : past;
+      archiveAllMonths = months;
+      renderArchiveVisuals();
+      if (!months.length) {
+        container.innerHTML = '<div class="empty" style="padding:20px;">아카이브할 이전 월 데이터가 없습니다.</div>';
+        return;
+      }
+      container.innerHTML = months.map(item => {
+        const safeId = item.month.replace('-', '');
+        const details = [
+          ...(item.new || []).map(r => ({ ...r, label:statusOf(r) === 'newPending' ? '신규 재확인 중' : '신규 입점', color:statusOf(r) === 'newPending' ? '#d97e0e' : '#1a9d4c' })),
+          ...(item.exit || []).map(r => ({ ...r, label:statusOf(r) === 'exitPending' ? '퇴점 재확인 중' : '퇴점', color:statusOf(r) === 'exitPending' ? '#d97e0e' : '#d9363e' })),
+          ...(item.delayed || []).map(r => ({ ...r, label:'수집 지연', color:'#8b2fc9' })),
+        ];
+        return `<div style="border-bottom:1px solid #eee;padding:7px 0;">
+          <button type="button" class="tab-btn" style="width:100%;display:flex;justify-content:space-between;background:#f5f6f8;" onclick="toggleArchiveMonth('${safeId}')">
+            <b>${item.month}${item.current ? ' · 이번 달' : ''}</b><span>신규 ${(item.new || []).length} · 퇴점 ${(item.exit || []).length}${(item.delayed || []).length ? ` · 수집 지연 ${item.delayed.length}` : ''} ▾</span>
+          </button>
+          <div id="archive-${safeId}" hidden style="padding:6px 8px;">
+            <div style="font-size:10.5px;color:#999;margin-bottom:4px;">${item.current ? `비교 기준 ${monthStartSnapshot || '월 시작 스냅샷'} → 현재` : `${item.baselineSnapshot} → ${item.endSnapshot}`}</div>
+            ${details.map(r => `<div style="padding:5px 0;border-bottom:1px solid #f4f4f4;font-size:12px;"><span style="color:${r.color};font-weight:700;margin-right:6px;">${r.label}</span><span class="${companyClass(r.company)}">${r.company}</span> ${r.store} · <b>${r.brand}</b></div>`).join('') || '<div class="empty" style="padding:12px;">변화 없음</div>'}
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    const ARCHIVE_COMPANIES = ['롯데', '현대', '신세계'];
+    function archiveEscape(value) {
+      return String(value ?? '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
+    }
+
+    // 기간 선택: 시작·끝 월을 고르면 막대와 브랜드별 순증감이 같은 범위로 다시 그려진다.
+    let archiveAllMonths = [];
+    let archiveRange = { from:'', to:'' };
+    function archiveRangeMonths() {
+      const keys = archiveAllMonths.map(m => m.month).sort();
+      if (!keys.length) return [];
+      let from = keys.includes(archiveRange.from) ? archiveRange.from : keys[0];
+      let to = keys.includes(archiveRange.to) ? archiveRange.to : keys.at(-1);
+      if (from > to) [from, to] = [to, from];
+      return archiveAllMonths.filter(m => m.month >= from && m.month <= to);
+    }
+    function setArchiveRange(field, value) {
+      const keys = archiveAllMonths.map(m => m.month).sort();
+      archiveRange = { from: archiveRange.from || keys[0], to: archiveRange.to || keys.at(-1), [field]: value };
+      renderArchiveVisuals();
+    }
+    function setArchivePreset(count) {
+      const keys = archiveAllMonths.map(m => m.month).sort();
+      archiveRange = count ? { from: keys[Math.max(0, keys.length - count)], to: keys.at(-1) } : { from:'', to:'' };
+      renderArchiveVisuals();
+    }
+    function renderArchiveVisuals() {
+      const control = document.getElementById('monthlyArchiveRange');
+      const keys = archiveAllMonths.map(m => m.month).sort();
+      const months = archiveRangeMonths();
+      const shown = months.map(m => m.month).sort();
+      const view = { from: shown[0], to: shown.at(-1) };
+      if (control) {
+        const option = selected => keys.map(k => `<option value="${k}" ${k === selected ? 'selected' : ''}>${k}${k === currentMonthKey ? ' (진행 중)' : ''}</option>`).join('');
+        const span = shown.length;
+        control.innerHTML = keys.length ? `
+          <label>기간 <select onchange="setArchiveRange('from', this.value)">${option(view.from)}</select></label>
+          <span>~</span>
+          <select aria-label="끝 월" onchange="setArchiveRange('to', this.value)">${option(view.to)}</select>
+          <span class="archive-presets">${[[3,'최근 3개월'],[6,'최근 6개월'],[12,'최근 12개월'],[0,'전체']].map(([n, name]) =>
+            `<button type="button" class="${(n ? span === n && view.to === keys.at(-1) && n < keys.length : span === keys.length) ? 'active' : ''}" onclick="setArchivePreset(${n})">${name}</button>`).join('')}</span>
+          <span class="archive-legend archive-legend-top">${ARCHIVE_COMPANIES.map(c => `<span><i style="background:${companyColor(c)}"></i>${c}</span>`).join('')}</span>` : '';
+      }
+      renderMonthlyArchiveChart(months);
+      renderMonthlyBrandMovers(months);
+    }
+
+    // 월별 신규(위)·퇴점(아래)을 회사별로 쌓은 발산형 막대. 이번 달은 확정 전이라 옅게.
+    function renderMonthlyArchiveChart(months) {
+      const container = document.getElementById('monthlyArchiveChart');
+      if (!container) return;
+      const ordered = [...months].sort((a, b) => a.month.localeCompare(b.month));
+      if (!ordered.length) { container.innerHTML = '<div class="empty" style="padding:20px;">아직 비교할 월 데이터가 없습니다.</div>'; return; }
+      const byCompany = rows => ARCHIVE_COMPANIES.map(c => ({ company:c, rows:(rows || []).filter(r => r.company === c) }));
+      const maxValue = Math.max(1, ...ordered.flatMap(m => [(m.new || []).length, (m.exit || []).length]));
+      const totalNew = ordered.reduce((n, m) => n + (m.new || []).length, 0);
+      const totalExit = ordered.reduce((n, m) => n + (m.exit || []).length, 0);
+      const net = totalNew - totalExit;
+      const tooltip = (label, rows) => rows.length ? `${label} ${rows.length}건\n` + rows.map(r => `· ${r.company} ${r.store} ${r.brand}`).join('\n') : `${label} 없음`;
+      const stack = (rows, direction) => byCompany(rows).filter(g => g.rows.length).map(g =>
+        `<i class="archive-seg" style="height:${g.rows.length / maxValue * 100}%;background:${companyColor(g.company)};" title="${archiveEscape(tooltip(`${g.company} ${direction}`, g.rows))}"></i>`).join('');
+      container.innerHTML = `
+        <div class="archive-kpis">
+          <div><span>기간</span><b>${archiveEscape(ordered[0].month)} ~ ${archiveEscape(ordered.at(-1).month)}</b></div>
+          <div><span>누적 신규 입점</span><b style="color:#1a9d4c;">+${totalNew}</b></div>
+          <div><span>누적 퇴점</span><b style="color:#d9363e;">−${totalExit}</b></div>
+          <div><span>순증감</span><b>${net > 0 ? '+' : net < 0 ? '−' : ''}${Math.abs(net)}</b></div>
+        </div>
+        <div class="archive-chart" role="img" aria-label="월별 신규 입점과 퇴점 건수">
+          ${ordered.map(m => {
+            const n = (m.new || []).length, x = (m.exit || []).length;
+            return `<div class="archive-col${m.current ? ' is-current' : ''}">
+              <div class="archive-num up">${n ? '+' + n : ''}</div>
+              <div class="archive-half up" title="${archiveEscape(tooltip(m.month + ' 신규 입점', m.new || []))}">${stack(m.new, '신규')}</div>
+              <div class="archive-axis"></div>
+              <div class="archive-half down" title="${archiveEscape(tooltip(m.month + ' 퇴점', m.exit || []))}">${stack(m.exit, '퇴점')}</div>
+              <div class="archive-num down">${x ? '−' + x : ''}</div>
+              <div class="archive-month">${archiveEscape(m.month.slice(2).replace('-', '.'))}${m.current ? '<small>진행 중</small>' : ''}</div>
+            </div>`;
+          }).join('')}
+        </div>
+        <div class="archive-legend"><span class="archive-legend-note">축 위 = 신규 입점 · 축 아래 = 퇴점</span></div>`;
+    }
+
+    // 기간 전체에서 입·퇴점 변화가 있었던 브랜드를 순증감 순으로 보여준다.
+    function renderMonthlyBrandMovers(months) {
+      const container = document.getElementById('monthlyBrandMovers');
+      if (!container) return;
+      const stats = {};
+      months.forEach(m => {
+        (m.new || []).forEach(r => { (stats[r.brand] ||= { brand:r.brand, add:[], drop:[] }).add.push(r); });
+        (m.exit || []).forEach(r => { (stats[r.brand] ||= { brand:r.brand, add:[], drop:[] }).drop.push(r); });
+      });
+      const rows = Object.values(stats)
+        .map(s => ({ ...s, net:s.add.length - s.drop.length }))
+        .sort((a, b) => b.net - a.net || (b.add.length + b.drop.length) - (a.add.length + a.drop.length) || a.brand.localeCompare(b.brand, 'ko'));
+      if (!rows.length) { container.innerHTML = ''; return; }
+      const maxCount = Math.max(1, ...rows.flatMap(r => [r.add.length, r.drop.length]));
+      const segments = list => ARCHIVE_COMPANIES.map(c => ({ company:c, rows:list.filter(r => r.company === c) })).filter(g => g.rows.length)
+        .map(g => `<i style="width:${g.rows.length / maxCount * 100}%;background:${companyColor(g.company)};" title="${archiveEscape(`${g.company} ${g.rows.length}건: ` + g.rows.map(r => r.store).join(', '))}"></i>`).join('');
+      container.innerHTML = `
+        <h4 class="archive-subhead">브랜드별 순증감 <small>선택 기간 내 입·퇴점이 있었던 ${rows.length}개 브랜드 · 막대 색은 회사</small></h4>
+        <div class="archive-movers">
+          ${[0, 1, 2].slice(0, Math.min(3, rows.length)).map(() => `<div class="archive-mover archive-mover-head"><span></span><span>◀ 퇴점</span><span>신규 ▶</span><span>순증감</span></div>`).join('')}
+          ${rows.map(r => `<div class="archive-mover">
+            <span class="archive-mover-name"><span class="tier-dot" style="background:${tierColor(r.brand)};"></span><span class="brand-link" onclick="openBrandDetail('${archiveEscape(r.brand)}')">${archiveEscape(r.brand)}</span></span>
+            <span class="archive-mover-bar down">${segments(r.drop)}</span>
+            <span class="archive-mover-bar up">${segments(r.add)}</span>
+            <b class="archive-mover-net ${r.net > 0 ? 'pos' : r.net < 0 ? 'neg' : ''}">${r.net > 0 ? '+' : r.net < 0 ? '−' : '±'}${Math.abs(r.net)}</b>
+          </div>`).join('')}
+        </div>`;
+    }
+
+    function toggleArchiveMonth(id) {
+      const element = document.getElementById('archive-' + id);
+      if (element) element.hidden = !element.hidden;
+    }
+
+    function renderOverview() {
+      renderMonthlyChanges();
+      renderMonthlyArchive();
+      const filtered = currentFiltered().filter(r => !['removed','exitPending'].includes(statusOf(r)));
+
+      // ── 브랜드별 회사별 지점 수 집계 (공통 사용) ──
+      const brandStats = {};
+      filtered.forEach(r => {
+        if (!brandStats[r.brand]) brandStats[r.brand] = { 롯데: new Set(), 현대: new Set(), 신세계: new Set() };
+        brandStats[r.brand][r.company].add(r.store);
+      });
+      const brandRows = Object.entries(brandStats).map(([brand, s]) => {
+        const l = s.롯데.size, h = s.현대.size, sg = s.신세계.size;
+        return { brand, l, h, sg, total: l + h + sg };
+      });
+
+      // ── 패널 1: 브랜드별 입점 수 랭킹 ──
+      // 막대 전체 길이를 브랜드 총합끼리 비교하는 대신, 브랜드마다 막대를 항상
+      // 100% 꽉 채우고 그 안에서 롯데/현대/신세계 비율만 나눠서 보여줌 — 총합이
+      // 작은 브랜드도 막대가 안 짜부러들어서 L/H/S 텍스트가 항상 들어갈 자리가 있음.
+      function segText(val, label) {
+        if (val <= 0) return '';
+        return `<span style="color:white;font-size:9px;font-weight:600;white-space:nowrap;">${label} ${val}</span>`;
+      }
+      const rankedRows = brandRows.sort((a,b) =>
+        (b.total - a.total) || (favorites.has(b.brand) - favorites.has(a.brand)) || a.brand.localeCompare(b.brand, 'ko'));
+      const visibleRankingRows = rankingExpanded ? rankedRows : rankedRows.slice(0, 10);
+      let rankingHtml = visibleRankingRows.map((r, index) => {
+          const isFav = favorites.has(r.brand);
+          return `
+          <div class="bar-row">
+            <div class="bar-label" style="width:120px;" title="${r.brand}">
+              <span style="width:20px;color:#999;font-size:10.5px;flex-shrink:0;">${index + 1}</span>
+              <span class="star-btn ${isFav?'active':''}" onclick="toggleFavorite('${r.brand}', event)">${isFav?'★':'☆'}</span>
+              <span class="brand-link" onclick="openBrandDetail('${r.brand}')" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${r.brand}</span>
+            </div>
+            <div class="bar-track" style="display:flex;">
+              <div class="bar-fill" style="width:${r.l/r.total*100}%;background:var(--company-lotte);display:flex;align-items:center;justify-content:center;overflow:hidden;" title="롯데 ${r.l}">${segText(r.l, 'L')}</div>
+              <div class="bar-fill" style="width:${r.h/r.total*100}%;background:var(--company-hyundai);display:flex;align-items:center;justify-content:center;overflow:hidden;" title="현대 ${r.h}">${segText(r.h, 'H')}</div>
+              <div class="bar-fill" style="width:${r.sg/r.total*100}%;background:var(--company-shinsegae);display:flex;align-items:center;justify-content:center;overflow:hidden;" title="신세계 ${r.sg}">${segText(r.sg, 'S')}</div>
+            </div>
+            <div class="bar-detail-text" style="width:165px;font-size:10.5px;color:#666;flex-shrink:0;white-space:nowrap;">${tierOf(r.brand)} · <span class="company-롯데">롯 ${r.l}</span> · <span class="company-현대">현 ${r.h}</span> · <span class="company-신세계">신세계 ${r.sg}</span></div>
+            <div class="bar-num">${r.total}</div>
+          </div>`;
+        }).join('');
+      if (rankedRows.length > 10) {
+        rankingHtml += `<div style="text-align:center;margin-top:12px;"><button class="btn btn-secondary" onclick="toggleRankingExpanded()">${rankingExpanded ? '상위 10개만 보기' : `전체 ${rankedRows.length}개 보기`}</button></div>`;
+      }
+      document.getElementById('brandRanking').innerHTML = rankingHtml;
+
+      // ── 패널 2: 점포별 TD·캐주얼 브랜드 리스트 ──
+      const companyPriority = { '롯데':0, '현대':1, '신세계':2 };
+      const brandOrder = new Map(ALL_BRANDS_ORDERED.map((brand, index) => [brand, index]));
+      const storeStats = {};
+      filtered.forEach(r => {
+        const key = r.storeId || DONG_CONFIG.storeId(r.company, r.store);
+        if (!storeStats[key]) storeStats[key] = { company:r.company, store:r.store, brands:new Set() };
+        storeStats[key].brands.add(r.brand);
+      });
+      const rankedStoreRows = Object.values(storeStats).map(row => ({
+        ...row,
+        brands:[...row.brands].sort((a, b) =>
+          (brandOrder.get(a) ?? 999) - (brandOrder.get(b) ?? 999) || a.localeCompare(b, 'ko')),
+      })).sort((a, b) =>
+        b.brands.length - a.brands.length
+        || (companyPriority[a.company] ?? 9) - (companyPriority[b.company] ?? 9)
+        || a.store.localeCompare(b.store, 'ko'));
+      const visibleStoreRows = storeRankingExpanded ? rankedStoreRows : rankedStoreRows.slice(0, 10);
+      let storeRankingHtml = visibleStoreRows.map((row, index) => `
+        <div class="store-brand-row">
+          <span class="store-brand-rank">${index + 1}</span>
+          <div class="store-brand-name"><a href="#" onclick="openStoreDetail('${row.company}','${row.store}');return false;"><span class="${companyClass(row.company)}">${row.company}</span> ${row.store}</a></div>
+          <span class="store-brand-count">${row.brands.length}개</span>
+          <div class="store-brand-chips">${row.brands.map(brand => `<button type="button" class="store-brand-chip" onclick="openBrandDetail('${brand}')"><span class="tier-dot" style="background:${tierColor(brand)};"></span>${brand}</button>`).join('')}</div>
+        </div>`).join('');
+      if (rankedStoreRows.length > 10) {
+        storeRankingHtml += `<div style="text-align:center;margin-top:12px;"><button class="btn btn-secondary" onclick="toggleStoreRankingExpanded()">${storeRankingExpanded ? '상위 10개만 보기' : `전체 ${rankedStoreRows.length}개 점포 보기`}</button></div>`;
+      }
+      document.getElementById('storeBrandRanking').innerHTML = storeRankingHtml
+        || '<div class="empty">현재 조건에 해당하는 점포가 없습니다</div>';
+
+      // ── 패널 3: 갭 분석 ──
+      const gapRows = brandRows.map(r => {
+        const vals = [['롯데', r.l], ['현대', r.h], ['신세계', r.sg]];
+        const maxEntry = vals.reduce((a, b) => b[1] > a[1] ? b : a);
+        const minEntry = vals.reduce((a, b) => b[1] < a[1] ? b : a);
+        return { ...r, gap: maxEntry[1] - minEntry[1], weakest: minEntry[0], strongest: maxEntry[0] };
+      })
+      .filter(r => r.total >= 3 && r.gap >= 3) // 의미 있는 격차만 (전체 3곳 이상 + 격차 3 이상)
+      .sort((a, b) => b.gap - a.gap)
+      .slice(0, 15);
+
+      document.getElementById('gapTable').innerHTML = gapRows.map(r => `
+        <tr>
+          <td style="color:#888;font-size:11px;">${tierOf(r.brand)}</td>
+          <td>${r.brand}</td>
+          <td class="company-롯데">${r.l}</td>
+          <td class="company-현대">${r.h}</td>
+          <td class="company-신세계">${r.sg}</td>
+          <td style="font-weight:700;">${r.gap}</td>
+          <td><span class="badge badge-suspect">${r.weakest} 공백</span></td>
+        </tr>`).join('') || '<tr><td colspan="7" style="text-align:center;color:#999;">뚜렷한 격차가 있는 브랜드가 없습니다</td></tr>';
+
+      // ── 상권별 브랜드 통계 ──
+      const regionBrandStats = {}; // brand -> {region: Set(store)}
+      const allRegions = [...new Set(filtered.map(r => regionOf(r.company, r.store)))];
+      filtered.forEach(r => {
+        const region = regionOf(r.company, r.store);
+        if (!regionBrandStats[r.brand]) regionBrandStats[r.brand] = {};
+        if (!regionBrandStats[r.brand][region]) regionBrandStats[r.brand][region] = new Set();
+        regionBrandStats[r.brand][region].add(`${r.company} ${r.store}`);
+      });
+
+      // ── 패널: 상권별 브랜드 입점 수 랭킹 (브랜드×상권 히트맵) ──
+      // 색상으로 15개 상권을 구분하는 대신, 칸 색 진하기로 "그 상권에 몇 개 지점에 입점했는지"를
+      // 표현하는 히트맵 표. 지도와 같은 순차 팔레트(SEQ_RAMP)를 재사용해 톤을 통일.
+      const regionColumnOrder = [...COARSE_GROUPS['서울·경기권'], ...COARSE_GROUPS['부산·경남권'], '호남·충청상권','광주상권','대구상권','울산상권'];
+      const heatmapRegions = regionColumnOrder.filter(rg => allRegions.includes(rg));
+
+      let maxCell = 1;
+      Object.values(regionBrandStats).forEach(stats => {
+        Object.values(stats).forEach(set => { maxCell = Math.max(maxCell, set.size); });
+      });
+
+      const regionRankedRows = [...brandRows].sort((a,b) =>
+        (b.total - a.total) || a.brand.localeCompare(b.brand, 'ko'));
+      let heatmapHtml = `<table class="matrix-table heatmap-table">
+        <thead><tr><th class="brand-col">순위 · 브랜드</th><th class="total-col">합계</th>` +
+        heatmapRegions.map(rg => {
+          const label = rg.replace('상권', '').split('·').join('<br>');
+          return `<th class="heatmap-region-th" title="${rg}">${label}</th>`;
+        }).join('') +
+        `</tr></thead><tbody>`;
+      regionRankedRows.forEach((r, index) => {
+        const stats = regionBrandStats[r.brand] || {};
+        heatmapHtml += `<tr><td class="brand-col"><span class="heatmap-rank">${index + 1}</span><span class="tier-dot" style="background:${tierColor(r.brand)};"></span><span class="brand-link" onclick="openBrandDetail('${r.brand}')">${r.brand}</span><span class="heatmap-tier">${tierOf(r.brand)}</span></td><td class="total-col">${r.total}</td>`;
+        heatmapHtml += heatmapRegions.map(rg => {
+          const set = stats[rg];
+          const v = set ? set.size : 0;
+          if (v === 0) return `<td class="matrix-cell"><span class="heatmap-zero">·</span></td>`;
+          const bucketIdx = seqBucket(v, maxCell);
+          const bg = SEQ_RAMP[bucketIdx];
+          const textColor = bucketIdx <= 1 ? '#0b0b0b' : '#ffffff';
+          const storeNames = [...set].sort((a,b)=>a.localeCompare(b,'ko')).join(', ');
+          return `<td class="matrix-cell" style="background:${bg};color:${textColor};font-weight:800;font-size:12px;" title="${r.brand} · ${rg} ${v}개점: ${storeNames}">${v}</td>`;
+        }).join('');
+        heatmapHtml += `</tr>`;
+      });
+      heatmapHtml += `</tbody></table>`;
+      document.getElementById('regionRanking').innerHTML = heatmapHtml;
+      refreshHeatmapStickyHeaderContent();
+      document.getElementById('regionRankingLegend').innerHTML = '적음 ' + SEQ_RAMP.map(c =>
+        `<span style="display:inline-block;width:14px;height:14px;background:${c};vertical-align:middle;margin:0 1px;"></span>`
+      ).join('') + ' 많음 (진할수록 해당 상권 내 입점 지점 수가 많음)';
+
+      // ── 상권 갭 분석: 브랜드별로 가장 강한 상권 대비, 아예 없는 상권을 나열 ──
+      const regionGapRows = brandRows
+        .filter(r => r.total >= 3)
+        .map(r => {
+          const stats = regionBrandStats[r.brand] || {};
+          const present = allRegions.filter(rg => stats[rg] && stats[rg].size > 0);
+          const absent = allRegions.filter(rg => !stats[rg] || stats[rg].size === 0);
+          const strongest = present.map(rg => [rg, stats[rg].size]).sort((a,b)=>b[1]-a[1])[0];
+          return { brand: r.brand, total: r.total, strongest, absentCount: absent.length, absent };
+        })
+        .filter(r => r.strongest && r.strongest[1] >= 3 && r.absentCount >= Math.floor(allRegions.length * 0.5))
+        .sort((a,b) => b.absentCount - a.absentCount)
+        .slice(0, 15);
+
+      document.getElementById('regionGapTable').innerHTML = regionGapRows.map(r => `
+        <tr>
+          <td style="color:#888;font-size:11px;">${tierOf(r.brand)}</td>
+          <td>${r.brand}</td>
+          <td>${r.strongest[0]}</td>
+          <td style="font-weight:700;">${r.strongest[1]}</td>
+          <td style="font-size:11.5px;color:#8b2fc9;">${r.absent.join(', ')}</td>
+        </tr>`).join('') || '<tr><td colspan="5" style="text-align:center;color:#999;">뚜렷한 상권 격차가 있는 브랜드가 없습니다</td></tr>';
+
+      renderRegionDetail(filtered, allRegions);
+
+      // ── 나머지 패널: 회사별/상태별/지점별/브랜드별 변동 ──
+      const companies = ['롯데','현대','신세계'];
+      const companyCounts = companies.map(c => filtered.filter(r => r.company === c).length);
+      const maxC = Math.max(...companyCounts, 1);
+      document.getElementById('companyBars').innerHTML = companies.map((c,i) => `
+        <div class="bar-row">
+          <div class="bar-label" style="color:${companyColor(c)};font-weight:700;">${c}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${companyCounts[i]/maxC*100}%;background:${companyColor(c)};"></div></div>
+          <div class="bar-num">${companyCounts[i]}</div>
+        </div>`).join('');
+
+      const statusDefs = [
+        ['new','이번 달 신규 입점',DESIGN_COLORS.status.new], ['removed','이번 달 퇴점',DESIGN_COLORS.status.removed],
+        ['verify','재확인·수집 지연',DESIGN_COLORS.status.review],
+      ];
+      const statusCounts = statusDefs.map(([key]) => filtered.filter(r => statusGroup(r) === key).length);
+      const maxS = Math.max(...statusCounts, 1);
+      document.getElementById('statusBars').innerHTML = statusDefs.map(([key,label,color], i) => `
+        <div class="bar-row">
+          <div class="bar-label">${label}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${statusCounts[i]/maxS*100}%;background:${color};"></div></div>
+          <div class="bar-num">${statusCounts[i]}</div>
+        </div>`).join('');
+    }
+
+    function toggleRankingExpanded() {
+      rankingExpanded = !rankingExpanded;
+      renderOverview();
+      document.getElementById('brandRanking').scrollIntoView({ behavior:'smooth', block:'nearest' });
+    }
+
+    function toggleStoreRankingExpanded() {
+      storeRankingExpanded = !storeRankingExpanded;
+      renderOverview();
+      document.getElementById('storeBrandRanking').scrollIntoView({ behavior:'smooth', block:'nearest' });
+    }
+
+    const openRegions = new Set();
+
+    function toggleRegionDetail(region) {
+      if (openRegions.has(region)) openRegions.delete(region);
+      else openRegions.add(region);
+      const body = document.getElementById('region-body-' + region.replace(/[^a-zA-Z0-9가-힣]/g, ''));
+      if (body) body.classList.toggle('open');
+    }
+
+    function regionCompanyBreakdownHtml(region, filtered) {
+      const rows = filtered.filter(r => regionOf(r.company, r.store) === region);
+      const companies = ['롯데','현대','신세계'];
+      return companies.map(comp => {
+        const compRows = rows.filter(r => r.company === comp);
+        if (compRows.length === 0) return '';
+        const byStore = {};
+        compRows.forEach(r => {
+          if (!byStore[r.store]) byStore[r.store] = [];
+          byStore[r.store].push(r.brand);
+        });
+        const storeLines = Object.entries(byStore).map(([store, brands]) =>
+          `<div class="region-store-line"><b>${store}</b>: ${brands.sort((a,b)=>a.localeCompare(b,'ko')).join(', ')}</div>`
+        ).join('');
+        return `<div class="region-company-block">
+          <div class="cname" style="color:${companyColor(comp)};">${comp}</div>
+          ${storeLines}
+        </div>`;
+      }).join('') || '<div class="empty" style="padding:12px;">데이터 없음</div>';
+    }
+
+    function renderRegionDetail(filtered, allRegions) {
+      const regionsSorted = [...allRegions].sort((a,b) => a.localeCompare(b,'ko'));
+      const container = document.getElementById('regionDetailList');
+      container.innerHTML = regionsSorted.map(region => {
+        const rows = filtered.filter(r => regionOf(r.company, r.store) === region);
+        const uniqueBrands = new Set(rows.map(r => r.brand)).size;
+        const safeId = region.replace(/[^a-zA-Z0-9가-힣]/g, '');
+        const isOpen = openRegions.has(region);
+        const bodyHtml = regionCompanyBreakdownHtml(region, filtered);
+
+        return `
+          <div class="region-item">
+            <div class="region-header" onclick="toggleRegionDetail('${region}')">
+              <span class="name">${region}</span>
+              <span class="meta">고유 브랜드 ${uniqueBrands}개 · 총 ${rows.length}건 ${isOpen ? '▲' : '▼'}</span>
+            </div>
+            <div class="region-body ${isOpen ? 'open' : ''}" id="region-body-${safeId}">${bodyHtml}</div>
+          </div>`;
+      }).join('');
+    }
+
+    function orderedBrands(filtered) {
+      const tierOrderLocal = ['TD','캐주얼','미분류'];
+      const counts = {};
+      filtered.forEach(r => { counts[r.brand] = (counts[r.brand] || 0) + 1; });
+      const byTier = {};
+      [...new Set(filtered.map(r => r.brand))].forEach(b => {
+        (byTier[tierOf(b)] = byTier[tierOf(b)] || []).push(b);
+      });
+      const result = [];
+      tierOrderLocal.forEach(t => {
+        if (!byTier[t]) return;
+        byTier[t].sort((a, b) => (counts[b] || 0) - (counts[a] || 0));
+        result.push(...byTier[t]);
+      });
+      return result;
+    }
+
+    function renderMatrix() {
+      const filtered = currentFiltered();
+      const stores = [...new Set(filtered.map(r => `${r.company}|${r.store}`))].sort((a, b) => {
+        const [ac, as_] = a.split('|'), [bc, bs] = b.split('|');
+        const ar = regionOf(ac, as_), br = regionOf(bc, bs);
+        return ar.localeCompare(br, 'ko') || ac.localeCompare(bc, 'ko') || as_.localeCompare(bs, 'ko');
+      });
+      const brands = orderedBrands(filtered);
+
+      const header = document.getElementById('matrixHeader');
+      header.innerHTML = '<th class="brand-col">브랜드 \\ 지점</th>' +
+        stores.map(s => {
+          const [comp, store] = s.split('|');
+          return `<th style="writing-mode:vertical-rl;white-space:nowrap;padding:6px 4px;cursor:pointer;" onclick="openStoreDetail('${comp}','${store}')" title="${regionOf(comp,store)}">${store}<br><span style="font-size:9px;opacity:.7">${comp}</span></th>`;
+        }).join('');
+
+      const lookup = {};
+      filtered.forEach(r => { lookup[`${r.company}|${r.store}|${r.brand}`] = statusOf(r); });
+
+      const body = document.getElementById('matrixBody');
+      body.innerHTML = brands.map(b => {
+        const cells = stores.map(s => {
+          const status = lookup[`${s}|${b}`];
+          let dot = '';
+          if (status === 'new') dot = '<span class="dot dot-new" title="신규 입점 의심"></span>';
+          else if (status === 'removed') dot = '<span class="dot dot-removed" title="이번 달 퇴점"></span>';
+          else if (status) dot = '<span class="dot dot-yes"></span>';
+          return `<td class="matrix-cell">${dot}</td>`;
+        }).join('');
+        return `<tr><td class="brand-col"><span class="tier-dot" style="background:${tierColor(b)};"></span><span class="brand-link" onclick="openBrandDetail('${b}')">${b}</span></td>${cells}</tr>`;
+      }).join('');
+      requestAnimationFrame(applyMatrixFit);
+    }
+
+    function applyMatrixFit() {
+      const wrap = document.getElementById('matrixWrap');
+      const table = document.getElementById('matrixTable');
+      const toggle = document.getElementById('matrixFitToggle');
+      const label = document.getElementById('matrixZoomLabel');
+      if (!wrap || !table || !toggle || !label) return;
+
+      table.style.zoom = '1';
+      const naturalWidth = table.scrollWidth;
+      const scale = matrixFitAll && naturalWidth
+        ? Math.min(1, Math.max(0.28, (wrap.clientWidth - 2) / naturalWidth))
+        : 1;
+      table.style.zoom = String(scale);
+      toggle.classList.toggle('active', matrixFitAll);
+      toggle.setAttribute('aria-pressed', matrixFitAll ? 'true' : 'false');
+      toggle.textContent = matrixFitAll ? '↔ 기본 크기로 보기' : '↔ 전체 점포 맞춤';
+      label.textContent = `${Math.round(scale * 100)}%`;
+      if (matrixFitAll) wrap.scrollLeft = 0;
+    }
+
+    function toggleMatrixFit() {
+      matrixFitAll = !matrixFitAll;
+      applyMatrixFit();
+    }
+
+    window.addEventListener('resize', () => {
+      if (currentTab === 'table' && tableSub === 'matrix') applyMatrixFit();
+    }, { passive:true });
+
+    function downloadExcel(rows, filename) {
+      const escapeHtml = s => String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const table = '<table>' + rows.map(row =>
+        '<tr>' + row.map(cell => `<td>${escapeHtml(cell)}</td>`).join('') + '</tr>'
+      ).join('') + '</table>';
+      const html = `<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta charset="UTF-8">` +
+        `<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet>` +
+        `<x:Name>Sheet1</x:Name><x:WorksheetOptions><x:DisplayGridlines/></x:WorksheetOptions>` +
+        `</x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]-->` +
+        `</head><body>${table}</body></html>`;
+      const blob = new Blob(['\uFEFF' + html], { type: 'application/vnd.ms-excel;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function exportTableExcel() {
+      const filtered = currentFiltered();
+      const rows = [['회사','지점','상권','브랜드','매출','상태']];
+      filtered.forEach(r => rows.push([r.company, r.store, regionOf(r.company,r.store), r.brand, r.sales||'', statusBadgeText(statusOf(r))]));
+      downloadExcel(rows, '동업계_표_' + new Date().toISOString().slice(0,10) + '.xls');
+    }
+
+    function exportMatrixExcel() {
+      const filtered = currentFiltered();
+      const stores = [...new Set(filtered.map(r => `${r.company}|${r.store}`))].sort((a, b) => {
+        const [ac, as_] = a.split('|'), [bc, bs] = b.split('|');
+        const ar = regionOf(ac, as_), br = regionOf(bc, bs);
+        return ar.localeCompare(br, 'ko') || ac.localeCompare(bc, 'ko') || as_.localeCompare(bs, 'ko');
+      });
+      const brands = orderedBrands(filtered);
+      const lookup = {};
+      filtered.forEach(r => { lookup[`${r.company}|${r.store}|${r.brand}`] = statusOf(r); });
+      const rows = [['브랜드', ...stores.map(s => s.split('|')[1] + '(' + s.split('|')[0] + ')')]];
+      brands.forEach(b => {
+        rows.push([b, ...stores.map(s => {
+          const st = lookup[`${s}|${b}`];
+          return st ? statusBadgeText(st) : '';
+        })]);
+      });
+      downloadExcel(rows, '동업계_매트릭스_' + new Date().toISOString().slice(0,10) + '.xls');
+    }
+
+    function statusBadgeText(status) {
+      return { new:'이번달신규입점', removed:'이번달퇴점', newPending:'신규재확인', exitPending:'퇴점재확인', stale:'수집지연', none:'확인됨' }[status];
+    }
+
+    function openBrandDetail(brand) {
+      const rows = allData.filter(r => r.brand === brand);
+      const activeRows = rows.filter(r => !['removed','exitPending'].includes(statusOf(r)));
+      const isFav = favorites.has(brand);
+      document.getElementById('modalTitle').innerHTML =
+        `<span class="tier-dot" style="background:${tierColor(brand)};"></span>${brand} ` +
+        `<span class="star-btn ${isFav?'active':''}" onclick="toggleFavorite('${brand}', event); openBrandDetail('${brand}');" style="font-size:14px;">${isFav?'★':'☆'}</span>`;
+      document.getElementById('modalSubtitle').innerHTML =
+        `티어: ${tierOf(brand)} · 현재 입점 지점 ${activeRows.length}개`;
+
+      const byCompany = {};
+      rows.forEach(r => {
+        if (!byCompany[r.company]) byCompany[r.company] = [];
+        byCompany[r.company].push(r);
+      });
+      let html = '';
+      ['롯데','현대','신세계'].forEach(comp => {
+        if (!byCompany[comp]) return;
+        html += `<div style="font-size:11px;font-weight:700;color:${companyColor(comp)};margin:8px 0 4px;">${comp} (${byCompany[comp].length})</div>`;
+        html += byCompany[comp].map(r => {
+          const status = statusOf(r);
+          return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;flex-wrap:wrap;">
+            <span><a href="#" onclick="closeStoreDetail();openStoreDetail('${r.company}','${r.store}');return false;" style="color:inherit;text-decoration:underline;">${r.store}</a> <span style="color:#888;font-size:10.5px;">(${regionOf(r.company,r.store)})</span> ${statusBadge(status)}</span>
+            ${floorButtonHtml(r)}</div>`;
+        }).join('');
+      });
+      document.getElementById('modalBody').innerHTML = html || '<div class="empty">입점 지점이 없습니다</div>';
+      document.getElementById('storeModal').style.display = 'block';
+    }
+
+    function openStoreDetail(company, store) {
+      const rows = allData.filter(r => r.company === company && r.store === store
+        && r.brand !== '(확인된 브랜드 없음)' && r.brand !== '(오류)');
+      const activeRows = rows.filter(r => !['removed','exitPending'].includes(statusOf(r)));
+      document.getElementById('modalTitle').textContent = `${company} ${store}`;
+
+      const url = floorGuideUrl(company, store);
+      const linkHtml = url
+        ? `<a href="${url}" target="_blank" rel="noopener" style="display:inline-block;margin-top:2px;font-size:12px;color:#004990;">🔗 실제 층별 안내(도면) 새 탭에서 보기 →</a>`
+        : `<span style="font-size:11.5px;color:#999;">이 지점의 층별 안내 링크를 만들 수 없습니다 (지점 코드 없음)</span>`;
+
+      document.getElementById('modalSubtitle').innerHTML =
+        `상권: ${regionOf(company, store)} · 현재 입점 브랜드 ${activeRows.length}개<br>${linkHtml}`;
+
+      const byTier = {};
+      rows.forEach(r => {
+        const t = tierOf(r.brand);
+        if (!byTier[t]) byTier[t] = [];
+        byTier[t].push(r);
+      });
+      const tierOrderLocal = ['TD','캐주얼','미분류'];
+      let html = '';
+      tierOrderLocal.forEach(t => {
+        if (!byTier[t]) return;
+        html += `<div style="font-size:11px;font-weight:700;color:#888;margin:8px 0 4px;">${t}</div>`;
+        html += byTier[t].map(r => {
+          const status = statusOf(r);
+          return `<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;">
+            <span>${r.brand}</span>${statusBadge(status)}</div>`;
+        }).join('');
+      });
+      document.getElementById('modalBody').innerHTML = html || '<div class="empty">확인된 브랜드가 없습니다</div>';
+      document.getElementById('storeModal').style.display = 'block';
+    }
+
+    function closeStoreDetail() {
+      document.getElementById('storeModal').style.display = 'none';
+    }
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        closeStoreDetail();
+      }
+    });
+
+    function verifyReason(r) {
+      const s = statusOf(r);
+      if (s === 'stale') return '외부 사이트 응답이 비정상이라 직전 정상 데이터를 유지했습니다. 이번 결과는 입·퇴점 판정에 사용하지 않습니다.';
+      if (s === 'newPending') return '이번 달 기준 데이터에는 없고 이번 수집에서 처음 발견됐습니다. 다음 정상 수집에서도 확인되면 이번 달 신규 입점으로 확정됩니다.';
+      if (s === 'exitPending') return '이번 달 기준 데이터에는 있었지만 이번 수집에서 처음 누락됐습니다. 다음 정상 수집에서도 없으면 이번 달 퇴점으로 확정됩니다.';
+      return `직전 월 마지막 정상 데이터(${comparisonAsOf || '기준 스냅샷'})와 비교해 재확인이 필요한 항목입니다.`;
+    }
+
+    let currentSummaryType = null;
+
+    function decisionButtonsHtml(r) {
+      const key = decisionKey(r);
+      const esc = s => s.replace(/'/g, "\\'");
+      return `<div style="margin-top:4px;">
+        <button class="btn btn-success btn-sm" style="margin-right:5px;"
+          onclick="decideItem('${esc(r.company)}','${esc(r.store)}','${esc(r.brand)}','confirm')">✅ 정상으로 이동</button>
+        <button class="btn btn-danger btn-sm"
+          onclick="decideItem('${esc(r.company)}','${esc(r.store)}','${esc(r.brand)}','reject')">🗑 삭제 확정</button>
+      </div>`;
+    }
+
+    function decideItem(company, store, brand, decision) {
+      const key = `${DONG_CONFIG.storeId(company, store)}|${brand}`;
+      baselineOverrides[key] = decision;
+      saveBaselineOverrides();
+      render();
+      if (currentSummaryType) openSummaryDetail(currentSummaryType);
+    }
+
+    function undoDecision(company, store, brand) {
+      const key = `${DONG_CONFIG.storeId(company, store)}|${brand}`;
+      delete baselineOverrides[key];
+      saveBaselineOverrides();
+      render();
+      openDecisionLog();
+    }
+
+    function openDecisionLog() {
+      currentSummaryType = null;
+      const entries = Object.entries(baselineOverrides);
+      document.getElementById('modalTitle').textContent = '처리 내역';
+      document.getElementById('modalSubtitle').innerHTML =
+        `이 브라우저에서 "정상으로 이동/삭제 확정"으로 처리한 항목 — 총 ${entries.length}건. ` +
+        `전체 기기에 영구 반영하려면 아래 파일을 받아 저장소에 커밋해주세요.<br>` +
+        `<button class="btn btn-primary" style="margin-top:6px;" onclick="downloadReviewDecisions()">📥 review-decisions.json 다운로드</button>`;
+      document.getElementById('modalBody').innerHTML = entries.length ? entries.map(([key, decision]) => {
+        const row = allData.find(r => decisionKey(r) === key) || committedReviewDecisions.find(r => (r.key || decisionKey(r)) === key);
+        if (!row) return '';
+        const { company, store, brand } = row;
+        const label = decision === 'confirm' ? '✅ 정상 처리' : '🗑 삭제 확정';
+        return `<div style="display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;">
+          <span><span class="${companyClass(company)}">${company}</span> ${store} · ${brand} <span style="color:#888;font-size:11px;">${label}</span></span>
+          <button class="btn btn-secondary btn-sm" onclick="undoDecision('${company}','${store}','${brand}')">되돌리기</button>
+        </div>`;
+      }).join('') : '<div class="empty">처리한 항목이 없습니다.</div>';
+      document.getElementById('storeModal').style.display = 'block';
+    }
+
+    function downloadReviewDecisions() {
+      fetch('review-decisions.json?_=' + Date.now())
+        .then(res => res.json())
+        .then(existing => {
+          const decisions = new Map((existing.decisions || []).map(item => [item.key || decisionKey(item), item]));
+          Object.entries(baselineOverrides).forEach(([key, decision]) => {
+            const row = allData.find(r => decisionKey(r) === key);
+            if (!row) return;
+            decisions.set(key, {
+              key, company: row.company, store: row.store, storeId: row.storeId || DONG_CONFIG.storeId(row.company, row.store),
+              brand: row.brand, decision, reviewedAt: new Date().toISOString().slice(0, 10),
+            });
+          });
+          const payload = { updatedAt: new Date().toISOString(), decisions: [...decisions.values()].sort((a,b) => a.key.localeCompare(b.key)) };
+          const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], { type: 'application/json;charset=utf-8;' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url; a.download = 'review-decisions.json';
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        });
+    }
+
+    function openSummaryDetail(type) {
+      currentSummaryType = type;
+      let title = '', subtitle = '', bodyHtml = '';
+
+      if (type === 'brands') {
+        const brands = [...new Set(allData.map(r => r.brand))]
+          .filter(b => b !== '(확인된 브랜드 없음)' && b !== '(오류)')
+          .sort((a,b) => a.localeCompare(b,'ko'));
+        title = '고유 브랜드 목록';
+        subtitle = `총 ${brands.length}개 브랜드`;
+        const byTier = {};
+        brands.forEach(b => { (byTier[tierOf(b)] = byTier[tierOf(b)] || []).push(b); });
+        const tierOrderLocal = ['TD','캐주얼','미분류'];
+        tierOrderLocal.forEach(t => {
+          if (!byTier[t]) return;
+          bodyHtml += `<div style="font-size:11px;font-weight:700;color:#888;margin:8px 0 4px;">${t}</div>`;
+          bodyHtml += byTier[t].map(b => {
+            const cnt = allData.filter(r => r.brand === b).length;
+            return `<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;">
+              <span class="brand-link" onclick="closeStoreDetail();openBrandDetail('${b}')"><span class="tier-dot" style="background:${tierColor(b)};"></span>${b}</span>
+              <span style="color:#888;">${cnt}개 지점</span></div>`;
+          }).join('');
+        });
+      } else if (type === 'new' || type === 'removed') {
+        const rows = allData.filter(r => statusOf(r) === type);
+        title = type === 'new' ? '이번 달 신규 입점' : '이번 달 퇴점';
+        subtitle = (type === 'new'
+          ? `${monthStartSnapshot || '월 시작 기준'}에는 없었고 정상 수집에서 2회 연속 발견된 조합 — 총 ${rows.length}건`
+          : `${monthStartSnapshot || '월 시작 기준'}에는 있었고 정상 수집에서 2회 연속 확인되지 않은 조합 — 총 ${rows.length}건`) +
+          ` · <a href="#" onclick="openDecisionLog();return false;" style="color:#004990;">처리 내역 보기</a>`;
+        bodyHtml = rows.length ? rows.map(r => {
+          const url = floorGuideUrl(r.company, r.store);
+          return `<div style="padding:6px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;">
+            <div><span class="${companyClass(r.company)}">${r.company}</span> ${r.store} · <b>${r.brand}</b></div>
+            ${url ? `<a href="${url}" target="_blank" rel="noopener" style="font-size:11px;color:#004990;">🔗 도면에서 확인 →</a>` : ''}
+            ${decisionButtonsHtml(r)}
+          </div>`;
+        }).join('') : `<div class="empty">현재 ${type === 'new' ? '이번 달 신규 입점' : '이번 달 퇴점'}으로 확정된 항목이 없습니다.</div>`;
+      } else if (type === 'verify') {
+        const rows = allData.filter(r => statusGroup(r) === 'verify');
+        title = '재확인·수집 지연';
+        subtitle = `첫 변화 감지 또는 외부 페이지 응답 이상으로 재확인이 필요한 조합 — 총 ${rows.length}건` +
+          ` · <a href="#" onclick="openDecisionLog();return false;" style="color:#004990;">처리 내역 보기</a>`;
+        bodyHtml = rows.length ? rows.map(r => {
+          const url = floorGuideUrl(r.company, r.store);
+          return `<div style="padding:6px 0;border-bottom:1px solid #f2f2f2;font-size:12.5px;">
+            <div><span class="${companyClass(r.company)}">${r.company}</span> ${r.store} · <b>${r.brand}</b> ${statusBadge(statusOf(r))}</div>
+            <div style="color:#888;font-size:11px;margin-top:2px;">${verifyReason(r)}</div>
+            ${url ? `<a href="${url}" target="_blank" rel="noopener" style="font-size:11px;color:#004990;">🔗 실제 층별 안내에서 확인 →</a>` : ''}
+            ${decisionButtonsHtml(r)}
+          </div>`;
+        }).join('') : '<div class="empty">확인이 필요한 브랜드가 없습니다.</div>';
+      }
+
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalSubtitle').innerHTML = subtitle;
+      document.getElementById('modalBody').innerHTML = bodyHtml;
+      document.getElementById('storeModal').style.display = 'block';
+    }
+
+    function populateFilters() {
+      const companySel = document.getElementById('companyFilter');
+      const storeSel = document.getElementById('storeFilter');
+      const regionSel = document.getElementById('regionFilter');
+      const companyVal = companySel.value;
+      const prevStoreVal = storeSel.value;
+      const prevRegionVal = regionSel.value;
+
+      const companies = [...new Set(allData.map(r => r.company))];
+      const relevantRows = companyVal ? allData.filter(r => r.company === companyVal) : allData;
+      const stores = [...new Set(relevantRows.map(r => r.store))];
+      const regions = [...new Set(relevantRows.map(r => regionOf(r.company, r.store)))].sort((a,b)=>a.localeCompare(b,'ko'));
+
+      companySel.innerHTML = '<option value="">전체 회사</option>' +
+        companies.map(c => `<option value="${c}">${c}</option>`).join('');
+      companySel.value = companyVal;
+
+      storeSel.innerHTML = '<option value="">전체 지점</option>' +
+        stores.map(s => `<option value="${s}">${s}</option>`).join('');
+      if (stores.includes(prevStoreVal)) storeSel.value = prevStoreVal;
+
+      regionSel.innerHTML = '<option value="">전체 상권</option>' +
+        regions.map(r => `<option value="${r}">${r}</option>`).join('');
+      if (regions.includes(prevRegionVal)) regionSel.value = prevRegionVal;
+    }
+
+    document.getElementById('regionFilter').addEventListener('change', render);
+
+    document.getElementById('companyFilter').addEventListener('change', () => { populateFilters(); render(); });
+    document.getElementById('storeFilter').addEventListener('change', render);
+
+    function showGlobalError(source, err) {
+      const el = document.getElementById('globalError');
+      const msg = (err && err.message) ? err.message : String(err);
+      el.style.display = 'block';
+      const line = document.createElement('div');
+      line.textContent = `⚠ ${source} 호출 실패: ${msg}`;
+      el.appendChild(line);
+      console.error(source, err);
+    }
+
+    function loadData(url, sourceLabel) {
+      fetch(url + '?_=' + Date.now())
+        .then(res => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(payload => {
+          allData = (payload.data || []).map(r => {
+            const store = DONG_CONFIG.normalizeStoreName(r.company, r.store);
+            return { ...r, store, storeId: r.storeId || DONG_CONFIG.storeId(r.company, store) };
+          });
+          comparisonAsOf = payload.comparisonAsOf || payload.monthStartSnapshot || '';
+          currentMonthKey = payload.monthKey || (payload.lastUpdated || '').slice(0, 7);
+          monthStartSnapshot = payload.monthStartSnapshot || '';
+          crawlDiagnostics = payload.diagnostics || [];
+          populateFilters();
+          render();
+          if (allData.length === 0) {
+            showGlobalError(sourceLabel, '데이터가 0건입니다. GitHub Actions의 "브랜드 입점 크롤링 (매일)"이 최소 한 번 실행됐는지 확인해주세요.');
+          }
+
+          const el = document.getElementById('lastUpdated');
+          if (!payload.lastUpdated) {
+            el.innerHTML = '<span class="dot" style="background:#999;"></span> 최종 업데이트 기록 없음';
+          } else {
+            const d = new Date(payload.lastUpdated);
+            const formatted = d.toLocaleString('ko-KR', { year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' });
+            const issueCount = crawlDiagnostics.filter(item => item.status && item.status !== 'ok').length;
+            el.title = ((payload.health || {}).issues || []).join('\n');
+            el.innerHTML = `<span class="dot"${issueCount ? ' style="background:#f59e0b;"' : ''}></span> 최종 업데이트: ${formatted}` +
+              (issueCount ? ` · 수집 지연 ${issueCount}개 지점 (직전 정상값 유지)` : ' · 수집 정상');
+          }
+        })
+        .catch(err => {
+          document.getElementById('emptyMsg').style.display = 'block';
+          document.getElementById('emptyMsg').textContent = '데이터 로딩 오류: ' + err.message;
+          document.getElementById('lastUpdated').innerHTML = '<span class="dot" style="background:#999;"></span> 최종 업데이트 시각 확인 불가';
+          showGlobalError(sourceLabel, err);
+        });
+    }
+
+    function loadMonth(snapshot) {
+      if (!snapshot) { loadData('data.json', 'data.json'); return; }
+      loadData('history/' + snapshot + '.json', 'history/' + snapshot + '.json');
+    }
+
+    // history/index.json엔 예전 월별 스냅샷(YYYY-MM)과 새 일별 스냅샷(YYYY-MM-DD)이
+    // 섞여 있을 수 있음. 일별 스냅샷이 계속 쌓이면 드롭다운 한 줄로는 고르기 힘들어져서
+    // 월별로 묶어(optgroup) 보여줌.
+    function populateMonthFilter() {
+      fetch('history/index.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(snapshots => {
+          const sel = document.getElementById('monthFilter');
+          const sorted = [...snapshots].sort().reverse();
+          const byMonth = {};
+          sorted.forEach(s => {
+            const monthKey = s.slice(0, 7);
+            if (!byMonth[monthKey]) byMonth[monthKey] = [];
+            byMonth[monthKey].push(s);
+          });
+          Object.keys(byMonth).sort().reverse().forEach(monthKey => {
+            const entries = byMonth[monthKey];
+            // 그 달에 일별 스냅샷이 하나뿐이고 키가 월 자체(예전 형식)면 그룹 없이 바로 표시
+            if (entries.length === 1 && entries[0] === monthKey) {
+              sel.innerHTML += `<option value="${monthKey}">${monthKey}</option>`;
+              return;
+            }
+            const options = entries.map(s => `<option value="${s}">${s}</option>`).join('');
+            sel.innerHTML += `<optgroup label="${monthKey}">${options}</optgroup>`;
+          });
+        })
+        .catch(() => { /* history/index.json이 아직 없으면 "최신"만 보여줌 (신규 저장소 첫 실행 전 정상 상태) */ });
+    }
+
+    let newsData = {};
+    let newsIndustry = [];
+    let newsLastUpdated = '';
+    let newsWindowDays = 14;
+
+    function loadMonthlyArchive() {
+      fetch('monthly-archive.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => {
+          monthlyArchive = payload.months || [];
+          if (currentTab === 'overview') {
+            renderMonthlyChanges();
+            renderMonthlyArchive();
+          }
+        })
+        .catch(() => { monthlyArchive = []; });
+    }
+
+    function loadReviewDecisions() {
+      fetch('review-decisions.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => { committedReviewDecisions = payload.decisions || []; })
+        .catch(() => { committedReviewDecisions = []; });
+    }
+
+    function recentNewsOnly(items, now = Date.now(), windowDays = newsWindowDays) {
+      const cutoff = now - windowDays * 86400000;
+      return (items || []).filter(article => {
+        const published = Date.parse(article.pubDate);
+        return Number.isFinite(published) && published >= cutoff && published <= now;
+      });
+    }
+
+    function loadNews() {
+      fetch('news.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => {
+          newsData = Object.fromEntries(Object.entries(payload.data || {}).map(([brand, items]) => [brand, recentNewsOnly(items)]));
+          newsIndustry = recentNewsOnly(payload.industry);
+          newsLastUpdated = payload.lastUpdated || '';
+          newsWindowDays = 14;
+          if (currentTab === 'news') renderNews();
+          if (currentTab === 'overview') renderOverview();
+        })
+        .catch(() => { /* news.json이 아직 없으면 (첫 자동 실행 전) 빈 상태로 보여줌 */ });
+    }
+
+    // 신세계는 공식 이미지, 롯데·현대는 공식 다비오 벡터 데이터를 변환한 SVG를 보여준다.
+    let floorImages = {};
+    let floorBrandIndex = {};
+    let floorHistory = [];
+    function loadFloorImages() {
+      fetch('floor-images.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => {
+          floorImages = payload.data || {};
+          if (currentTab === 'floor') renderFloorView();
+        })
+        .catch(() => { /* floor-images.json이 아직 없으면 (첫 자동 실행 전) 링크만 보여줌 */ });
+    }
+    function loadFloorIndex() {
+      fetch('brand-floor-index.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => { floorBrandIndex = payload.data || {}; })
+        .catch(() => { floorBrandIndex = {}; });
+    }
+    function loadFloorHistory() {
+      fetch('floor-history.json?_=' + Date.now())
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(payload => {
+          floorHistory = payload.events || [];
+          renderFloorHistory();
+        })
+        .catch(() => { floorHistory = []; renderFloorHistory(); });
+    }
+    function renderFloorHistory() {
+      const summary = document.getElementById('floorHistorySummary');
+      const list = document.getElementById('floorHistoryList');
+      if (!summary || !list) return;
+      summary.textContent = floorHistory.length ? `최근 도면 변경 이력 · ${floorHistory.length}건` : '최근 도면 변경 이력 · 변경 없음';
+      if (!floorHistory.length) {
+        list.innerHTML = '<div class="empty" style="padding:12px;">최초 수집 상태가 기준으로 저장됐으며 이후 변경부터 기록됩니다.</div>';
+        return;
+      }
+      list.innerHTML = floorHistory.slice(0, 30).map(event => {
+        const movement = event.type === '층 이동' ? ` · ${(event.before || []).join(', ')} → ${(event.after || []).join(', ')}` : '';
+        const brand = event.brand ? ` · <b>${event.brand}</b>` : '';
+        const date = new Date(event.detectedAt).toLocaleDateString('ko-KR');
+        return `<div class="floor-history-row"><span class="badge badge-${event.type.includes('삭제') ? 'removed' : event.type.includes('추가') ? 'new' : 'warn'}">${event.type}</span><span class="${companyClass(event.company)}">${event.company}</span> ${event.store} · ${event.floor || ''}${brand}${movement}<span style="float:right;color:#999;">${date}</span></div>`;
+      }).join('');
+    }
+    function toggleFloorImages(key) {
+      const el = document.getElementById('floorImgs-' + key);
+      if (el) el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    }
+
+    // 신세계 이미지 서버는 CORS를 안 열어놔서 fetch로 바로 못 받아오는 경우가 있음.
+    // 그럴 땐 새 탭으로 열어서 길게 누르기(모바일)/우클릭(PC)으로 저장할 수 있게 함.
+    async function downloadFloorImage(url, filename) {
+      try {
+        const res = await fetch(url, { mode: 'cors' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(blobUrl);
+      } catch (e) {
+        window.open(url, '_blank');
+      }
+    }
+
+    function timeAgo(pubDate) {
+      if (!pubDate) return '';
+      const days = Math.floor((Date.now() - new Date(pubDate).getTime()) / 86400000);
+      if (days <= 0) return '오늘';
+      if (days === 1) return '1일 전';
+      if (days < 30) return days + '일 전';
+      return Math.floor(days / 30) + '개월 전';
+    }
+
+    const SENTIMENT_META = {
+      positive: { label: '긍정', emoji: '😊', color: '#1a9d4c', bg: '#eaf7ee' },
+      negative: { label: '부정', emoji: '😟', color: '#d9363e', bg: '#fdecec' },
+      neutral: { label: '중립', emoji: '😐', color: '#888', bg: '#f0f0f2' },
+    };
+    function sentimentBadgeHtml(sentiment) {
+      const m = SENTIMENT_META[sentiment] || SENTIMENT_META.neutral;
+      return `<span style="display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:9px;background:${m.bg};color:${m.color};margin-right:5px;white-space:nowrap;">${m.emoji} ${m.label}</span>`;
+    }
+    function sentimentArticleListHtml(items, escapeHtml) {
+      const safeUrl = value => {
+        try {
+          const url = new URL(value, location.href);
+          return (url.protocol === 'http:' || url.protocol === 'https:') ? escapeHtml(url.href) : '#';
+        } catch (e) { return '#'; }
+      };
+      return items.map(a => `
+        <li>
+          ${(a.events || []).map(event => `<span style="display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:9px;background:#e8f1fb;color:#225b91;margin-right:4px;">${escapeHtml(event)}</span>`).join('')}
+          <a href="${safeUrl(a.link)}" target="_blank" rel="noopener">${escapeHtml(a.title)}</a>
+          <div class="news-meta">${escapeHtml(a.source || '')} · ${timeAgo(a.pubDate)}</div>
+        </li>`).join('');
+    }
+    function sentimentSummaryHtml(items) {
+      const counts = { positive: 0, negative: 0, neutral: 0 };
+      items.forEach(a => { counts[a.sentiment] = (counts[a.sentiment] || 0) + 1; });
+      const total = items.length || 1;
+      const bar = ['positive', 'negative', 'neutral'].map(k => {
+        const pct = counts[k] / total * 100;
+        return pct > 0 ? `<span style="display:inline-block;height:100%;width:${pct}%;background:${SENTIMENT_META[k].color};"></span>` : '';
+      }).join('');
+      return `
+        <div style="display:flex;height:6px;border-radius:3px;overflow:hidden;background:#eee;margin:4px 0 8px;">${bar}</div>
+        <div style="font-size:10.5px;color:#888;margin-bottom:8px;">😊 긍정 ${counts.positive} · 😟 부정 ${counts.negative} · 😐 중립 ${counts.neutral}</div>`;
+    }
+    function eventSummaryHtml(items) {
+      const counts = {};
+      items.flatMap(a => a.events || []).forEach(event => { counts[event] = (counts[event] || 0) + 1; });
+      const top = Object.entries(counts).sort((a,b) => b[1] - a[1]).slice(0, 4);
+      return top.length
+        ? `<div style="font-size:10.5px;color:#666;margin:4px 0 8px;">${top.map(([event,count]) => `${event} ${count}`).join(' · ')}</div>`
+        : '<div style="font-size:10.5px;color:#999;margin:4px 0 8px;">분류된 사업 이벤트 없음</div>';
+    }
+
+    function renderNews() {
+      newsData = Object.fromEntries(Object.entries(newsData).map(([brand, items]) => [brand, recentNewsOnly(items)]));
+      newsIndustry = recentNewsOnly(newsIndustry);
+      const escapeHtml = s => String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+      const updatedEl = document.getElementById('newsUpdated');
+      const newsCoverage = ALL_BRANDS_ORDERED.filter(brand => (newsData[brand] || []).length > 0).length;
+      updatedEl.textContent = newsLastUpdated
+        ? '최종 수집: ' + new Date(newsLastUpdated).toLocaleString('ko-KR', { year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' }) + ` · 최근 ${newsWindowDays}일 · 기사 있는 브랜드 ${newsCoverage}/${ALL_BRANDS_ORDERED.length}`
+        : '뉴스 데이터 없음 (GitHub Actions "브랜드 뉴스 크롤링" 워크플로우가 아직 실행되지 않았을 수 있습니다)';
+
+      const keyword = (document.getElementById('newsSearchInput').value || '').trim().toUpperCase();
+      const matchedBrands = ALL_BRANDS_ORDERED.filter(b => !keyword || b.toUpperCase().includes(keyword));
+      const brands = matchedBrands.filter(b => keyword || (newsData[b] || []).length > 0);
+      const emptyBrands = matchedBrands.filter(b => (newsData[b] || []).length === 0);
+      const container = document.getElementById('newsList');
+
+      const industryCard = (!keyword && newsIndustry.length > 0)
+        ? `<div class="news-card news-card-industry">
+            <h4><span>🏬 남성 TD·캐주얼 업계 전체</span></h4>
+            ${eventSummaryHtml(newsIndustry)}
+            <ul>${sentimentArticleListHtml(newsIndustry, escapeHtml)}</ul>
+          </div>`
+        : '';
+
+      if (brands.length === 0 && !industryCard && !emptyBrands.length) {
+        container.innerHTML = '<div class="empty" style="grid-column:1/-1;">검색한 브랜드가 없습니다.</div>';
+        return;
+      }
+
+      const brandCards = brands.map(b => {
+        const items = newsData[b] || [];
+        return `
+          <div class="news-card">
+            <h4><span>${escapeHtml(b)}</span><span class="tier-label">${escapeHtml(tierOf(b))}</span></h4>
+            ${items.length ? `${eventSummaryHtml(items)}<ul>${sentimentArticleListHtml(items, escapeHtml)}</ul>` : `<div class="news-empty">최근 ${newsWindowDays}일 내 관련 기사 없음</div>`}
+          </div>`;
+      }).join('');
+
+      const coverageCard = !keyword && emptyBrands.length
+        ? `<div class="news-card news-card-coverage"><b>최근 ${newsWindowDays}일 내 관련 기사가 없는 브랜드 ${emptyBrands.length}개</b><br>${emptyBrands.map(escapeHtml).join(' · ')}</div>`
+        : '';
+      container.innerHTML = industryCard + brandCards + coverageCard;
+    }
+
+    loadData('data.json', 'data.json');
+    populateMonthFilter();
+    loadReviewDecisions();
+    loadMonthlyArchive();
+    loadNews();
+    loadFloorImages();
+    loadFloorIndex();
+    loadFloorHistory();
+    if (location.hash === '#market') switchTab('market');
+  </script>
+</body>
+</html>

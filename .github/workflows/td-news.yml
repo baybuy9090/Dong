@@ -1,0 +1,48 @@
+name: TD·캐주얼 브랜드 뉴스 크롤링
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-data-writes
+  cancel-in-progress: false
+
+jobs:
+  crawl-td-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Node.js 설정
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 회귀 테스트
+        run: node --test td/tests/
+
+      - name: 뉴스 데이터 수집
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: node td/news-crawler.js
+
+      - name: 결과 커밋 및 푸시
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add td/news.json
+          git diff --staged --quiet || git commit -m "TD·캐주얼 브랜드 뉴스 자동 업데이트 $(date +'%Y-%m-%d')"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push 실패, 원격 변경사항 반영 후 재시도 ($i)"
+            git pull --rebase origin main
+            sleep 5
+          done
+          git push
