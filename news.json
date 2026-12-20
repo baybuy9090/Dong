@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-19T01:56:41.372Z",
+  "lastUpdated": "2026-12-20T01:44:14.589Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 15
+    "withNews": 18
   },
   "diagnostics": [
     {
@@ -12,7 +12,7 @@
         "타임옴므",
         "타임옴므 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 12,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -283,7 +283,7 @@
         "클럽모나코",
         "클럽모나코 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -552,11 +552,31 @@
     }
   ],
   "data": {
-    "타임옴므": [],
+    "타임옴므": [
+      {
+        "title": "2026 패션비즈 베스트 브랜드 - 여성복 국내 컨템 1위 '타임'",
+        "link": "https://www.fashionbiz.co.kr/article/231805",
+        "source": "fashionbiz.co.kr",
+        "pubDate": "2026-12-13T23:00:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "협업·신제품"
+        ]
+      }
+    ],
     "띠어리맨": [],
     "솔리드옴므": [],
     "시스템옴므": [],
     "우영미": [
+      {
+        "title": "\"안전하고 따뜻한 겨울나기\"…충북도, 취약계층 보호대책 추진",
+        "link": "https://www.nocutnews.co.kr/news/6624404?utm_source=naver&utm_medium=article&utm_campaign=20261219164215",
+        "source": "nocutnews.co.kr",
+        "pubDate": "2026-12-19T07:43:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "[우영미] 백로고 후드 티셔츠 블랙 W263TS37 741B",
         "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xMGFzcGhKTjlUNDVjbzdINDh3SzdtV0JRU2pEVWM1N3VCNjBudDhjWlJTX0lDWmFDXzZwUlNYdk9ZamJnWWNZ?oc=5",
@@ -620,14 +640,6 @@
         ]
       },
       {
-        "title": "방한객 2000만 시대, 패션 매장이 여행 편의를 챙기는 이유",
-        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105960",
-        "source": "dailypop.kr",
-        "pubDate": "2026-12-18T04:36:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
         "title": "삼성패션연구소, 내년 국내 패션시장 2.2% 성장 전망",
         "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142836",
         "source": "newslock.co.kr",
@@ -685,10 +697,26 @@
         "events": [
           "협업·신제품"
         ]
+      },
+      {
+        "title": "휠라 이름 뗀 미스토…마뗑킴·준지로 중화권 사업 키운다",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXgxeFByc1ZXbmtQSC1ub21UY0owMnY5MlJQRDRyUTlPUTN1SWhXMGNEd2UxdmpDNkZhSFk0NWJqYmtiWElTSGgzTkdLQ1JFX3RHNURDa0l0UWV4UlN1dXVFVHlpSkd0M2h1ZjhaQlVJUVNhRHhoYU9vS2k4dEpuU3BrQXl1SHJjMGdF?oc=5",
+        "source": "글로벌이코노믹",
+        "pubDate": "2026-12-07T08:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "송지오옴므": [],
     "스톤아일랜드": [
+      {
+        "title": "[비즈톡톡] ‘중장년층 홀린 고급 러닝화?’… 호카 유통 앞둔 이랜드의...",
+        "link": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/20/OHBBIBL6TZFX3D3GUOJFPLH3JA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "biz.chosun.com",
+        "pubDate": "2026-12-19T21:01:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "이월 재고도 '무신사 유즈드'로…9개 브랜드 최대 90% 할인",
         "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322326",
@@ -723,6 +751,14 @@
       }
     ],
     "CP컴퍼니": [
+      {
+        "title": "[비즈톡톡] ‘중장년층 홀린 고급 러닝화?’… 호카 유통 앞둔 이랜드의...",
+        "link": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/20/OHBBIBL6TZFX3D3GUOJFPLH3JA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "biz.chosun.com",
+        "pubDate": "2026-12-19T21:01:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
@@ -888,6 +924,14 @@
     ],
     "아스페시": [
       {
+        "title": "[포토]\"무스너클 30% 할인\"…한섬, 해외패션 시즌 오프",
+        "link": "https://view.asiae.co.kr/article/2026122010384547500",
+        "source": "view.asiae.co.kr",
+        "pubDate": "2026-12-20T01:38:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "[유통 레이더] 한섬·교촌에프앤비·파리바게뜨, 연말 행보… 해외패션...",
         "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204494",
         "source": "thevaluenews.co.kr",
@@ -910,14 +954,6 @@
         "pubDate": "2026-12-17T07:28:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "한섬, 해외 패션 브랜드 20개 참여하는 시즌 오프 진행",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216739",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-12-17T06:41:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "DKNY맨": [
@@ -930,11 +966,22 @@
         "events": []
       }
     ],
-    "클럽모나코": [],
+    "클럽모나코": [
+      {
+        "title": "앤처스, 롯데탑스 기흥점 이어 의왕점 '마크오프' 입점",
+        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229635",
+        "source": "apparelnews.co.kr",
+        "pubDate": "2026-12-14T05:46:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "입점·유통"
+        ]
+      }
+    ],
     "맨온더분": [
       {
         "title": "크리스 에반스, 서울서 맨온더분 착용",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93S2l5UXdLbmJsNDI3RzJkRVl5S3lSalIta3FMVFJYM3NHV0RpclZ0LTQ4MXpNS0o4WDZUZWd0MXhZTHRsV3hNbzNvRDg2aWhCUC1fSUE0Q3gyTUl3MzFVeGhfaU9sOHRUbG9n0gFvQVVfeXFMTTBPeFRmZ1BHenZNN2NYY2l6WlJYWGo5dDNJMklTSkNiRS1SSW1lOTN6bXc2NXo0cnhNSDZNY0dVZ245NkRJMEs2Z09ZakhOaGtWUTdrWGpQZTJGTm5DcUJoUFlaNk02aHVza0dvcjVr?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtSzNyTk1wWUxRcUZnRnVIanltVDdEeUJOU1pNRnJCR3VxS3k2ZjBKVXNyRVlDTkY3VzV2OUZfUl92MDZLeXhEMFAzaWowN09pc0FCZnM5NGpUU1NuRWI1YjhCMzFHeHpJOFBfQ9IBb0FVX3lxTE0wT3hUZmdQR3p2TTdjWGNpelpSWFhqOXQzSTJJU0pDYkUtUkltZTkzem13NjV6NHJ4TUg2TWNHVWduOTZESTBLNmdPWWpITmhrVlE3a1hqUGUyRk5uQ3FCaFBZWjZNNmh1c2tHb3I1aw?oc=5",
         "source": "한스경제",
         "pubDate": "2026-12-11T01:43:02.000Z",
         "sentiment": "neutral",
@@ -944,7 +991,16 @@
     "수트서플라이": [],
     "슬로웨어": [],
     "지제로": [],
-    "POTTERY": [],
+    "POTTERY": [
+      {
+        "title": "포터리 울 아가일 니트 홀리데이 에디션, 컬러와 기프트 패키징",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1RuNFBmWkFzdVlPZ0ZQMDNObkRUMkd1ZGZCaVhiczJveExUR09XcHJYUTZVVGtQdkRtY2FQcXBTYk9EWXAwdTdHXzJUNW10ZE5tS0N6QjA5VjhnLXJtXzV6OVkxX3NNZ29Fa19rYUZXc0VNcnlCbVNrdU5nQUtfc3Rjcw?oc=5",
+        "source": "PAP Magazine",
+        "pubDate": "2026-12-10T00:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
     "캡틴선샤인": [],
     "PAF": [
       {
