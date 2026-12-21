@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-20T01:44:14.589Z",
+  "lastUpdated": "2026-12-21T01:53:44.365Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 18
+    "withNews": 17
   },
   "diagnostics": [
     {
@@ -38,7 +38,7 @@
         "솔리드옴므",
         "솔리드옴므 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 7,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 11,
+      "candidates": 10,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 9,
+      "candidates": 10,
       "sources": {
         "google": true,
         "naver": true
@@ -143,7 +143,7 @@
       "queries": [
         "톰그레이하운드 패션"
       ],
-      "candidates": 2,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -296,7 +296,7 @@
         "맨온더분",
         "맨온더분 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,22 @@
   ],
   "industry": [
     {
+      "title": "인턴도 현업과 같은 AI 도구 쓴다…‘퀸잇’ 운영사 라포랩스, 6개 직무...",
+      "link": "https://www.venturesquare.net/1138807/",
+      "source": "venturesquare.net",
+      "pubDate": "2026-12-21T01:37:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "[공연소식] 이태원의 기원을 모티브로 한 홍민키의 ‘쑈쑈쑈: 異胎’ 폐...",
+      "link": "https://www.seoul.co.kr/news/life/2026/12/20/20261220500104?wlog_tag3=naver",
+      "source": "seoul.co.kr",
+      "pubDate": "2026-12-20T12:03:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "[현장]밀로아카이브, 안국서 패션과 F&B의 경계를 허물다",
       "link": "http://www.ktnews.com/news/articleView.html?idxno=151057",
       "source": "ktnews.com",
@@ -533,22 +549,6 @@
       "pubDate": "2026-12-17T01:06:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "포근한 12월, 백화점도 '직격탄'…연말 특수 무색",
-      "link": "http://www.ktnews.com/news/articleView.html?idxno=150978",
-      "source": "ktnews.com",
-      "pubDate": "2026-12-16T08:24:00.000Z",
-      "sentiment": "negative",
-      "events": []
-    },
-    {
-      "title": "경쟁사 매장까지 진출…백화점업계, 패션 직영 사업 확대",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2124188",
-      "source": "4th.kr",
-      "pubDate": "2026-12-15T02:18:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
@@ -566,7 +566,18 @@
       }
     ],
     "띠어리맨": [],
-    "솔리드옴므": [],
+    "솔리드옴므": [
+      {
+        "title": "K가방 아베크백, 파리 럭셔리 백화점 문턱 넘다",
+        "link": "https://www.sedaily.com/article/20127129?ref=naver",
+        "source": "sedaily.com",
+        "pubDate": "2026-12-15T22:01:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "입점·유통"
+        ]
+      }
+    ],
     "시스템옴므": [],
     "우영미": [
       {
@@ -618,14 +629,6 @@
         "events": [
           "입점·유통"
         ]
-      },
-      {
-        "title": "[우영미] WOOYOUNGMI STAGE 01 - THE VOLUNTEERS - Radio, Pinktop",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5U3lreVdreVMwTUl1RWtqcWJ4TWFxNFlFUm9rMDVKb2dPdGtZVnR0aHRnMlBuUWVoSWlPMkZ5Z182SGd4NmppeFhXOFYxalExdmNwbFlQc2FzYXZ2R0ZTVmZCN2EzNTNnNDFQWGZtRFFsYXVHeDA0Ym1YZw?oc=5",
-        "source": "어패럴뉴스",
-        "pubDate": "2026-12-12T00:56:15.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "준지": [
@@ -677,14 +680,6 @@
         "link": "http://www.kdfnews.com/news/articleView.html?idxno=192178",
         "source": "kdfnews.com",
         "pubDate": "2026-12-11T08:20:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "나이스고스트클럽, 이토 준지의 호러에 산리오를 입히다",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Zk1sWXNxVGdZWWdNQ19MYWdVbUZFNXM2cXA5bWtIUmpZVW9KT2ZRN01xdVFfRnRxZmdKVW9jM1hkekQzRU11QjA4ZFhmOEdoaWFvNE5sYmRLME85V05BSURXanJ3eXJw?oc=5",
-        "source": "한국섬유신문",
-        "pubDate": "2026-12-08T04:55:40.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -758,14 +753,6 @@
         "pubDate": "2026-12-19T21:01:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
-        "source": "PAP Magazine",
-        "pubDate": "2026-12-16T00:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "비이커": [
@@ -818,9 +805,37 @@
         "pubDate": "2026-12-16T23:24:00.000Z",
         "sentiment": "positive",
         "events": []
+      },
+      {
+        "title": "'비이커 속 개구리'가 된 판사들...고작 근조(謹弔) 리본인가",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fQVVlQ0FjTW5rY0VkRVA2Y0Uwa2Y4ZEt6dnh0WHhxakc5SUx0T2ZvMmRxak8wMzlLSERLMkRrZlRIaWw2YUh2Nk44TVkyRGl4RXF1NmI2dkppYnRZYTlXU3hTMlLSAWhBVV95cUxNM3Atb2ppNUxiWm91UXhXOFVacEN4emxIRk0zRGpwbmV1M195MEt0Mm9tQWczVkRJVlBoQ0k0YnhuVzAzSXA4dHdPd2R1M0UwSW9xUUI5ZmZjVV9iblJyVExDcl9UTEdBbA?oc=5",
+        "source": "최보식의언론",
+        "pubDate": "2026-12-11T21:43:30.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "톰그레이하운드맨": [
+      {
+        "title": "'아워레가시·키스’로 대박 친 한섬, 해외 패션 더 키운다",
+        "link": "https://www.fnnews.com/news/202612201835347218",
+        "source": "fnnews.com",
+        "pubDate": "2026-12-20T09:36:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "여성복 시장 성장 둔화…한섬, 해외 패션에 힘 싣는다",
+        "link": "https://www.fnnews.com/news/202612201234375521",
+        "source": "fnnews.com",
+        "pubDate": "2026-12-20T04:04:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
       {
         "title": "'지드래곤 운동화' 국내 상륙…한섬, 미하라 야스히로 독점 계약",
         "link": "http://www.inews24.com/view/2034574",
@@ -848,9 +863,9 @@
     "지오송지오": [
       {
         "title": "남성복, 겨울 특수 무색…지오송지오·트루젠만 성장",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xclFFbllWTERobXdKekszX01GaEstd2pUOHFSTm53ZVB6eTBYbHNCMUFkNFY4Z3QzaUJyd1BidlZTTUZzMjU0OW5RZ0p5dFFuU0hLU25EUkZtMV9tMFZtT0RGY0h6T1Z0?oc=5",
-        "source": "한국섬유신문",
-        "pubDate": "2026-12-08T08:45:18.000Z",
+        "link": "http://www.ktnews.com/news/articleView.html?idxno=150775",
+        "source": "ktnews.com",
+        "pubDate": "2026-12-08T08:46:00.000Z",
         "sentiment": "positive",
         "events": [
           "실적·성장"
@@ -858,6 +873,16 @@
       }
     ],
     "바버": [
+      {
+        "title": "LF가 수입·판매하는 '바버(Barbour)'는 프랑스 컨템포러리 브랜드 아페쎄(A.P.C.)와 협업한 2026 가을·겨울(FW) 시즌 컬렉션을 출시했다고 밝혔다.",
+        "link": "https://news.google.com/rss/articles/CBMizwlBVV95cUxOaHR2TW9Bejd3cTVMWXZxakhtX09zbE51d0tYTHNDWmJSUEY0cDZuVG1jc3ZBTFBqN25mcklDYVZDcWhIYU5PalBtOGpoMmpfSlI1Mmt6ODR3ZUtlS2ZKdlo0M2lMWGRaa2ZnX2JOQm5Vdmdyb1l1ZWstYzBmS2hBV3lHOXhoODdXbGRWTklZNnJ2WkFZS19DSXZaTjlISDJybDdxMW9LbjlmRVEyR29sUU1JemwwUWJnZFlKWW1ISGZhNXcwUzlvYUh1WXAyczhmSmJpa2cxZ3NVNS1rcWFDVm1iZVh3MDVRcThlV01GaVQ2VThqS3kxdDczaTh2WkFEb0FiUlZCZm4xNWd5RHg3OVdwaF9FdjZGTVBpRkxJS2Y0b1R6c2IyRXZBX1hFNXhkeEtERG03UU5jREZkRktLVEdORno5aTh1ekF3dzJRajBfNE05aWtTNmlOM1RXaHlKbm9oa1JSeHY0Qk1TMWtkUGotd0VVLXNoRG9rb1l0anEyNkIxMTJFcG5oRkRpVGx1RHBlMzBKdUlMNjZXZDgzc1laNHlpX1YxeWtWb2YybTRROHUzd21PckRUQmkyVmJMZzVTTk5IcXhLN3g4NDUtWU9BQkxUMFlueEExeldmYlFKQ3h0cWFSam0tRUNXZE5oZVAtaXlhcmRsTDQ2VEF3cDQxNklGWTZxaHRGa2FYYW90VHZvQzVkTEotQXBhRUtlMHN1SW1QZjdDM19lWWtCc3VERHZwcmZuNGtVdmt3VDJ1VUpta3c0em5vZlZ4OXE3N1RIXzdSY3hESko0RnVSMnNrTjhTSllaRWNSSWFKY2lBc1JZVUNfeS1MdE9VdFhBLU54RHVjYnpBZ2dxRExjeldZV1BkUkgyc1VjcUloYThCS1c0WHNTdkFzNFlrYzFhSE5mLXpHSVc4bE16b0Z0cmhpcVZBTjJ1VTZucExSNDJXZ0hzaTBwQnNHeDZNMHJtMHZKcFdZR29pTzNPUU5Md3Nfd3FHNTYtcWRjeFp6emZOaUdiS240SEstb1IxeGJWcXVPRGpsdTMxNG1IREZYbzRxTkhYazVSZEF4MFZ1cm9OclJ6cXVLcUl4WlBENkZ6ZEpHcndCWU1TLUpFZ3RfY3oxQkJEMllfeG00eS1yeUgxN1pDa2xOeW1qNl9CYU9vdEd5clJwMjNlRVRlYXlhY2otdUttcW56QUZxQlozc3ZMT0lFNHp3dFd4S25zY0UtWVlBbFZmVllOaXJydGozMHZ5WUxWRElQRGV1UGxtLTBJNXExbG55MDgyZ2NZZzlnUG9HTldTU1ozWWZZN2tuMk4weWVmQjVGMFgtTmk0NFBta0ZfZnhUNFFVNEZ0c216aTMwUUpZbE1QMkx3LVE2WXZsZzlPcmR6VGtFTEZEV3pxTDJQcEM3bHFaYXZwd3EzZXUzOEYtcEF1RDVFQlJ6QTUwN1hUNE9CYmxCa0JnTlMtTm5UcDdreU1ReGlyeEl5M2p5bk10VENBcDIxdW9jNUU2TjduZUJEQk8wMjZuSUVTWnBEY2tOTS1ZeGFpbkIzdldVbHJUa3hXQUVNZUVtVVFpZXJ5a1JmMnJIbS1ab1RDYTJFdm0zNmFmYWtYbGZxc2dFRjJSUHV5OFZ0dHln?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-20T05:43:53.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
       {
         "title": "바버 비데일 왁스 BARBOUR 자켓 세이지 MWX0018",
         "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MRlk2S1NyNXRGeHpNWmYzRk5CSVV6WkZMTk5PM1lfYWJILThMN0V5UkUtOUl4OUZsYTQ0cE9Jbk1Lcm1GeWpN?oc=5",
@@ -873,16 +898,6 @@
         "pubDate": "2026-12-10T08:36:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "[fn이사람] \"바버의 역사, 크리스마스 팝업에 녹여… 잠실서 만나요\"",
-        "link": "https://www.fnnews.com/news/202612061837161086",
-        "source": "fnnews.com",
-        "pubDate": "2026-12-06T09:38:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
       }
     ],
     "산드로옴므": [],
@@ -904,10 +919,10 @@
         "events": []
       },
       {
-        "title": "이탈리아 감성으로 빚은 한국의 럭셔리 캐주얼 '알레그리'…여성복·잡...",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229467",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-07T13:06:00.000Z",
+        "title": "이탈리아 감성으로 빚은 한국의 럭셔리 캐주얼 '알레그리'…여성복·잡화·슈트 고객층 확대",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KbG11UjlWeTBtVGloVV9hQ2EyeU5keUJPNmx2LU9BQ0o1VlZXRjNucHNORTg4SGdyZHZNenFpUlVMSTRNUXBSTldZbkZnc2k2Y1Q5VFlFTzRTVHRpMWc1c1NiMTZfVVZucUNwLWgteTJSRFkzMUJZYg?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-07T15:36:19.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -978,29 +993,11 @@
         ]
       }
     ],
-    "맨온더분": [
-      {
-        "title": "크리스 에반스, 서울서 맨온더분 착용",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtSzNyTk1wWUxRcUZnRnVIanltVDdEeUJOU1pNRnJCR3VxS3k2ZjBKVXNyRVlDTkY3VzV2OUZfUl92MDZLeXhEMFAzaWowN09pc0FCZnM5NGpUU1NuRWI1YjhCMzFHeHpJOFBfQ9IBb0FVX3lxTE0wT3hUZmdQR3p2TTdjWGNpelpSWFhqOXQzSTJJU0pDYkUtUkltZTkzem13NjV6NHJ4TUg2TWNHVWduOTZESTBLNmdPWWpITmhrVlE3a1hqUGUyRk5uQ3FCaFBZWjZNNmh1c2tHb3I1aw?oc=5",
-        "source": "한스경제",
-        "pubDate": "2026-12-11T01:43:02.000Z",
-        "sentiment": "neutral",
-        "events": []
-      }
-    ],
+    "맨온더분": [],
     "수트서플라이": [],
     "슬로웨어": [],
     "지제로": [],
-    "POTTERY": [
-      {
-        "title": "포터리 울 아가일 니트 홀리데이 에디션, 컬러와 기프트 패키징",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1RuNFBmWkFzdVlPZ0ZQMDNObkRUMkd1ZGZCaVhiczJveExUR09XcHJYUTZVVGtQdkRtY2FQcXBTYk9EWXAwdTdHXzJUNW10ZE5tS0N6QjA5VjhnLXJtXzV6OVkxX3NNZ29Fa19rYUZXc0VNcnlCbVNrdU5nQUtfc3Rjcw?oc=5",
-        "source": "PAP Magazine",
-        "pubDate": "2026-12-10T00:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      }
-    ],
+    "POTTERY": [],
     "캡틴선샤인": [],
     "PAF": [
       {
@@ -1018,31 +1015,10 @@
     "이스트로그(프레이트)": [],
     "헤리티지플로스": [
       {
-        "title": "헬리녹스, 글로벌에서 일냈다! 올해 글로벌 기어 매출 두 자릿수 성장 ...",
-        "link": "http://www.fashionn.com/board/read_new.php?table=1003&number=63447",
-        "source": "fashionn.com",
-        "pubDate": "2026-12-10T01:56:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "헬리녹스, 기어 매출 700억원대 전망",
-        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892394",
-        "source": "hansbiz.co.kr",
-        "pubDate": "2026-12-09T23:32:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "11개월 만에 전년 매출 돌파…헬리녹스, 올해 700억 달성 눈앞",
-        "link": "https://www.mk.co.kr/article/12229968",
-        "source": "mk.co.kr",
-        "pubDate": "2026-12-09T06:53:00.000Z",
+        "title": "헬리녹스, 글로벌 기어 매출 700억 돌파 전망",
+        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229608",
+        "source": "apparelnews.co.kr",
+        "pubDate": "2026-12-11T08:24:00.000Z",
         "sentiment": "positive",
         "events": [
           "협업·신제품",
