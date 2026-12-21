@@ -1,6 +1,314 @@
 {
-  "lastUpdated": "2026-12-20T09:34:17.850Z",
+  "lastUpdated": "2026-12-21T07:29:34.123Z",
   "diagnostics": [
+    {
+      "storeId": "신세계-SC00002",
+      "store": "강남",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00006",
+      "store": "광주",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00011",
+      "store": "김해",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 6
+    },
+    {
+      "storeId": "신세계-SC00013",
+      "store": "대구",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 11
+    },
+    {
+      "storeId": "신세계-SC00060",
+      "store": "대전",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00005",
+      "store": "마산",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00001",
+      "store": "본점",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 15
+    },
+    {
+      "storeId": "신세계-SC00008",
+      "store": "센텀",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 13
+    },
+    {
+      "storeId": "신세계-SC00010",
+      "store": "의정부",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 9
+    },
+    {
+      "storeId": "신세계-SC00009",
+      "store": "천안아산",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 7
+    },
+    {
+      "storeId": "신세계-SC00003",
+      "store": "타임스퀘어",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 12
+    },
+    {
+      "storeId": "신세계-SC00012",
+      "store": "하남",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 4
+    },
+    {
+      "storeId": "신세계-SC00007",
+      "store": "경기",
+      "status": "stale",
+      "error": "fetch failed",
+      "floors": 12
+    },
+    {
+      "storeId": "롯데-0001",
+      "store": "본점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0002",
+      "store": "잠실점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0348",
+      "store": "잠실에비뉴엘",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0013",
+      "store": "강남점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0028",
+      "store": "건대스타시티점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0006",
+      "store": "관악점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0340",
+      "store": "김포공항점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0022",
+      "store": "노원점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0026",
+      "store": "미아점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0010",
+      "store": "영등포",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0004",
+      "store": "청량리",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0344",
+      "store": "인천점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0399",
+      "store": "동탄점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0335",
+      "store": "구리점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0349",
+      "store": "수원점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0336",
+      "store": "안산점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0011",
+      "store": "일산",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0334",
+      "store": "중동점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0341",
+      "store": "평촌점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0005",
+      "store": "부산본점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0333",
+      "store": "광복점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0016",
+      "store": "동래점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0027",
+      "store": "센텀시티점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0007",
+      "store": "광주점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0023",
+      "store": "대구점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0024",
+      "store": "상인점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0012",
+      "store": "대전점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0015",
+      "store": "울산점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0025",
+      "store": "전주점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0017",
+      "store": "창원점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
+    {
+      "storeId": "롯데-0014",
+      "store": "포항점",
+      "status": "stale",
+      "error": "쇼핑맵 설정 HTTP 403",
+      "floors": 0
+    },
     {
       "storeId": "현대-B00142000",
       "store": "목동",
@@ -91,2155 +399,9 @@
       "status": "ok",
       "floors": 15,
       "format": "svg"
-    },
-    {
-      "storeId": "신세계-SC00002",
-      "store": "강남",
-      "status": "ok",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00006",
-      "store": "광주",
-      "status": "ok",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00011",
-      "store": "김해",
-      "status": "ok",
-      "floors": 6
-    },
-    {
-      "storeId": "신세계-SC00013",
-      "store": "대구",
-      "status": "ok",
-      "floors": 11
-    },
-    {
-      "storeId": "신세계-SC00060",
-      "store": "대전",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00005",
-      "store": "마산",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00001",
-      "store": "본점",
-      "status": "ok",
-      "floors": 15
-    },
-    {
-      "storeId": "신세계-SC00008",
-      "store": "센텀",
-      "status": "ok",
-      "floors": 13
-    },
-    {
-      "storeId": "신세계-SC00010",
-      "store": "의정부",
-      "status": "ok",
-      "floors": 9
-    },
-    {
-      "storeId": "신세계-SC00009",
-      "store": "천안아산",
-      "status": "ok",
-      "floors": 7
-    },
-    {
-      "storeId": "신세계-SC00003",
-      "store": "타임스퀘어",
-      "status": "ok",
-      "floors": 12
-    },
-    {
-      "storeId": "신세계-SC00012",
-      "store": "하남",
-      "status": "ok",
-      "floors": 4
-    },
-    {
-      "storeId": "신세계-SC00007",
-      "store": "경기",
-      "status": "ok",
-      "floors": 12
     }
   ],
   "data": {
-    "B00142000": [
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "앤드지",
-          "지이크",
-          "타미힐피거",
-          "폴로",
-          "헤지스"
-        ]
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00142000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00142000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00142000",
-        "brands": []
-      }
-    ],
-    "B00122000": [
-      {
-        "floor": "11F",
-        "label": "11F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/11F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/11F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": [
-          "라코스테",
-          "빈폴",
-          "타미힐피거",
-          "폴로"
-        ]
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00122000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00122000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00122000",
-        "brands": []
-      }
-    ],
-    "B00141000": [
-      {
-        "floor": "11F",
-        "label": "11F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/11F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/11F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브렌우드",
-          "브룩스브라더스",
-          "빈폴",
-          "시리즈",
-          "올젠",
-          "지오지아",
-          "커스텀멜로우",
-          "타미힐피거",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00141000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00141000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00141000",
-        "brands": []
-      }
-    ],
-    "B00121000": [
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00121000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00121000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00121000",
-        "brands": []
-      }
-    ],
-    "B00127000": [
-      {
-        "floor": "13F",
-        "label": "13F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/13F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/13F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "12F",
-        "label": "12F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/12F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/12F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "11F",
-        "label": "11F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/11F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/11F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": [
-          "라코스테",
-          "빈폴",
-          "타미힐피거",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "브룩스브라더스",
-          "시리즈",
-          "앤드지",
-          "에디션",
-          "올젠",
-          "지오지아",
-          "지이크",
-          "커스텀멜로우"
-        ]
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00127000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00127000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00127000",
-        "brands": []
-      }
-    ],
-    "B00140000": [
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": [
-          "라코스테",
-          "빈폴",
-          "타미힐피거",
-          "헤지스"
-        ]
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": [
-          "폴로"
-        ]
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00140000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00140000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00140000",
-        "brands": []
-      }
-    ],
-    "B00129000": [
-      {
-        "floor": "13F",
-        "label": "13F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/13F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/13F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "12F",
-        "label": "12F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/12F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/12F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "11F",
-        "label": "11F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/11F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/11F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "빈폴",
-          "웰메이드",
-          "타미힐피거",
-          "페라로밀라노",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      },
-      {
-        "floor": "B7",
-        "label": "B7 층 안내도",
-        "url": "floor-maps/hyundai/B00129000/B7.svg",
-        "highlightUrl": "floor-maps/hyundai/B00129000/B7-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00129000",
-        "brands": []
-      }
-    ],
-    "B00143000": [
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "시리즈",
-          "올젠",
-          "웰메이드",
-          "지오지아",
-          "지이크",
-          "커스텀멜로우",
-          "타미힐피거",
-          "테일던",
-          "페라로밀라노",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00143000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143000",
-        "brands": []
-      },
-      {
-        "floor": "WEST 10F",
-        "label": "WEST 10F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 9F",
-        "label": "WEST 9F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 8F",
-        "label": "WEST 8F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 7F",
-        "label": "WEST 7F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 6F",
-        "label": "WEST 6F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 5F",
-        "label": "WEST 5F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 4F",
-        "label": "WEST 4F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 3F",
-        "label": "WEST 3F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 2F",
-        "label": "WEST 2F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST 1F",
-        "label": "WEST 1F 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B1",
-        "label": "WEST B1 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B2",
-        "label": "WEST B2 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B3",
-        "label": "WEST B3 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B4",
-        "label": "WEST B4 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B5",
-        "label": "WEST B5 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      },
-      {
-        "floor": "WEST B6",
-        "label": "WEST B6 층 안내도",
-        "url": "floor-maps/hyundai/B00143100/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00143100/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00143100",
-        "brands": []
-      }
-    ],
-    "B00126000": [
-      {
-        "floor": "13F",
-        "label": "13F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/13F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/13F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "12F",
-        "label": "12F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/12F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/12F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "11F",
-        "label": "11F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/11F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/11F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "올젠",
-          "타미힐피거",
-          "페라로밀라노",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00126000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00126000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00126000",
-        "brands": []
-      }
-    ],
-    "B00147000": [
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "시리즈",
-          "앤드지",
-          "올젠",
-          "웰메이드",
-          "지이크",
-          "타미힐피거",
-          "파렌",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00147000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00147000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00147000",
-        "brands": []
-      }
-    ],
-    "B00145000": [
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "시리즈",
-          "지이크",
-          "커스텀멜로우",
-          "킨록앤더슨",
-          "타미힐피거",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00145000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00145000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00145000",
-        "brands": []
-      }
-    ],
-    "B00148000": [
-      {
-        "floor": "10F",
-        "label": "10F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/10F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/10F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": [
-          "라코스테",
-          "브룩스브라더스",
-          "빈폴",
-          "시리즈",
-          "커스텀멜로우",
-          "테일던",
-          "폴로",
-          "헤지스"
-        ]
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": [
-          "타미힐피거"
-        ]
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00148000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00148000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00148000",
-        "brands": []
-      }
-    ],
-    "B00146000": [
-      {
-        "floor": "9F",
-        "label": "9F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/9F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/9F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "8F",
-        "label": "8F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/8F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/8F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "7F",
-        "label": "7F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/7F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/7F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "6F",
-        "label": "6F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/6F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/6F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "5F",
-        "label": "5F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/5F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/5F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": [
-          "갤럭시라이프스타일",
-          "라코스테",
-          "빈폴",
-          "시리즈",
-          "올젠",
-          "지이크",
-          "커스텀멜로우",
-          "타미힐피거",
-          "테일던",
-          "폴로",
-          "헤지스",
-          "헨리코튼"
-        ]
-      },
-      {
-        "floor": "4F",
-        "label": "4F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/4F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/4F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "3F",
-        "label": "3F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/3F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/3F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "2F",
-        "label": "2F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/2F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/2F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "1F",
-        "label": "1F 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/1F.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/1F-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B1",
-        "label": "B1 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B1.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B1-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B2",
-        "label": "B2 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B2.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B2-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B3",
-        "label": "B3 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B3.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B3-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B4",
-        "label": "B4 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B4.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B4-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B5",
-        "label": "B5 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B5.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B5-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      },
-      {
-        "floor": "B6",
-        "label": "B6 층 안내도",
-        "url": "floor-maps/hyundai/B00146000/B6.svg",
-        "highlightUrl": "floor-maps/hyundai/B00146000/B6-managed.svg",
-        "source": "hyundai-dabeeo",
-        "sourceBranchCode": "B00146000",
-        "brands": []
-      }
-    ],
     "SC00002": [
       {
         "floor": "11F",
@@ -4355,6 +2517,2105 @@
         "floor": "B2F",
         "label": "B2 푸드마켓 안내도",
         "url": "https://www.shinsegae.com/cms12/SC00007/guide/floor/__icsFiles/afieldfile/2026/04/30/GbD73vRm0TNW.png",
+        "brands": []
+      }
+    ],
+    "0001": [],
+    "0002": [],
+    "0348": [],
+    "0013": [],
+    "0028": [],
+    "0006": [],
+    "0340": [],
+    "0022": [],
+    "0026": [],
+    "0010": [],
+    "0004": [],
+    "0344": [],
+    "0399": [],
+    "0335": [],
+    "0349": [],
+    "0336": [],
+    "0011": [],
+    "0334": [],
+    "0341": [],
+    "0005": [],
+    "0333": [],
+    "0016": [],
+    "0027": [],
+    "0007": [],
+    "0023": [],
+    "0024": [],
+    "0012": [],
+    "0015": [],
+    "0025": [],
+    "0017": [],
+    "0014": [],
+    "B00142000": [
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "앤드지",
+          "지이크",
+          "타미힐피거",
+          "폴로",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00142000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00142000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00142000",
+        "brands": []
+      }
+    ],
+    "B00122000": [
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "폴로"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00122000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00122000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00122000",
+        "brands": []
+      }
+    ],
+    "B00141000": [
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브렌우드",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "지오지아",
+          "커스텀멜로우",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00141000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00141000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00141000",
+        "brands": []
+      }
+    ],
+    "B00121000": [
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00121000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00121000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00121000",
+        "brands": []
+      }
+    ],
+    "B00127000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "브룩스브라더스",
+          "시리즈",
+          "앤드지",
+          "에디션",
+          "올젠",
+          "지오지아",
+          "지이크",
+          "커스텀멜로우"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00127000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00127000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00127000",
+        "brands": []
+      }
+    ],
+    "B00140000": [
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": [
+          "라코스테",
+          "빈폴",
+          "타미힐피거",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": [
+          "폴로"
+        ]
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00140000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00140000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00140000",
+        "brands": []
+      }
+    ],
+    "B00129000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "웰메이드",
+          "타미힐피거",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      },
+      {
+        "floor": "B7",
+        "label": "B7 층 안내도",
+        "url": "floor-maps/hyundai/B00129000/B7.svg",
+        "highlightUrl": "floor-maps/hyundai/B00129000/B7-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00129000",
+        "brands": []
+      }
+    ],
+    "B00143000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "웰메이드",
+          "지오지아",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "테일던",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00143000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143000",
+        "brands": []
+      },
+      {
+        "floor": "WEST 10F",
+        "label": "WEST 10F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 9F",
+        "label": "WEST 9F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 8F",
+        "label": "WEST 8F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 7F",
+        "label": "WEST 7F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 6F",
+        "label": "WEST 6F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 5F",
+        "label": "WEST 5F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 4F",
+        "label": "WEST 4F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 3F",
+        "label": "WEST 3F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 2F",
+        "label": "WEST 2F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST 1F",
+        "label": "WEST 1F 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B1",
+        "label": "WEST B1 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B2",
+        "label": "WEST B2 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B3",
+        "label": "WEST B3 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B4",
+        "label": "WEST B4 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B5",
+        "label": "WEST B5 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      },
+      {
+        "floor": "WEST B6",
+        "label": "WEST B6 층 안내도",
+        "url": "floor-maps/hyundai/B00143100/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00143100/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00143100",
+        "brands": []
+      }
+    ],
+    "B00126000": [
+      {
+        "floor": "13F",
+        "label": "13F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/13F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/13F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "12F",
+        "label": "12F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/12F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/12F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "11F",
+        "label": "11F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/11F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/11F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "올젠",
+          "타미힐피거",
+          "페라로밀라노",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00126000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00126000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00126000",
+        "brands": []
+      }
+    ],
+    "B00147000": [
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "앤드지",
+          "올젠",
+          "웰메이드",
+          "지이크",
+          "타미힐피거",
+          "파렌",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00147000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00147000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00147000",
+        "brands": []
+      }
+    ],
+    "B00145000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "지이크",
+          "커스텀멜로우",
+          "킨록앤더슨",
+          "타미힐피거",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00145000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00145000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00145000",
+        "brands": []
+      }
+    ],
+    "B00148000": [
+      {
+        "floor": "10F",
+        "label": "10F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/10F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/10F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": [
+          "라코스테",
+          "브룩스브라더스",
+          "빈폴",
+          "시리즈",
+          "커스텀멜로우",
+          "테일던",
+          "폴로",
+          "헤지스"
+        ]
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": [
+          "타미힐피거"
+        ]
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00148000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00148000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00148000",
+        "brands": []
+      }
+    ],
+    "B00146000": [
+      {
+        "floor": "9F",
+        "label": "9F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/9F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/9F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "8F",
+        "label": "8F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/8F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/8F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "7F",
+        "label": "7F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/7F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/7F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "6F",
+        "label": "6F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/6F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/6F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "5F",
+        "label": "5F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/5F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/5F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": [
+          "갤럭시라이프스타일",
+          "라코스테",
+          "빈폴",
+          "시리즈",
+          "올젠",
+          "지이크",
+          "커스텀멜로우",
+          "타미힐피거",
+          "테일던",
+          "폴로",
+          "헤지스",
+          "헨리코튼"
+        ]
+      },
+      {
+        "floor": "4F",
+        "label": "4F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/4F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/4F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "3F",
+        "label": "3F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/3F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/3F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "2F",
+        "label": "2F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/2F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/2F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "1F",
+        "label": "1F 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/1F.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/1F-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B1",
+        "label": "B1 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B1.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B1-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B2",
+        "label": "B2 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B2.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B2-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B3",
+        "label": "B3 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B3.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B3-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B4",
+        "label": "B4 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B4.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B4-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B5",
+        "label": "B5 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B5.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B5-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
+        "brands": []
+      },
+      {
+        "floor": "B6",
+        "label": "B6 층 안내도",
+        "url": "floor-maps/hyundai/B00146000/B6.svg",
+        "highlightUrl": "floor-maps/hyundai/B00146000/B6-managed.svg",
+        "source": "hyundai-dabeeo",
+        "sourceBranchCode": "B00146000",
         "brands": []
       }
     ]
