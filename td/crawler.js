@@ -20,28 +20,33 @@ const { writeMonthlyArchive, isReliable, previousMonthKey } = require('./monthly
 // 정규화(공백 제거·대문자)한 매장명의 "앞부분"과 비교한다. 긴 패턴이 우선.
 const BRAND_PATTERNS = {
   '폴로': ['폴로랄프로렌', '폴로', 'POLORALPHLAUREN'],
-  '라코스테': ['라코스테', '라코스떼', 'LACOSTE'],
   '빈폴': ['빈폴', 'BEANPOLE'],
+  '라코스테': ['라코스테', '라코스떼', 'LACOSTE'],
   '헤지스': ['헤지스', 'HAZZYS'],
-  '헨리코튼': ['헨리코튼', 'HENRYCOTTONS', 'HENRYCOTTON'],
   '타미힐피거': ['타미힐피거', 'TOMMYHILFIGER'],
+  '헨리코튼': ['헨리코튼', 'HENRYCOTTONS', 'HENRYCOTTON'],
+  '올젠': ['올젠', 'OLZEN'],
   '브룩스브라더스': ['브룩스브라더스', 'BROOKSBROTHERS'],
-  '에디션': ['에디션센서빌리티', '에디션', 'EDITIONSENSIBILITY'],
+  // 매장 안내에는 노매뉴얼·노메뉴얼 두 표기가 섞여 있다.
+  '노매뉴얼': ['노매뉴얼비헤비어', '노메뉴얼비헤비어', '노매뉴얼', '노메뉴얼', 'NOMANUAL'],
+  '에스피오나지': ['에스피오나지', 'ESPIONAGE'],
+  '갤럭시라이프스타일': ['갤럭시라이프스타일', '갤럭시라이프', '갤럭시캐주얼', 'GLXY'],
   // 일부 점포는 같은 매장을 옛 표기인 프랑코페라로로 안내한다.
   '페라로밀라노': ['페라로밀라노', '프랑코페라로', 'FERRAROMILANO'],
-  '지이크': ['지이크', 'SIEG'],
-  '올젠': ['올젠', 'OLZEN'],
-  '앤드지': ['앤드지', 'ANDZ'],
-  '지오지아': ['리얼지오지아', 'R.지오지아', 'R지오지아', '지오지아', 'RZ'],
-  '파렌': ['지이크파렌하이트', '파렌', 'FAHRENHEIT'],
-  '커스텀멜로우': ['커스텀멜로우', 'CUSTOMELLOW'],
-  '시리즈': ['시리즈'],
-  '갤럭시라이프스타일': ['갤럭시라이프스타일', '갤럭시캐주얼'],
-  '웰메이드': ['웰메이드리에이블', '웰메이드', 'WELLMADE'],
-  '브렌우드': ['브렌우드', 'BRENTWOOD'],
-  '테일던': ['테일던'],
-  '킨록앤더슨': ['킨록바이킨록앤더슨', '킨록앤더슨', 'KINLOCH'],
+  '에디션': ['에디션센서빌리티', '에디션', 'EDITIONSENSIBILITY'],
+  // 웰메이드 매장은 웰메이드리에이블·브루노바피·인디안 이름으로도 안내된다.
+  '웰메이드': ['웰메이드리에이블', '웰메이드', 'WELLMADE', '브루노바피', '브루노바비', '부루노바피', 'BRUNOBAFFI', '인디안', 'INDIAN'],
+  'PAT': ['피에이티', 'PAT'],
 };
+
+// 남성 정장·캐주얼 층이 아니라 스트리트·영캐주얼 층에 들어가는 남녀공용 브랜드.
+// 여성·아동·면세 구역만 아니면 인정한다.
+const UNISEX_BRANDS = new Set(['노매뉴얼', '에스피오나지']);
+
+// 복합 매장("에디션앤드지")에서 관리 대상이 아닌 쪽 브랜드명. 꼬리말로 와도 허용한다.
+const COMPANION_NAMES = /^(앤드지|ANDZ|지이크|SIEG|지오지아|파렌|웰메이드스토리)$/i;
+// 괄호 꼬리말 중 다른 라인을 뜻하는 표기
+const OTHER_LINE = /(레이디|우먼|여성|WOMEN|LADIES|키즈|아동|KIDS|골프|GOLF|핸드백|ACC|슈즈|SHOES)/i;
 
 // 브랜드명 뒤에 붙어도 남성 매장으로 보는 표기. 그 외 꼬리말(레이디스·우먼·골프·
 // 키즈·핸드백·ACC·데님·스포츠·홈 등)이 붙으면 다른 라인으로 보고 제외한다.
@@ -63,9 +68,13 @@ function matchBrandName(rawName, depth = 0) {
   if (!name || depth > 2) return [];
   for (const { brand, pattern } of PATTERN_LIST) {
     if (!name.startsWith(pattern)) continue;
-    const rest = name.slice(pattern.length).replace(/^[()\/_·.,&\-]+/, '').replace(/[()]+$/, '');
+    const rawRest = name.slice(pattern.length);
+    const rest = rawRest.replace(/^[()\/_·.,&\-]+/, '').replace(/[()]+$/, '');
     if (!rest) return [brand];
     if (MEN_SUFFIX.test(rest)) return [brand];
+    // "갤럭시라이프스타일(GLXY스튜디오)"처럼 괄호 안 부연 설명
+    if (/^\(/.test(rawRest) && !OTHER_LINE.test(rest)) return [brand];
+    if (COMPANION_NAMES.test(rest)) return [brand];
     const combined = matchBrandName(rest, depth + 1);
     if (combined.length) return [brand, ...combined];
     // 짧은 영문 패턴(RZ·SIEG 등)이 다른 단어의 앞부분인 경우는 매칭하지 않는다.
@@ -94,7 +103,9 @@ function isMensEntry(entry) {
   const company = entry.company;
   const category = String(entry.category || '').trim();
   const floorTitle = String(entry.floorTitle || '').trim();
-  if (/면세/.test(`${category} ${floorTitle}`)) return false;
+  // 면세점과 같은 층을 쓰는 백화점 구역(롯데 본점 9F K-패션 전문관 등)은 카테고리로 구분한다.
+  if (/면세/.test(category)) return false;
+  if (/면세/.test(floorTitle) && !MEN_CONTEXT.test(category)) return false;
   if (company === '신세계') return entry.gender === '남성';
   if (company === '롯데') return MEN_CONTEXT.test(category) && !/(여성|우먼|레이디|WOMEN)/i.test(category);
   // 현대
@@ -175,13 +186,23 @@ function parseShinsegaeEntries(html) {
   return entries;
 }
 
+function isUnisexEntry(entry) {
+  const text = `${entry.category || ''} ${entry.floorTitle || ''} ${entry.gender || ''}`;
+  if (/면세/.test(entry.category || '')) return false;
+  return !/(여성|우먼|레이디|숙녀|WOMEN|아동|유아|키즈|칠드런|KIDS)/i.test(text);
+}
+
+// 매장 하나 → 인정되는 관리 브랜드 목록
+function brandsForEntry(entry) {
+  const brands = matchBrandName(entry.name);
+  if (!brands.length) return [];
+  const mens = isMensEntry(entry);
+  return brands.filter(brand => mens || (UNISEX_BRANDS.has(brand) && isUnisexEntry(entry)));
+}
+
 function brandsFromEntries(entries, context) {
   const found = new Set();
-  entries.forEach(entry => {
-    const full = { ...context, ...entry };
-    if (!isMensEntry(full)) return;
-    matchBrandName(entry.name).forEach(brand => found.add(brand));
-  });
+  entries.forEach(entry => brandsForEntry({ ...context, ...entry }).forEach(brand => found.add(brand)));
   return [...found];
 }
 
@@ -604,4 +625,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { BRAND_PATTERNS, fetchShinsegaeText, requestError, matchBrands, matchBrandName, isMensEntry, parseLotteEntries, parseHyundaiEntries, parseShinsegaeEntries, brandsFromEntries, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };
+module.exports = { BRAND_PATTERNS, fetchShinsegaeText, requestError, matchBrands, matchBrandName, isMensEntry, isUnisexEntry, brandsForEntry, UNISEX_BRANDS, parseLotteEntries, parseHyundaiEntries, parseShinsegaeEntries, brandsFromEntries, normalizeRow, isObserved, isPresent, observedSet, presenceSet, additionNote, exitNote, companyQualityIssue, koreaDateKey, loadMonthStartRows, buildJobList };

@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const CONFIG = require('./config');
-const { matchBrands, matchBrandName, parseHyundaiEntries, isMensEntry } = require('./crawler');
+const { matchBrands, matchBrandName, parseHyundaiEntries, brandsForEntry } = require('./crawler');
 
 const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' };
 
@@ -47,11 +47,13 @@ async function fetchShinsegaeFloors(storeCode) {
         const itemUrl = 'https://www.shinsegae.com' + item.fa00019;
         const floor = floors.find(entry => entry.url === itemUrl);
         if (!floor) return;
-        // TD·캐주얼은 같은 브랜드의 여성 라인이 있어 공식 대분류가 '남성'인 매장만 본다.
-        const names = (item.category || []).flatMap(category => category.brand || [])
-          .filter(brand => brand.ub00007 === '남성')
-          .flatMap(brand => [brand.intg_bran_nm, brand.shop_nm]).filter(Boolean);
-        floor.brands = [...new Set(names.flatMap(name => matchBrandName(name)))].sort((a,b) => a.localeCompare(b, 'ko'));
+        // TD·캐주얼은 같은 브랜드의 여성 라인이 있어 공식 대분류가 '남성'인 매장만 본다
+        // (남녀공용 스트리트 브랜드는 여성·아동 구역만 제외).
+        const found = (item.category || []).flatMap(category => category.brand || [])
+          .flatMap(brand => [...new Set([brand.intg_bran_nm, brand.shop_nm].filter(Boolean))].flatMap(name => brandsForEntry({
+            company:'신세계', name, gender:brand.ub00007 || '', category:brand.ub00008 || '', floor:brand.flor_nm || '', floorTitle:'',
+          })));
+        floor.brands = [...new Set(found)].sort((a,b) => a.localeCompare(b, 'ko'));
       });
     } catch (e) {
       console.error(`  [신세계 ${storeCode}] 층별 브랜드 JSON 파싱 실패:`, e.message);
@@ -75,7 +77,7 @@ function floorKey(value) { return String(value || '').toUpperCase().replace(/\s+
 function hyundaiManagedFloors(html, storeId) {
   const floors = new Set();
   parseHyundaiEntries(html).forEach(entry => {
-    if (matchBrandName(entry.name).length && isMensEntry({ ...entry, company:'현대', storeId })) floors.add(floorKey(entry.floor));
+    if (brandsForEntry({ ...entry, company:'현대', storeId }).length) floors.add(floorKey(entry.floor));
   });
   return [...floors];
 }
@@ -117,6 +119,21 @@ function verifyFloorEntries(store, floors, activeBrands) {
         && !isExcludedManagedBrand(store, floor, brand))
       : [],
   }));
+}
+
+// 롯데 사이트가 GitHub Actions·로컬 요청을 막을 때(HTTP 403) 실제 브라우저에서 모은
+// 쇼핑맵 층 정보와 지도 토큰을 쓴다: node td/floor-crawler.js --lotte-browser <파일>
+// 파일 형식: { tokens:[...], storeToken:{cstrCd:index}, maps:{cstrCd:{floorSelect, towns:{townKey:{층:[flrId,층명,층카테고리,townCd,pcX,pcY]}}}} }
+// 토큰이 들어 있으므로 저장소에 커밋하지 않는다.
+let LOTTE_BROWSER = null;
+function setLotteBrowserData(data) { LOTTE_BROWSER = data; }
+function lotteBrowserConfig(cstrCd) {
+  const map = LOTTE_BROWSER?.maps?.[cstrCd];
+  if (!map) throw new Error('브라우저 수집 쇼핑맵 정보 없음');
+  const townFloorInfo = Object.fromEntries(Object.entries(map.towns || {}).map(([townKey, floors]) => [townKey,
+    Object.fromEntries(Object.entries(floors).map(([floor, [flrId, cstrFlrCdNm, cstrFlrCtegryNm, cstrTownCd, pcXcnts, pcYcnts]]) =>
+      [floor, { flrId, cstrFlrCdNm, cstrFlrCtegryNm, cstrTownCd, pcXcnts, pcYcnts }]))]));
+  return { floorSelect: map.floorSelect || {}, townFloorInfo, token: LOTTE_BROWSER.tokens?.[LOTTE_BROWSER.storeToken?.[cstrCd]] };
 }
 
 async function fetchLotteShoppingMapConfig(cstrCd) {
@@ -238,7 +255,7 @@ function scopeLotteFloorData(floorData, cstrCd, floorCode, townCode, info = {}) 
 }
 
 async function fetchLotteFloors(storeName, cstrCd, rootDir = __dirname, activeBrands = new Set()) {
-  const config = await fetchLotteShoppingMapConfig(cstrCd);
+  const config = LOTTE_BROWSER ? lotteBrowserConfig(cstrCd) : await fetchLotteShoppingMapConfig(cstrCd);
   const areas = CONFIG.lotteAreas(storeName, cstrCd).map(area => {
     const townKey = `${area.code}_${area.townCode}`;
     const townFloors = config.townFloorInfo?.[townKey] || {};
@@ -246,7 +263,7 @@ async function fetchLotteFloors(storeName, cstrCd, rootDir = __dirname, activeBr
     return { ...area, townKey, townFloors, floorCodes };
   }).filter(area => area.floorCodes.length > 0);
   if (areas.length === 0) throw new Error('쇼핑맵 층 정보 없음');
-  const token = await fetchDabeeo4Token(config.shpgMap.clientId, config.shpgMap.secret);
+  const token = config.token || await fetchDabeeo4Token(config.shpgMap.clientId, config.shpgMap.secret);
   const store = CONFIG.getStore('롯데', storeName);
   const outputDir = path.join(rootDir, 'floor-maps', 'lotte', cstrCd);
   fs.mkdirSync(outputDir, { recursive:true });
@@ -634,6 +651,8 @@ function detectFloorChanges(previous, current, detectedAt = new Date().toISOStri
 async function main() {
   const companyIndex = process.argv.indexOf('--company');
   const selectedCompany = companyIndex >= 0 ? process.argv[companyIndex + 1] : null;
+  const lotteBrowserIndex = process.argv.indexOf('--lotte-browser');
+  if (lotteBrowserIndex >= 0) setLotteBrowserData(JSON.parse(fs.readFileSync(process.argv[lotteBrowserIndex + 1], 'utf8')));
   if (companyIndex >= 0 && !['롯데', '현대', '신세계'].includes(selectedCompany)) throw new Error('--company는 롯데, 현대, 신세계 중 하나여야 합니다');
   const data = {};
   let previous = {};
@@ -749,7 +768,7 @@ if (require.main === module) {
 module.exports = {
   extractFloorNum, htmlValue, languageText, safeFloorFileName,
   pointInPolygon, uniqueBrands, hyundaiManagedFloors, floorKey, HYUNDAI_MANAGED_FLOORS, trackedPois, isManagedFloor, isExcludedManagedBrand, activeBrandsByStore, verifyFloorEntries,
-  sanitizeOfficialSvg, addSvgClassById, renderLotteFloorSvg, fetchLotteFloors,
+  sanitizeOfficialSvg, addSvgClassById, renderLotteFloorSvg, fetchLotteFloors, setLotteBrowserData, lotteBrowserConfig,
   dabeeoMetadataValue, lottePoiMetadata, lotteFloorViewBox, scopeLotteFloorData,
   renderHyundaiFloorSvg, fetchHyundaiMap, fetchHyundaiFloors,
   buildBrandFloorIndex, buildFloorManifest, detectFloorChanges,

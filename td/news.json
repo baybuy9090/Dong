@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T04:05:38.657Z",
+  "lastUpdated": "2026-12-22T07:16:15.072Z",
   "windowDays": 14,
   "coverage": {
-    "total": 21,
-    "withNews": 13
+    "total": 15,
+    "withNews": 7
   },
   "diagnostics": [
     {
@@ -12,23 +12,10 @@
         "폴로 랄프로렌",
         "폴로랄프로렌 남성"
       ],
-      "candidates": 6,
+      "candidates": 1,
       "sources": {
         "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "라코스테",
-      "queries": [
-        "라코스테",
-        "라코스테 패션 브랜드"
-      ],
-      "candidates": 20,
-      "sources": {
-        "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
@@ -38,10 +25,23 @@
         "빈폴 패션",
         "빈폴맨"
       ],
-      "candidates": 14,
+      "candidates": 1,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "라코스테",
+      "queries": [
+        "라코스테",
+        "라코스테 패션 브랜드"
+      ],
+      "candidates": 4,
+      "sources": {
+        "google": true,
+        "naver": null
       },
       "status": "ok"
     },
@@ -51,23 +51,10 @@
         "헤지스",
         "헤지스 패션 브랜드"
       ],
-      "candidates": 22,
+      "candidates": 6,
       "sources": {
         "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "헨리코튼",
-      "queries": [
-        "헨리코튼",
-        "헨리코튼 패션 브랜드"
-      ],
-      "candidates": 2,
-      "sources": {
-        "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
@@ -77,10 +64,36 @@
         "타미힐피거",
         "타미힐피거 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "헨리코튼",
+      "queries": [
+        "헨리코튼",
+        "헨리코튼 패션 브랜드"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "올젠",
+      "queries": [
+        "올젠",
+        "올젠 패션 브랜드"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
       },
       "status": "ok"
     },
@@ -90,23 +103,49 @@
         "브룩스브라더스",
         "브룩스브라더스 패션 브랜드"
       ],
-      "candidates": 7,
+      "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
     {
-      "brand": "에디션",
+      "brand": "노매뉴얼",
       "queries": [
-        "에디션 센서빌리티",
-        "에디션 남성복"
+        "노매뉴얼 브랜드",
+        "노매뉴얼 NOMANUAL"
+      ],
+      "candidates": 1,
+      "sources": {
+        "google": true,
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "에스피오나지",
+      "queries": [
+        "에스피오나지",
+        "에스피오나지 ESPIONAGE"
       ],
       "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
+      },
+      "status": "ok"
+    },
+    {
+      "brand": "갤럭시라이프스타일",
+      "queries": [
+        "갤럭시 라이프스타일 삼성물산",
+        "GLXY 갤럭시"
+      ],
+      "candidates": 0,
+      "sources": {
+        "google": true,
+        "naver": null
       },
       "status": "ok"
     },
@@ -119,111 +158,20 @@
       "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
     {
-      "brand": "지이크",
+      "brand": "에디션",
       "queries": [
-        "지이크",
-        "지이크 패션 브랜드"
-      ],
-      "candidates": 4,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "올젠",
-      "queries": [
-        "올젠",
-        "올젠 패션 브랜드"
-      ],
-      "candidates": 3,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "앤드지",
-      "queries": [
-        "앤드지",
-        "앤드지 패션 브랜드"
+        "에디션 센서빌리티",
+        "에디션 남성복"
       ],
       "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "지오지아",
-      "queries": [
-        "지오지아 남성복",
-        "신성통상 지오지아"
-      ],
-      "candidates": 3,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "파렌",
-      "queries": [
-        "파렌하이트 남성복",
-        "지이크 파렌하이트"
-      ],
-      "candidates": 1,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "커스텀멜로우",
-      "queries": [
-        "커스텀멜로우",
-        "커스텀멜로우 패션 브랜드"
-      ],
-      "candidates": 1,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "시리즈",
-      "queries": [
-        "코오롱 시리즈 남성복",
-        "시리즈 SERIES 패션"
-      ],
-      "candidates": 2,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "갤럭시라이프스타일",
-      "queries": [
-        "갤럭시라이프스타일",
-        "갤럭시라이프스타일 패션 브랜드"
-      ],
-      "candidates": 0,
-      "sources": {
-        "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
@@ -231,72 +179,32 @@
       "brand": "웰메이드",
       "queries": [
         "세정 웰메이드",
-        "웰메이드 남성복"
+        "웰메이드 남성복",
+        "브루노바피"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     },
     {
-      "brand": "브렌우드",
+      "brand": "PAT",
       "queries": [
-        "브렌우드",
-        "브렌우드 패션 브랜드"
+        "PAT 평안엠앤씨",
+        "피에이티 아웃도어",
+        "PAT 남성복"
       ],
       "candidates": 0,
       "sources": {
         "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "테일던",
-      "queries": [
-        "테일던",
-        "테일던 패션 브랜드"
-      ],
-      "candidates": 2,
-      "sources": {
-        "google": true,
-        "naver": true
-      },
-      "status": "ok"
-    },
-    {
-      "brand": "킨록앤더슨",
-      "queries": [
-        "킨록앤더슨",
-        "킨록앤더슨 패션 브랜드"
-      ],
-      "candidates": 0,
-      "sources": {
-        "google": true,
-        "naver": true
+        "naver": null
       },
       "status": "ok"
     }
   ],
   "industry": [
-    {
-      "title": "세정 인디안, AI 스토리텔링 겨울 스타일링 런던 건축가 ‘리차드 무어...",
-      "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63587",
-      "source": "fashionn.com",
-      "pubDate": "2026-12-22T03:30:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "인디안, AI 화보 ‘인사이드 매거진’ 겨울편 공개",
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229804",
-      "source": "apparelnews.co.kr",
-      "pubDate": "2026-12-22T03:22:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
     {
       "title": "인디안, 자체 제작 AI 화보로 겨울 스타일링 제시",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lMHM2ZVlGTFZDWGJsNWJBeHVqeDgwUm0tTzc1c1FDb0NCSWhZNXNLakFCU1Q1T2VQQU5sMGgwQktURW1PcHpmYmFXcXhkb0tDdGZjUTFaTmVHb1VNMTdoR2xSWUx4NjZq?oc=5",
@@ -306,12 +214,30 @@
       "events": []
     },
     {
-      "title": "‘아빠 옷’ 이미지 벗는다…헤지스·빈폴·브룩스브라더스, 2030 공략",
-      "link": "https://www.asiatime.co.kr/article/20261221500400",
-      "source": "asiatime.co.kr",
-      "pubDate": "2026-12-21T21:02:00.000Z",
-      "sentiment": "positive",
+      "title": "인디안, AI 스토리텔링 화보 세 번째... '리차드무어'의 크리스마스",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rU0t6eFV2aU1qQ1NyY1hLN2VkcFBYMlB5NkFUM05MM1JjbURTN0p3Zy1TYVpYclpFMGIwZ0RWdkp2N3NZbEVoYURCODNhdlFt?oc=5",
+      "source": "패션비즈",
+      "pubDate": "2026-12-22T01:14:36.000Z",
+      "sentiment": "neutral",
       "events": []
+    },
+    {
+      "title": "인디안, AI 화보 ‘인사이드 매거진’ 겨울편 공개",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjlDRzd0T1RKUzFxTzdCTWlrR2htOEw5OWJ5N3l6YmVzRGNVR1RZb0J5X01iWEd1Qy1XczgzLTZVeWRvZURPc0RDSUVuNVZHWEZGbml4Yi1qUFF5UkplbnVvR0VITXdCSUxNVlljMENvUjVxMUhyNU1PWVU2S1RaVlY4QUo4NGtzQVVPNjVuTnU3YnQtWDc0a3dfRVRWdw?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-21T15:00:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "래코드, 서도호 작가 협업 컬렉션 완판·리오더 행진",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTUNUeXhTZXdGbmhVNWpBY2g1a2paa1Joa3l6Q1dqV2M0ZXpkZ2JqdVMybjJLajluZFlSSDhzd1VWcmU3WlZBbUtkUjNxTzRydEFZWE5oRlZwVWxucUxQeF9yX2lEdDRvUEdxXzFLeEJZT3Z2eVZ4Y2Z2Vlc0Qk5MWjhqelJwVFFGWUNfYng1dl9EOXVrU1JvLXdPYzZJZw?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-21T15:00:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "협업·신제품"
+      ]
     },
     {
       "title": "슈마커, 유명 텀블러 '스탠리1913' 1호점 오픈",
@@ -324,21 +250,13 @@
       ]
     },
     {
-      "title": "[제9회 대한민국 강소기업 대상] 텍스씨앤제이 패션 5개사와 소재 공동...",
-      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367794",
-      "source": "smedaily.co.kr",
-      "pubDate": "2026-12-21T10:18:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "코르티스 마틴과 '생 로랑', 이보다 잘 어울릴 수 있을까?",
-      "link": "https://www.esquirekorea.co.kr/article/1915222",
-      "source": "esquirekorea.co.kr",
-      "pubDate": "2026-12-21T05:48:00.000Z",
-      "sentiment": "neutral",
+      "title": "오프라인으로 간 신흥 남성복, 성장 가능성 입증했다",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGtQakU1bFMwMVk1alZPandDOFlqMjMzMFcyUWxmZTMzSk01WVV2VGtkbkNONGExb1VadWJpZFhWRGY3aHNlbF9tTDhCeUF0TGdqbDBtaDFkRl80dkg5cUhkbXh0cW4yMVZqd042UnpocVljZ2EyaG9uMENkak9BVUdSRVE?oc=5",
+      "source": "어패럴뉴스",
+      "pubDate": "2026-12-21T13:53:45.000Z",
+      "sentiment": "positive",
       "events": [
-        "협업·신제품"
+        "실적·성장"
       ]
     },
     {
@@ -346,6 +264,14 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6UFRvdGI5dy1xSEJteTJxYy1waGw0b3dXN2lhckVwY3BpWldfbkc4d3duQUFEQ21MdUJyWW40Q01yUm1SejJSajQ3a052TDNGeEphcDVsMExlS2tiNUZKcXFOR3ZEa3c?oc=5",
       "source": "국제섬유신문",
       "pubDate": "2026-12-21T03:16:59.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "중국 자본은 왜 한국 패션기업을 노리는가",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KdVEyTjBpcHM3SzJFX0FEQ3lYNVltcjhGYzlOZ3V1WmI1aWZPYm9HVFdYRW5JdGRJZHlVRGNGRHVJUTRodWpWUC11N0Y3SlJJamdtLXhiVGJ2VzA0WjZjU0IwWnFqZXY3Mm1tMVA5MVdpQ2FNU0E?oc=5",
+      "source": "패션포스트",
+      "pubDate": "2026-12-19T05:10:48.000Z",
       "sentiment": "neutral",
       "events": []
     }
@@ -359,59 +285,25 @@
         "pubDate": "2026-12-18T12:29:33.000Z",
         "sentiment": "neutral",
         "events": []
-      },
+      }
+    ],
+    "빈폴": [
       {
-        "title": "앤처스, 롯데탑스 기흥점 이어 의왕점 '마크오프' 입점",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229635",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-14T05:46:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
-      },
-      {
-        "title": "\"연말 쇼핑 수요 잡는다\"…마리오아울렛, 홀리데이 마켓 개최",
-        "link": "https://www.fnnews.com/news/202612110929425553",
-        "source": "fnnews.com",
-        "pubDate": "2026-12-11T00:37:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "마리오아울렛, 연말 쇼핑 축제 'MARIO HOLIDAY MARKET'",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150849",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-11T00:00:00.000Z",
+        "title": "삼성물산 패션부문은 클래식 캐주얼 브랜드 빈폴이 서울 종로구 북촌로에 '한옥 오브 큐리오시티(HANOK OF CURIOSITY)'를 운영한다고 30일 밝혔다.",
+        "link": "https://news.google.com/rss/articles/CBMizwlBVV95cUxORDZ4LXpnYkY2ZEtiOUg0TGEwOWdENGJ0R3Z2WThMT1Q2WU8xZGZQemI3TTIxYzFLcUJJSUxFTGdsV2FrT3JxUzRvODM5RlA0d1AwWWc1b00wSjdHUlJ6VVkxQ0RpTV80aFl3SVcwOEEzcnZZRTFwZkN3aTAxOFV2SFNfWER2S2lqZDhNeFUwQWp6cmNOMGUyR3NuajdGYWhMN0hRd19GNG1YakFhWEZiSk1sR3hsdzY0Z3RxcFRlV1Z0aGVmUEdTdzZGYlZIODJFU0N4aHFYVXNjcEVBYU04Qk9XYklON2dIWHpfdDFUNFRjYW5UVnJzSk1GN29ubTBkdVRlOFl1WWU1OXBraFZGRWVERjk1Z3dFNm1tNi00cnJIOTduWE5wVTJFbmM4bldVd0Y0QUd3LWRYVEhYV1FuU2ZYMldONktKNElDUXRZZEx2bFFKNllTanVMOUhDcXJ6clI0X29LTElTem1TMWp1VDdkeTBsNTBLOXdyaTZ2Q3JBaWU2cm1FRTl3ZFRVVlhtcFVuczVibjFsMWJxMndUTk55dUhCaGxzd1l1czhjVHF5eEJNSkZiRUpoTVItQkxPZVQtTmdQRUVHbzZ1aEF1aS00dEVJOVhjTHo2b3BYaVNtOTB0Ujg3bEE5SEY4TTRfRUw2VFZVM2dBMkJGWEZ2eWpEUmxFVmlXRGw0YU1HN3BhVC1wYjFLWE1WQUhCWllkYXN2QktuLXhjRG1kanNYckZsMm54ak01WnE2WWJUUXdKZTBRcjRVdUlCYXpLQ3pJOFNIV3hOYXROWE5KYlFZeXZQeF9ROGVpZ05TRklFM0wxbXpVbS1ELUpXWVhiNVlqY1N0WW0wUFc5cEpnNTlwbFJra1liLWVoenhOUTBxMlYySFl3SXphbEJ0Wi1GY0FxS3hZbzltcENObVhjbnRQV0xtZGV0cDVIWG0yQnFQZzM1WnBtdkRjcHlCZzdtNDZnRVlIXzBoaF9mRlVTd2NRZEd1eE9YbDRqeHRxVkhPM1N3OWR4dmk0cHBScTNIcU1BcGMtLXZYQ3VBbDVKblctN0hudnJUZGpueFdoSk5EUHRkeDJtOFgzeFM1X1k3Rk1KSnBxWXJqSEM5Q2FuanJoREpyaUNEb04wRGxDV0t1U0lKVzFIV3VBNEprSUpTbHVLU1RsdHc3bkJDZ3U2QnAyNlg1ZVBSNkwtNlNYaEIwR212SDI4NkExN0ZOVVNnUUNOQXN3aUtOd0pmd2ZGYTlrWm1QbGRLWTc3ajNzSlBUMUdOS0VfYnRueTBIVXRtXzlZZFFDcUVkWmotM3NRZWxDSFI2QXVNWGdsYzZicVFyMEFFenE5SWhZUnZJcFg1ZUdNQnRfR0ZmYjlGMWhOVkh0SG5pVVZiMzVORHlGQlpVeTA4ZnYtU2J6ZG1NemJycGN2ZkVBLTlKM015NXAzcmRBRDZCOTN0b0FFd3BvSmJCbjVuSFBwd1d4VGdLTUFMbE52WnotZTd2NFhCNnl5cFNrTzJJSV9BQmhCbXE1UThDdlotVFkyOUxwV19zWXJsaDlsTUk4R0JSUG9NVjZRVTNHNUM5VkREM09MbkJrY1Via1EyYVh1aS1uWmpsUXNQMER4Tk9RQlFxc0g2VUdzVkNr?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-20T18:50:25.000Z",
         "sentiment": "neutral",
         "events": []
       }
     ],
     "라코스테": [
       {
-        "title": "겨울을 맞이하는 피부를 위한 선택",
-        "link": "https://www.vogue.co.kr/2026/12/21/%ea%b2%a8%ec%9a%b8%ec%9d%84-%eb%a7%9e%ec%9d%b4%ed%95%98%eb%8a%94-%ed%94%bc%eb%b6%80%eb%a5%bc-%ec%9c%84%ed%95%9c-%ec%84%a0%ed%83%9d/?utm_source=naver&utm_medium=partnership",
-        "source": "vogue.co.kr",
-        "pubDate": "2026-12-21T01:02:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "라코스테, 새로운 글로벌 브랜드 캠페인 공개",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mcHhHN2xOZUJPLV9Lb21RaUxYNkRUcjc5MlhTM2xUeFdwaXkxQmxhUmJON0k2SUthTGdoOEN2QzNYd0d4LWY4cGl4M2hhOUVmVmc3azJLNENtTHEwR3ZIdzRkQWttQ3dyNjBJVXdDQ0VlaXVjbEUwNA?oc=5",
         "source": "패션포스트",
         "pubDate": "2026-12-20T02:09:27.000Z",
         "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "신세계사이먼 아울렛, '크리스마스 홀리데이 페스타'...최대 60% 할인",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=791121",
-        "source": "slist.kr",
-        "pubDate": "2026-12-20T00:14:00.000Z",
-        "sentiment": "positive",
         "events": []
       },
       {
@@ -425,22 +317,6 @@
         ]
       },
       {
-        "title": "유통업계, 강원도 도계지역 방문 '따뜻한 겨울나기 캠페인' 진행·'크리...",
-        "link": "https://www.wsobi.com/news/articleView.html?idxno=400666",
-        "source": "wsobi.com",
-        "pubDate": "2026-12-18T07:06:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "마리오아울렛, 연말 '크리스마스 선물 특별전' …가족 고객 공략",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=151033",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-18T00:02:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "라코스테, '클럽하우스 성수'에 미래 전략 담았다",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvS3NOeEs2Yk9DM3J0QzJZQVJmcjM3OXpVTEdSLVB3RFM0Znd0cVRDeElzRHlBMVR5ZlFFWGZRV2V2QmhQSFdpVTh2VnZjWEYxbWxFNHNLd0FBanh5SHREOHBReHZ5a2s?oc=5",
         "source": "어패럴뉴스",
@@ -449,122 +325,15 @@
         "events": []
       },
       {
-        "title": "SNS에 사진 1장 올리더니… 이상민·이혜영 빚 공방에 끼어든 ‘이 사람...",
-        "link": "https://www.wikitree.co.kr/articles/1183515",
-        "source": "wikitree.co.kr",
-        "pubDate": "2026-12-15T08:54:00.000Z",
+        "title": "라코스테 LACOSTE",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IM0kzY0J4YjJwSFh4SFhZOFF5cDZGdldReHpBNk1TSDZoVHNzdjkxc0xpRVJLQ01sdndVS3pBdExsSmNXZndXWkVEcHQ?oc=5",
+        "source": "테넌트뉴스",
+        "pubDate": "2026-12-13T15:22:04.000Z",
         "sentiment": "neutral",
         "events": []
-      }
-    ],
-    "빈폴": [
-      {
-        "title": "코오롱FnC 래코드, 서도호 작가 협업 한정판 재킷 완판…내년 2차 컬렉션...",
-        "link": "http://www.kdfnews.com/news/articleView.html?idxno=192617",
-        "source": "kdfnews.com",
-        "pubDate": "2026-12-22T01:16:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "한국공예·디자인문화진흥원, 상품 컬렉션 12종 선보여...음료부터 도시...",
-        "link": "https://www.fashionbiz.co.kr/article/232006",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-21T00:36:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "삼성물산 패션부문은 클래식 캐주얼 브랜드 빈폴이 서울 종로구 북촌로에 '한옥 오브 큐리오시티(HANOK OF CURIOSITY)'를 운영한다고 30일 밝혔다.",
-        "link": "https://news.google.com/rss/articles/CBMizwlBVV95cUxORDZ4LXpnYkY2ZEtiOUg0TGEwOWdENGJ0R3Z2WThMT1Q2WU8xZGZQemI3TTIxYzFLcUJJSUxFTGdsV2FrT3JxUzRvODM5RlA0d1AwWWc1b00wSjdHUlJ6VVkxQ0RpTV80aFl3SVcwOEEzcnZZRTFwZkN3aTAxOFV2SFNfWER2S2lqZDhNeFUwQWp6cmNOMGUyR3NuajdGYWhMN0hRd19GNG1YakFhWEZiSk1sR3hsdzY0Z3RxcFRlV1Z0aGVmUEdTdzZGYlZIODJFU0N4aHFYVXNjcEVBYU04Qk9XYklON2dIWHpfdDFUNFRjYW5UVnJzSk1GN29ubTBkdVRlOFl1WWU1OXBraFZGRWVERjk1Z3dFNm1tNi00cnJIOTduWE5wVTJFbmM4bldVd0Y0QUd3LWRYVEhYV1FuU2ZYMldONktKNElDUXRZZEx2bFFKNllTanVMOUhDcXJ6clI0X29LTElTem1TMWp1VDdkeTBsNTBLOXdyaTZ2Q3JBaWU2cm1FRTl3ZFRVVlhtcFVuczVibjFsMWJxMndUTk55dUhCaGxzd1l1czhjVHF5eEJNSkZiRUpoTVItQkxPZVQtTmdQRUVHbzZ1aEF1aS00dEVJOVhjTHo2b3BYaVNtOTB0Ujg3bEE5SEY4TTRfRUw2VFZVM2dBMkJGWEZ2eWpEUmxFVmlXRGw0YU1HN3BhVC1wYjFLWE1WQUhCWllkYXN2QktuLXhjRG1kanNYckZsMm54ak01WnE2WWJUUXdKZTBRcjRVdUlCYXpLQ3pJOFNIV3hOYXROWE5KYlFZeXZQeF9ROGVpZ05TRklFM0wxbXpVbS1ELUpXWVhiNVlqY1N0WW0wUFc5cEpnNTlwbFJra1liLWVoenhOUTBxMlYySFl3SXphbEJ0Wi1GY0FxS3hZbzltcENObVhjbnRQV0xtZGV0cDVIWG0yQnFQZzM1WnBtdkRjcHlCZzdtNDZnRVlIXzBoaF9mRlVTd2NRZEd1eE9YbDRqeHRxVkhPM1N3OWR4dmk0cHBScTNIcU1BcGMtLXZYQ3VBbDVKblctN0hudnJUZGpueFdoSk5EUHRkeDJtOFgzeFM1X1k3Rk1KSnBxWXJqSEM5Q2FuanJoREpyaUNEb04wRGxDV0t1U0lKVzFIV3VBNEprSUpTbHVLU1RsdHc3bkJDZ3U2QnAyNlg1ZVBSNkwtNlNYaEIwR212SDI4NkExN0ZOVVNnUUNOQXN3aUtOd0pmd2ZGYTlrWm1QbGRLWTc3ajNzSlBUMUdOS0VfYnRueTBIVXRtXzlZZFFDcUVkWmotM3NRZWxDSFI2QXVNWGdsYzZicVFyMEFFenE5SWhZUnZJcFg1ZUdNQnRfR0ZmYjlGMWhOVkh0SG5pVVZiMzVORHlGQlpVeTA4ZnYtU2J6ZG1NemJycGN2ZkVBLTlKM015NXAzcmRBRDZCOTN0b0FFd3BvSmJCbjVuSFBwd1d4VGdLTUFMbE52WnotZTd2NFhCNnl5cFNrTzJJSV9BQmhCbXE1UThDdlotVFkyOUxwV19zWXJsaDlsTUk4R0JSUG9NVjZRVTNHNUM5VkREM09MbkJrY1Via1EyYVh1aS1uWmpsUXNQMER4Tk9RQlFxc0g2VUdzVkNr?oc=5",
-        "source": "전자신문",
-        "pubDate": "2026-12-20T18:50:25.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[현장스케치] 신진 작가·공방·갤러리 306개사 참여....'수집의 감각'을...",
-        "link": "https://www.handmk.com/news/articleView.html?idxno=46198",
-        "source": "handmk.com",
-        "pubDate": "2026-12-18T08:50:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "[박보람의 알고사니] 크리스마스 선물 고민이라면…겨울 내내 쓸 실속 ...",
-        "link": "https://www.ajunews.com/view/20261218140928934",
-        "source": "ajunews.com",
-        "pubDate": "2026-12-18T05:38:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "'수집의 감각' 일깨우다…'2026 공예트렌드페어' 개막",
-        "link": "https://www.newsis.com/view/NISX20261217_0003912751",
-        "source": "newsis.com",
-        "pubDate": "2026-12-17T01:18:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "한글·민화·나전칠기의 변신...공진원, 일상 속 K컬처 확장",
-        "link": "https://www.nc.press/news/articleView.html?idxno=633341",
-        "source": "nc.press",
-        "pubDate": "2026-12-15T00:35:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장",
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "공진원, 코엑스서 ‘오늘전통협업’ 전시…상품 컬렉션 12종 공개",
-        "link": "https://www.sentv.co.kr/article/view/sentv202612140236",
-        "source": "sentv.co.kr",
-        "pubDate": "2026-12-14T23:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
       }
     ],
     "헤지스": [
-      {
-        "title": "한국인보다 더 큰손…방한 관광객 2000만명 'K유통' 지도 바뀌었다",
-        "link": "https://www.peoplewatch.co.kr/article/view/ppw202612210017",
-        "source": "peoplewatch.co.kr",
-        "pubDate": "2026-12-21T08:16:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "해외 진출 넘어 현지 시장 안착... K패션, 글로벌 영토 확장 성과 눈길",
-        "link": "https://www.meconomynews.com/news/articleView.html?idxno=205079",
-        "source": "meconomynews.com",
-        "pubDate": "2026-12-20T11:50:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "LF '헤지스', 12월 관심도 44% 상승...연말 선물·겨울 코트 후기에 소비...",
-        "link": "https://www.thebigdata.co.kr/view.php?ud=202612201705141722d0a8833aad_23",
-        "source": "thebigdata.co.kr",
-        "pubDate": "2026-12-20T08:50:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
       {
         "title": "모조 '겨울 컬렉션'→헤지스 골프 '오프시즌 컬렉션' 공개",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zcDg1ekJYeVkzS2V2VmdrdUx4cXZ1MG8wZkpCTWpJeWNSX0puWlBxZ0hGbVNDdjdRblNjVkJHTm5fUUVBOHJGLTd0NW9vSEVsbTBDNTNuNE9McEc5TDExOGdJSkI0UQ?oc=5",
@@ -576,42 +345,53 @@
         ]
       },
       {
-        "title": "중국 진출 1년 만에 220만명 찾았다…무신사가 노리는 다음 시장",
-        "link": "https://www.segye.com/newsView/20261219501523?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-12-18T21:52:00.000Z",
-        "sentiment": "neutral",
+        "title": "“달라진 브랜드 접근법”… LF 헤지스, 외국인 ‘팬덤 커뮤니티’ 글로벌 확장세",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Eak91eWNQQ00wT2JnYkZqc3l0czA4VkEwOUVZNW1hQTk1NWQ2bnBzamFsQ2VHTXpOcksyZVVZOWVTMlFyQXRUQ0xWbDJjVjVmZTNQZkotaTdialdUdW1yT1Z3azVkQ0VqQ0MyR1JB?oc=5",
+        "source": "이코노미톡뉴스",
+        "pubDate": "2026-12-16T05:35:50.000Z",
+        "sentiment": "positive",
         "events": [
-          "신규 매장·팝업"
+          "리뉴얼·확장"
         ]
       },
       {
-        "title": "유통업계, 강원도 도계지역 방문 '따뜻한 겨울나기 캠페인' 진행·'크리...",
-        "link": "https://www.wsobi.com/news/articleView.html?idxno=400666",
-        "source": "wsobi.com",
-        "pubDate": "2026-12-18T07:06:00.000Z",
+        "title": "LF 외국인 크리에이터와 헤지스 브랜드 협업 확대, 글로벌시장 인지도 높이기 힘 실어",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16dWxvRkRTelVRVS1ZejNzWEFDTnpLXzh5N2QxUGt4MGV0MERhZ0FlVW8wTHF1VVNnMmUteDAySWxpZEVFR212Tk5kZEM5cGhyQ0hiUU9jaTNMOGJvRXBid2MzeUJraGhBdnQ5SmxBMnF2TTg?oc=5",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-15T06:45:01.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "LF 헤지스, 글로벌 팬덤 구축 본격화",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PZDhiRVpaYUlCVDJ3QlhhU0ZxYjlDcVlMekdpdnRhSG9vUEx5SURCX0NiSGRpWHdCUkJvY25oR1NwcFJMdHc?oc=5",
+        "source": "TIN뉴스",
+        "pubDate": "2026-12-15T01:06:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "방한객 2000만 시대, 패션 매장이 여행 편의를 챙기는 이유",
-        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105960",
-        "source": "dailypop.kr",
-        "pubDate": "2026-12-18T04:36:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "연말 수요 잡는다…마리오아울렛, 크리스마스 선물 특별전 진행",
-        "link": "https://www.fnnews.com/news/202612180902234868",
-        "source": "fnnews.com",
-        "pubDate": "2026-12-18T00:20:00.000Z",
+        "title": "헤지스, 글로벌 커뮤니티 마케팅 강화",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PRXU3ZmQ2cllsRVNPbUhiajkyZzF1VW1wMC1fbWx3T3g1bFBJZ1pZQU5FNFdTUUM1OG9xN01yMnlBbFFHN09vbG1qNjh5Q1lxUkNsQnZGdW4xZldaYm1CNHFKZVpKR2M?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-14T15:00:00.000Z",
         "sentiment": "neutral",
         "events": []
+      },
+      {
+        "title": "LF 헤지스, 외국인 크리에이터 협업 콘텐츠 누적 조회 350만회 돌파",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qb1RnWWpQcjF4ZWgxek50cUNJNDBaelVDbGFVSTd5YUZ4ZUFSQkJJUjhneFdWQlc5NHRYdjdJMV9jbmdBaFZ3TWxGb2FTN1JEdlR0RlFZN2tvMHVWZWk1RkJ0LTNDb0pvREE?oc=5",
+        "source": "Dosya Haber",
+        "pubDate": "2026-12-14T08:38:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
       }
     ],
+    "타미힐피거": [],
     "헨리코튼": [
       {
         "title": "‘헨리코튼’ 프리미엄 캐주얼로 승부",
@@ -620,244 +400,48 @@
         "pubDate": "2026-12-15T14:26:15.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "[코오롱인더스트리 리스크] 허성·김민태 체제… 소재 공급 경쟁·해외...",
-        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087028",
-        "source": "newsclaim.co.kr",
-        "pubDate": "2026-12-15T06:56:00.000Z",
-        "sentiment": "negative",
-        "events": []
       }
     ],
-    "타미힐피거": [
+    "올젠": [],
+    "브룩스브라더스": [],
+    "노매뉴얼": [
       {
-        "title": "신세계사이먼, 연말 쇼핑 수요 공략…할인전·크리스마스 콘텐츠 강화",
-        "link": "http://www.inews24.com/view/9990083",
-        "source": "inews24.com",
-        "pubDate": "2026-12-20T06:55:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "신세계사이먼, 여주·파주·부산 등 5개 아울렛 '크리스마스 페스타'",
-        "link": "https://www.news1.kr/industry/distribution/6392639",
-        "source": "news1.kr",
-        "pubDate": "2026-12-20T01:07:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[경제산업소식] 하나금융, 취약계층 아동에 맞춤형 행복상자 111개 지원",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124512",
-        "source": "4th.kr",
-        "pubDate": "2026-12-20T00:00:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "현대프리미엄아울렛 대전, 겨울 아우터 최대 85% 할인 대축제 개최",
-        "link": "https://www.news1.kr/local/daejeon-chungnam/6390649",
-        "source": "news1.kr",
-        "pubDate": "2026-12-17T07:50:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "\"연말 쇼핑 수요 잡는다\"…마리오아울렛, 홀리데이 마켓 개최",
-        "link": "https://www.fnnews.com/news/202612110929425553",
-        "source": "fnnews.com",
-        "pubDate": "2026-12-11T00:37:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "마리오아울렛, 연말 쇼핑 축제 'MARIO HOLIDAY MARKET'",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150849",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-11T00:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "12월 1주차 해외 ESG 핫클립",
-        "link": "https://www.impacton.net/news/articleView.html?idxno=31061",
-        "source": "impacton.net",
-        "pubDate": "2026-12-10T02:54:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "쿠팡, 13일까지 '쿠팡 패션 세일' 진행…겨울 아이템 5만여개 총망라",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=330573",
-        "source": "thepublic.kr",
-        "pubDate": "2026-12-09T00:02:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      }
-    ],
-    "브룩스브라더스": [
-      {
-        "title": "신세계사이먼, 연말 쇼핑 수요 공략…할인전·크리스마스 콘텐츠 강화",
-        "link": "http://www.inews24.com/view/9990083",
-        "source": "inews24.com",
-        "pubDate": "2026-12-20T06:55:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "신세계사이먼, 여주·파주·부산 등 5개 아울렛 '크리스마스 페스타'",
-        "link": "https://www.news1.kr/industry/distribution/6392639",
-        "source": "news1.kr",
-        "pubDate": "2026-12-20T01:07:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[경제산업소식] 하나금융, 취약계층 아동에 맞춤형 행복상자 111개 지원",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124512",
-        "source": "4th.kr",
-        "pubDate": "2026-12-20T00:00:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "남성 패션 '시즌오프'",
-        "link": "http://www.jndn.com/article.php?aid=1796718441444555100",
-        "source": "jndn.com",
-        "pubDate": "2026-12-08T08:30:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      }
-    ],
-    "에디션": [],
-    "페라로밀라노": [],
-    "지이크": [
-      {
-        "title": "아우터 최대 70% 할인…현대프리미엄아울렛 대전점 '윈터 특가전'",
-        "link": "https://www.news1.kr/local/daejeon-chungnam/6383027",
-        "source": "news1.kr",
-        "pubDate": "2026-12-10T07:54:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "대전 유통업계, 겨울 패션 할인 행사 돌입... 아우터 특가전·신규 매장...",
-        "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926167",
-        "source": "chungnamilbo.co.kr",
-        "pubDate": "2026-12-10T07:52:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "[패션비즈 아카이브] 기사로 보는 ‘10년 전 오늘’은? : 2016년 12월호",
-        "link": "https://www.fashionbiz.co.kr/article/231586",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-09T22:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      }
-    ],
-    "올젠": [
-      {
-        "title": "아우터 최대 70% 할인…현대프리미엄아울렛 대전점 '윈터 특가전'",
-        "link": "https://www.news1.kr/local/daejeon-chungnam/6383027",
-        "source": "news1.kr",
-        "pubDate": "2026-12-10T07:54:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "대전 유통업계, 겨울 패션 할인 행사 돌입... 아우터 특가전·신규 매장...",
-        "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926167",
-        "source": "chungnamilbo.co.kr",
-        "pubDate": "2026-12-10T07:52:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "남성 패션 '시즌오프'",
-        "link": "http://www.jndn.com/article.php?aid=1796718441444555100",
-        "source": "jndn.com",
-        "pubDate": "2026-12-08T08:30:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      }
-    ],
-    "앤드지": [],
-    "지오지아": [
-      {
-        "title": "지오지아, 25SS 캠페인 공개",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YWNSYjY2T29RbkQ5NTJWenozZW5ZRGRJWjBGdS1fbjJfZzlvb2VzVDRHZnFTRGtmSDZRUkdockFyRFZZbkstT2dqeVBSdm91VUdfOTlldlBWUEppX1FTZVRxakdKb2ZYWjBUOG5MVXpmLXk4eXc?oc=5",
+        "title": "노매뉴얼, 해외 사업 속도…단독 매장 증설",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMHpKblpvQlN6Zi1HMkV0VnVGMDBBMFRlVlNFZDkwQWxQeC1pZnY5clpWMGtrWEJINElSUl9FdG96eENXbXZZNmdPdGJmbEdzbnVjODZOdDMtU3paT3RMWWRpaTB5MU9pWjdaM2NqUVJNdTJEemc?oc=5",
         "source": "어패럴뉴스",
-        "pubDate": "2026-12-15T02:07:40.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "에스모드 서울, 졸업작품 패션쇼 성료…대상 남성복 '조영민'",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229637",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-14T06:40:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "[현장] 'K-디자이너 배출의 場' 에스모드 졸업패션쇼",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150876",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-11T05:44:00.000Z",
+        "pubDate": "2026-12-13T15:00:00.000Z",
         "sentiment": "positive",
         "events": []
       }
     ],
-    "파렌": [],
-    "커스텀멜로우": [],
-    "시리즈": [
-      {
-        "title": "노스페이스, 올 겨울은 울 컬렉션으로! 카디건과 플리스 재킷까지 트렌...",
-        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63585",
-        "source": "fashionn.com",
-        "pubDate": "2026-12-22T03:00:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "협업·신제품"
-        ]
-      },
-      {
-        "title": "노스페이스, 보온성·착용감 갖춘 '울 컬렉션' 신상 출시",
-        "link": "https://www.newsis.com/view/NISX20261222_0003919131",
-        "source": "newsis.com",
-        "pubDate": "2026-12-22T02:15:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      }
-    ],
+    "에스피오나지": [],
     "갤럭시라이프스타일": [],
+    "페라로밀라노": [],
+    "에디션": [],
     "웰메이드": [
       {
-        "title": "웰메이드연말 선물 큐레이션···인플루언서와 협업한 SNS 콘텐츠 공개...",
-        "link": "https://sports.khan.co.kr/article/202612090543003?pt=nv",
-        "source": "sports.khan.co.kr",
-        "pubDate": "2026-12-08T20:44:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
+        "title": "인디안, AI 겨울 화보",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yZjl2UTRYSS1wMHh6NE1lWlVXSzVpVHJlWlFBdl9YRjlkYUwwXzE2ZnFjWWstOThabXZBYll3a2R6UkkwS0JjVExiMmYwNVNIS0NuLUo0OU1RZlk2Q3A5WDRtdzREZ2JJV21vYXZ3?oc=5",
+        "source": "중소기업신문",
+        "pubDate": "2026-12-22T02:06:42.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "인디안, 브랜드 철학 담은 스토리텔링 화보로 겨울 스타일링 제안",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54SHYwSndLSkNlRWpGOVhWbWlEaHFfLVhucXNKemZSZDllMTAtSjJnZlFPQzlmejYxVzU2YzdkRUdndTFzUF94YU1QbWluY1UwRm85RkU1M3Ixb2VVYkN5b2JIbFhVZ3c?oc=5",
+        "source": "바끄로뉴스",
+        "pubDate": "2026-12-22T01:28:36.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "인디안, AI 스토리텔링 화보 세 번째 에피소드 공개",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1waXNQenVwZGJMMVZYQXZYcjgxZUotaEZRdHNMenpCTlI3RFJOUlB0SHBkcGM1RHNobGJESzdrT1VfLXcwRGNsUXNpN1lNby0zR2x2aTBJU09CaUQ5bEd0amx6X01ZZi01NkVV0gFvQVVfeXFMT3llWHVGMlhseDk3NUMteTJvb0d5VXlsT2JXS0x1Rm82TlFFSjlGYXhFb0F1V3BXdmZ6ZmR3cE1qRGRXZHMyT3RYYW1KRVR4MWt4ZkJ4MnhrSFlMNmFGMjVIV0dRVjA4UGdOYXBBdzJV?oc=5",
+        "source": "한스경제",
+        "pubDate": "2026-12-22T00:29:42.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "[똑똑한패션&케어] 삼성물산 패션 르메르, 알로, 블랙야크 키즈, 세정 웰메이드, 하이모레이디, 지그재그, 영원무역",
@@ -868,43 +452,14 @@
         "events": []
       },
       {
-        "title": "웰메이드 \"감사한 마음을 옷 한 벌에\"",
-        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502155",
-        "source": "enewstoday.co.kr",
-        "pubDate": "2026-12-08T08:35:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "연말 선물 수요 잡는 세정 웰메이드…인디안·데일리스트 겨울 의류 큐...",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600781011465",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "2026-12-08T08:16:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
-      }
-    ],
-    "브렌우드": [],
-    "테일던": [
-      {
-        "title": "하고하우스 마뗑킴, 고객과 함께 만든 ‘아일렛 볼캡’ 흥행",
-        "link": "https://sports.khan.co.kr/article/202612180523003?pt=nv",
-        "source": "sports.khan.co.kr",
-        "pubDate": "2026-12-17T20:25:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "옷 하나로 캐주얼 데일리룩부터 연말 모임룩까지···패션업계, ‘리버...",
-        "link": "https://sports.khan.co.kr/article/202612150838003?pt=nv",
-        "source": "sports.khan.co.kr",
-        "pubDate": "2026-12-14T23:39:00.000Z",
+        "title": "웰메이드, 세정몰 연말 기획전…인디안·데일리스트 최대 50% 할인",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MVV9HQ25HZEpxMFhZaFdidjZ1dk9YcjN2Vi13S3EwVDE0YVhWWndKVWp1ZjB6WWpKN1dlcU1HQ09qUTcxbDY0MzhLQkRCeFkwRnJuTU5adkRZMEI1ODhHVXZnaEFFSzN4X1Jtbg?oc=5",
+        "source": "뉴스탭",
+        "pubDate": "2026-12-08T08:00:00.000Z",
         "sentiment": "positive",
         "events": []
       }
     ],
-    "킨록앤더슨": []
+    "PAT": []
   }
 }

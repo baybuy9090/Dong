@@ -25,7 +25,8 @@ test('3사 백화점 전 점포(롯데 31·현대 13·신세계 13)를 고유 ID
 test('모든 관리 브랜드에 매칭 패턴이 있고 TD·캐주얼 두 구분으로 나뉜다', () => {
   assert.deepEqual(Object.keys(CONFIG.brandTiers), ['TD', '캐주얼']);
   assert.deepEqual([...CONFIG.brands].sort(), Object.keys(BRAND_PATTERNS).sort());
-  ['폴로', '라코스테', '빈폴', '헤지스', '헨리코튼', '에디션', '페라로밀라노'].forEach(brand => assert.ok(CONFIG.brands.includes(brand)));
+  assert.deepEqual(CONFIG.brandTiers.TD, ['폴로', '빈폴', '라코스테', '헤지스', '타미힐피거', '헨리코튼', '올젠', '브룩스브라더스', '노매뉴얼', '에스피오나지']);
+  assert.deepEqual(CONFIG.brandTiers['캐주얼'], ['갤럭시라이프스타일', '페라로밀라노', '에디션', '웰메이드', 'PAT']);
 });
 
 test('공식 매장명 표기 변형을 같은 브랜드로 인식한다', () => {
@@ -33,12 +34,13 @@ test('공식 매장명 표기 변형을 같은 브랜드로 인식한다', () =>
     '폴로(남성)': ['폴로'], '폴로 랄프 로렌': ['폴로'], '폴로 랄프로렌 맨': ['폴로'], '폴로 남성': ['폴로'],
     '라코스떼': ['라코스테'], '라코스테(남성)': ['라코스테'], '빈폴 남성': ['빈폴'], '헤지스 남성': ['헤지스'],
     '헨리코튼/남성캐주얼': ['헨리코튼'], '타미힐피거 종합관': ['타미힐피거'], '브룩스 브라더스': ['브룩스브라더스'],
-    '에디션 센서빌리티': ['에디션'], '프랑코페라로': ['페라로밀라노'], 'R.지오지아': ['지오지아'], 'RZ': ['지오지아'],
-    '리얼 지오지아': ['지오지아'], '갤럭시캐주얼': ['갤럭시라이프스타일'], '웰메이드 리에이블': ['웰메이드'],
-    '킨록 바이 킨록앤더슨': ['킨록앤더슨'], '앤드지by지오지아/남성캐주얼': ['앤드지'], '시리즈/남성캐주얼': ['시리즈'],
+    '에디션 센서빌리티': ['에디션'], '프랑코페라로': ['페라로밀라노'], '올젠/남성캐주얼': ['올젠'],
+    '갤럭시캐주얼': ['갤럭시라이프스타일'], '갤럭시 라이프스타일': ['갤럭시라이프스타일'], '갤럭시라이프스타일(GLXY스튜디오)': ['갤럭시라이프스타일'],
+    '웰메이드 리에이블': ['웰메이드'], '브루노바피(웰메이드스토리)': ['웰메이드'], '인디안': ['웰메이드'],
+    '노메뉴얼': ['노매뉴얼'], '노매뉴얼': ['노매뉴얼'], '에스피오나지': ['에스피오나지'], 'PAT': ['PAT'], '피에이티(남성)': ['PAT'],
+    '에디션앤드지': ['에디션'],
   };
   Object.entries(cases).forEach(([name, expected]) => assert.deepEqual(matchBrandName(name), expected, name));
-  assert.deepEqual(matchBrandName('에디션앤드지').sort(), ['앤드지', '에디션'].sort());
 });
 
 test('여성·아동·골프·잡화 라인과 이름이 겹치는 다른 매장은 제외한다', () => {
@@ -46,9 +48,14 @@ test('여성·아동·골프·잡화 라인과 이름이 겹치는 다른 매장
     '빈폴레이디스', '빈폴 골프', '빈폴_골프', '헤지스 레이디스', '헤지스_여성', '헤지스(여성)', '헤지스 핸드백', '헤지스ACC', '헤지스홈',
     '라코스테우먼', '라코스테 우먼', '라코스테스포츠', '폴로 우먼', '폴로 랄프로렌 여성', '폴로데님', '폴로키즈',
     '타미힐피거 칠드런', '타미힐피거(여성)', '타미진', '헨리코튼(ACC)', '마스터바니에디션', '라움에디션', '먼데이에디션',
-    '랄프로렌 퍼플라벨', '지오송지오', '마스타버니에디션', '아폴로', 'RZR',
+    '랄프로렌 퍼플라벨', '마스타버니에디션', '아폴로', 'PATAGONIA', 'PATEK PHILIPPE', '갤럭시', '갤럭시 신사복',
   ].forEach(name => assert.deepEqual(matchBrandName(name), [], name));
   assert.deepEqual(matchBrands('폴로(남성)\n빈폴레이디스\n헤지스'), ['폴로', '헤지스']);
+});
+
+test('면세점과 층을 같이 쓰는 백화점 남성 매장은 인정하고 면세점 매장은 뺀다', () => {
+  assert.equal(isMensEntry({ company: '롯데', floor: '9F', floorTitle: '면세점 l 키네틱 그라운드(K-패션 전문관)', category: '남성캐주얼', name: '노매뉴얼' }), true);
+  assert.equal(isMensEntry({ company: '현대', storeId: '현대-B00120000', floor: '9F', floorTitle: '면세점 - Fashion', category: '면세점 - Fashion', name: '라코스테 (면세점)' }), false);
 });
 
 test('롯데는 남성 카테고리 매장만 집계하고 여성캐주얼의 폴로·타미힐피거는 제외한다', () => {
@@ -80,15 +87,19 @@ const hyundaiPage = `
   <h4 class="guide_cont_tit">9F 면세점 - Fashion</h4>
   <div class="section"><h5>면세점 - Fashion</h5><strong class="brand">라코스테 (면세점)</strong></div>
   <h4 class="guide_cont_tit">B1 남성패션·구두·핸드백</h4>
-  <div class="section"><h5>남성캐주얼</h5><strong class="brand">시리즈</strong></div>
+  <div class="section"><h5>남성캐주얼</h5><strong class="brand">올젠</strong></div>
+  <h4 class="guide_cont_tit">B2 스트리트 캐주얼</h4>
+  <div class="section"><h5>스트리트 캐주얼</h5><strong class="brand">노매뉴얼</strong></div>
+  <h4 class="guide_cont_tit">2F 여성패션</h4>
+  <div class="section"><h5>여성캐주얼</h5><strong class="brand">에스피오나지</strong></div>
   <div class="section"><h5>구두ㆍ핸드백</h5><strong class="brand">헤지스 ACC</strong></div>`;
 
 test('현대는 남성 층·카테고리만 보고, 성별 없는 트래디셔널은 층 이름으로 판단한다', () => {
   const entries = parseHyundaiEntries(hyundaiPage);
-  assert.equal(entries.find(entry => entry.name === '시리즈').floor, 'B1');
+  assert.equal(entries.find(entry => entry.name === '올젠').floor, 'B1');
   const found = brandsFromEntries(entries, { company: '현대', storeId: '현대-B00127000' }).sort();
-  assert.deepEqual(found, ['라코스테', '시리즈', '앤드지', '에디션', '페라로밀라노', '헤지스'].sort());
-  assert.deepEqual(hyundaiManagedFloors(hyundaiPage, '현대-B00127000').sort(), ['6', '7', 'B1'].sort());
+  assert.deepEqual(found, ['노매뉴얼', '라코스테', '올젠', '에디션', '페라로밀라노', '헤지스'].sort());
+  assert.deepEqual(hyundaiManagedFloors(hyundaiPage, '현대-B00127000').sort(), ['6', '7', 'B1', 'B2'].sort());
   assert.equal(isManagedFloor({ company: '현대', code: 'B00127000', id: '현대-B00127000' }, { floor: '7F' }), false,
     '지도 수집 전에는 관리 층을 추정하지 않는다');
 });
