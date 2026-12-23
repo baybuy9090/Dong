@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T03:44:12.130Z",
+  "lastUpdated": "2026-12-23T03:09:50.656Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 18
+    "withNews": 19
   },
   "diagnostics": [
     {
@@ -38,7 +38,7 @@
         "솔리드옴므",
         "솔리드옴므 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 9,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 11,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -193,7 +193,7 @@
         "지오송지오",
         "지오송지오 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,52 @@
   ],
   "industry": [
     {
+      "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨...",
+      "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63598",
+      "source": "fashionn.com",
+      "pubDate": "2026-12-23T02:06:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "올겨울 코트가 뜬다…재킷형부터 맥시 코트까지 판매 호조",
+      "link": "https://www.news1.kr/industry/distribution/6396268",
+      "source": "news1.kr",
+      "pubDate": "2026-12-23T01:39:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "패딩 대신 코트 찾는 소비자 늘었다...LF, 주요 브랜드 코트 매출 성장세",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145234",
+      "source": "popcornnews.net",
+      "pubDate": "2026-12-23T00:20:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "올해 패션시장 키워드 'ALCHEMISTS'...연금술사처럼 가치 창조",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=791765",
+      "source": "slist.kr",
+      "pubDate": "2026-12-22T12:46:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "[패션·잡화 트렌드] 노이스, 현대백화점 판교점서 겨울 팝업스토어 운...",
+      "link": "https://www.ibabynews.com/news/articleView.html?idxno=158712",
+      "source": "ibabynews.com",
+      "pubDate": "2026-12-22T04:08:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
       "title": "AI 네이티브 인재로의 성장 돕는다…라포랩스, 인턴 지원자 모집",
       "link": "https://www.mt.co.kr/future/2026/12/21/2026122115531332781",
       "source": "mt.co.kr",
@@ -508,50 +554,6 @@
       "pubDate": "2026-12-21T01:37:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "[공연소식] 이태원의 기원을 모티브로 한 홍민키의 ‘쑈쑈쑈: 異胎’ 폐...",
-      "link": "https://www.seoul.co.kr/news/life/2026/12/20/20261220500104?wlog_tag3=naver",
-      "source": "seoul.co.kr",
-      "pubDate": "2026-12-20T12:03:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "[현장]밀로아카이브, 안국서 패션과 F&B의 경계를 허물다",
-      "link": "http://www.ktnews.com/news/articleView.html?idxno=151057",
-      "source": "ktnews.com",
-      "pubDate": "2026-12-18T09:06:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "헤지스골프, ‘오프시즌’ 컬렉션 출시...겨울 아우터 5단계 세분화",
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229731",
-      "source": "apparelnews.co.kr",
-      "pubDate": "2026-12-18T01:26:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "협업·신제품"
-      ]
-    },
-    {
-      "title": "정유경 '10년 전문관' 결실…韓 백화점 첫 '4조 시대'",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572013",
-      "source": "joongangenews.com",
-      "pubDate": "2026-12-18T00:08:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "삼성패션연구소, 2026년 패션산업 10대 이슈 공개...키워드 '연금술사'",
-      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56135",
-      "source": "koreareport.co.kr",
-      "pubDate": "2026-12-17T15:34:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
@@ -569,20 +571,17 @@
       }
     ],
     "띠어리맨": [],
-    "솔리드옴므": [
-      {
-        "title": "K가방 아베크백, 파리 럭셔리 백화점 문턱 넘다",
-        "link": "https://www.sedaily.com/article/20127129?ref=naver",
-        "source": "sedaily.com",
-        "pubDate": "2026-12-15T22:01:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
-      }
-    ],
+    "솔리드옴므": [],
     "시스템옴므": [],
     "우영미": [
+      {
+        "title": "2027년 패션의 향방을 가늠할 일곱 가지 질문들",
+        "link": "https://www.marieclairekorea.com/fashion/2026/12/in-other-forms/?utm_source=naver&utm_medium=partnership",
+        "source": "marieclairekorea.com",
+        "pubDate": "2026-12-22T05:46:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "2027 S/S 파리 남성복 패션위크, 내년 1월 19일부터 24일까지 6일동안 개...",
         "link": "http://www.fashionn.com/board/read_new.php?table=1025&number=63567",
@@ -638,19 +637,25 @@
         "pubDate": "2026-12-16T01:53:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "K가방 아베크백, 파리 럭셔리 백화점 문턱 넘다",
-        "link": "https://www.sedaily.com/article/20127129?ref=naver",
-        "source": "sedaily.com",
-        "pubDate": "2026-12-15T22:01:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
       }
     ],
     "준지": [
+      {
+        "title": "창작의 세계를 공유하는 두 세대의 일문이답",
+        "link": "https://www.wkorea.com/2026/12/22/%ec%b0%bd%ec%9e%91%ec%9d%98-%ec%84%b8%ea%b3%84%eb%a5%bc-%ea%b3%b5%ec%9c%a0%ed%95%98%eb%8a%94-%eb%91%90-%ec%84%b8%eb%8c%80%ec%9d%98-%ec%9d%bc%eb%ac%b8%ec%9d%b4%eb%8b%b5/?utm_source=naver&utm_medium=partnership",
+        "source": "wkorea.com",
+        "pubDate": "2026-12-22T07:02:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "2027년 패션의 향방을 가늠할 일곱 가지 질문들",
+        "link": "https://www.marieclairekorea.com/fashion/2026/12/in-other-forms/?utm_source=naver&utm_medium=partnership",
+        "source": "marieclairekorea.com",
+        "pubDate": "2026-12-22T05:46:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "삼성패션연구소, 내년 국내 패션시장 2.2% 성장 전망",
         "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142836",
@@ -665,18 +670,6 @@
         ]
       },
       {
-        "title": "삼성물산 패션,'연금술사'가 2027 패션 이끈다",
-        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096320",
-        "source": "shinailbo.co.kr",
-        "pubDate": "2026-12-17T02:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "입점·유통",
-          "리뉴얼·확장"
-        ]
-      },
-      {
         "title": "[Biz 포커스] 옷보다 취향, 상품보다 경험…2026 패션업계, 새로운 성장...",
         "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103375",
         "source": "newsian.co.kr",
@@ -686,32 +679,6 @@
           "입점·유통",
           "리뉴얼·확장",
           "실적·성장"
-        ]
-      },
-      {
-        "title": "혜리 울컥하게 한 패션 서바이벌 '스타일 워즈' 종영",
-        "link": "https://www.bntnews.co.kr/article/view/bnt202612140143",
-        "source": "bntnews.co.kr",
-        "pubDate": "2026-12-14T00:44:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "Beyond Fashion: Collecting Culture and the Art of Everyday Style [KDF Tre...",
-        "link": "http://www.kdfnews.com/news/articleView.html?idxno=192178",
-        "source": "kdfnews.com",
-        "pubDate": "2026-12-11T08:20:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "나이스고스트클럽의 ‘이토 준지 x 산리오캐릭터즈’ 협업 컬렉션",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHBlSUNKT1N6aHRMdXZzMEl2RE5NVldlSFltUkpMai1tV3M0WE04aTFfRlR4Y2NXcmRqNjdqWGZpNTVmUkNjM3BKMWtfaGJTR3NjdHNPMW1rWU9YbXlTRk9lTEFsSzVfdkVkalQxQ0FNRmwxd3hEUmFxOF8zd290ZjV0bnBieFN5VEJR?oc=5",
-        "source": "아이즈매거진 | eyesmag",
-        "pubDate": "2026-12-08T08:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
         ]
       }
     ],
@@ -764,6 +731,14 @@
         "link": "https://biz.chosun.com/distribution/fashion-beauty/2026/12/20/OHBBIBL6TZFX3D3GUOJFPLH3JA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
         "source": "biz.chosun.com",
         "pubDate": "2026-12-19T21:01:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
+        "source": "PAP Magazine",
+        "pubDate": "2026-12-16T00:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -871,16 +846,6 @@
         "pubDate": "2026-12-21T07:00:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "남성복, 겨울 특수 무색…지오송지오·트루젠만 성장",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150775",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-08T08:46:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "바버": [
@@ -914,6 +879,76 @@
     "산드로옴므": [],
     "알레그리": [
       {
+        "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63598",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-23T02:06:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "올겨울 코트가 뜬다…재킷형부터 맥시 코트까지 판매 호조",
+        "link": "https://www.news1.kr/industry/distribution/6396268",
+        "source": "news1.kr",
+        "pubDate": "2026-12-23T01:39:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF, 패딩 중심 겨울 아우터 시장서 코트 판매 확대",
+        "link": "https://www.lawissue.co.kr/view.php?ud=2026122310282585204ead0791_12",
+        "source": "lawissue.co.kr",
+        "pubDate": "2026-12-23T01:30:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "패딩 일색 겨울 패션에 코트의 귀환… LF, 프리미엄 수요 잡는다",
+        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733965",
+        "source": "the-biz.co.kr",
+        "pubDate": "2026-12-23T01:12:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "패딩 대신 코트…올겨울 LF 주요 브랜드 코트 매출 '껑충'",
+        "link": "https://www.dailian.co.kr/news/view/1730835/?sc=Naver",
+        "source": "dailian.co.kr",
+        "pubDate": "2026-12-23T01:00:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[Weekly 패션] 신성통상 탑텐·무신사·LF",
+        "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822806",
+        "source": "startuptoday.co.kr",
+        "pubDate": "2026-12-23T00:50:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF 닥스 재킷형 코트 매출 3배…질스튜어트뉴욕도 64%↑",
+        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516997",
+        "source": "pinpointnews.co.kr",
+        "pubDate": "2026-12-22T23:36:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "가제타 델로 스포르트 1면: 아모링 출발, 알레그리 잔류",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrb2hYUE83Y2tKNmQ5VTlFOVd6R1NEcUlWTnpsME1JVHNtSllpdU5aYk1lcWZtX3hfekkzcUx1SGJ2U3NQNWtqQUowNmV3QkpaMTk1a2l6TQ?oc=5",
         "source": "懂球帝",
@@ -922,7 +957,66 @@
         "events": []
       }
     ],
-    "질스튜어트뉴욕": [],
+    "질스튜어트뉴욕": [
+      {
+        "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63598",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-23T02:06:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "올겨울 코트가 뜬다…재킷형부터 맥시 코트까지 판매 호조",
+        "link": "https://www.news1.kr/industry/distribution/6396268",
+        "source": "news1.kr",
+        "pubDate": "2026-12-23T01:39:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF, 패딩 중심 겨울 아우터 시장서 코트 판매 확대",
+        "link": "https://www.lawissue.co.kr/view.php?ud=2026122310282585204ead0791_12",
+        "source": "lawissue.co.kr",
+        "pubDate": "2026-12-23T01:30:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "패딩 일색 겨울 패션에 코트의 귀환… LF, 프리미엄 수요 잡는다",
+        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733965",
+        "source": "the-biz.co.kr",
+        "pubDate": "2026-12-23T01:12:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[Weekly 패션] 신성통상 탑텐·무신사·LF",
+        "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822806",
+        "source": "startuptoday.co.kr",
+        "pubDate": "2026-12-23T00:50:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "LF 닥스 재킷형 코트 매출 3배…질스튜어트뉴욕도 64%↑",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0STg1RW9MS1BDMERIbHhDenZzRXhfYXJPWnVzWEtUMHF1bFpYU1FJTnJGOWR5em9GbEQ4S2RBU2dIaEJBN0tNMndzeUJnOXN6WjF4UXA5REVTdk9WTVZsUEpwVzk0T1FjdWxfX3FzcnRXMnfSAXdBVV95cUxPUUJjMjRIMTNRb3Vwb29yQW5nTXhCVVZmaHhLVUE5cEE0a3BxMXVQR3oxajRoTGNsb3NKczlDbWtyUEQ2QnQ3OGdpcGpWYnNickpLYmxQdWdESUpDOE8zS01Yb09GdDFuT0JTQjB4Q0NVZDY2U1JzUQ?oc=5",
+        "source": "핀포인트뉴스",
+        "pubDate": "2026-12-22T23:36:03.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      }
+    ],
     "아스페시": [
       {
         "title": "[포토]\"무스너클 30% 할인\"…한섬, 해외패션 시즌 오프",
@@ -992,7 +1086,16 @@
     "수트서플라이": [],
     "슬로웨어": [],
     "지제로": [],
-    "POTTERY": [],
+    "POTTERY": [
+      {
+        "title": "포터리 울 아가일 니트 홀리데이 에디션, 컬러와 기프트 패키징",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1RuNFBmWkFzdVlPZ0ZQMDNObkRUMkd1ZGZCaVhiczJveExUR09XcHJYUTZVVGtQdkRtY2FQcXBTYk9EWXAwdTdHXzJUNW10ZE5tS0N6QjA5VjhnLXJtXzV6OVkxX3NNZ29Fa19rYUZXc0VNcnlCbVNrdU5nQUtfc3Rjcw?oc=5",
+        "source": "PAP Magazine",
+        "pubDate": "2026-12-10T08:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
     "캡틴선샤인": [],
     "PAF": [
       {
