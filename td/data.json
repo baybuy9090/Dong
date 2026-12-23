@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:10:36.500Z",
+  "lastUpdated": "2026-12-23T06:22:16.467Z",
   "comparisonAsOf": "2026-12-22 최초 수집",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-12-22 최초 수집",
@@ -7,353 +7,232 @@
     "new": 0,
     "exit": 0,
     "pending": 0,
-    "stale": 0
+    "stale": 406
   },
   "health": {
-    "status": "ok",
-    "issues": []
+    "status": "degraded",
+    "issues": [
+      "롯데 수집 품질 게이트 실패: 정상 0/300, 이상 지점 31/31",
+      "신세계 수집 품질 게이트 실패: 정상 0/106, 이상 지점 13/13"
+    ]
   },
   "diagnostics": [
     {
       "storeId": "롯데-0001",
       "company": "롯데",
       "store": "본점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 21,
-      "failedPages": 0,
-      "expectedPages": 21,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0002",
       "company": "롯데",
       "store": "잠실점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 16,
-      "failedPages": 0,
-      "expectedPages": 16,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0348",
       "company": "롯데",
       "store": "잠실에비뉴엘",
-      "status": "ok",
-      "brands": 1,
-      "successfulPages": 7,
-      "failedPages": 0,
-      "expectedPages": 7,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0013",
       "company": "롯데",
       "store": "강남점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 9,
-      "failedPages": 0,
-      "expectedPages": 9,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0028",
       "company": "롯데",
       "store": "건대스타시티점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0006",
       "company": "롯데",
       "store": "관악점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 14,
-      "failedPages": 0,
-      "expectedPages": 14,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0340",
       "company": "롯데",
       "store": "김포공항점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 8,
-      "failedPages": 0,
-      "expectedPages": 8,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0022",
       "company": "롯데",
       "store": "노원점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0026",
       "company": "롯데",
       "store": "미아점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0010",
       "company": "롯데",
       "store": "영등포",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 12,
-      "failedPages": 0,
-      "expectedPages": 12,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0004",
       "company": "롯데",
       "store": "청량리",
-      "status": "ok",
-      "brands": 12,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0344",
       "company": "롯데",
       "store": "인천점",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 9,
-      "failedPages": 0,
-      "expectedPages": 9,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0399",
       "company": "롯데",
       "store": "동탄점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 13,
-      "failedPages": 0,
-      "expectedPages": 13,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0335",
       "company": "롯데",
       "store": "구리점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0349",
       "company": "롯데",
       "store": "수원점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 15,
-      "failedPages": 0,
-      "expectedPages": 15,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (15/15)"
     },
     {
       "storeId": "롯데-0336",
       "company": "롯데",
       "store": "안산점",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0011",
       "company": "롯데",
       "store": "일산",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 13,
-      "failedPages": 0,
-      "expectedPages": 13,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0334",
       "company": "롯데",
       "store": "중동점",
-      "status": "ok",
-      "brands": 12,
-      "successfulPages": 12,
-      "failedPages": 0,
-      "expectedPages": 12,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0341",
       "company": "롯데",
       "store": "평촌점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 18,
-      "failedPages": 0,
-      "expectedPages": 18,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0005",
       "company": "롯데",
       "store": "부산본점",
-      "status": "ok",
-      "brands": 12,
-      "successfulPages": 20,
-      "failedPages": 0,
-      "expectedPages": 20,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (14/14)"
     },
     {
       "storeId": "롯데-0333",
       "company": "롯데",
       "store": "광복점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 14,
-      "failedPages": 0,
-      "expectedPages": 14,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0016",
       "company": "롯데",
       "store": "동래점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 12,
-      "failedPages": 0,
-      "expectedPages": 12,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0027",
       "company": "롯데",
       "store": "센텀시티점",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 11,
-      "failedPages": 0,
-      "expectedPages": 11,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0007",
       "company": "롯데",
       "store": "광주점",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 12,
-      "failedPages": 0,
-      "expectedPages": 12,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0023",
       "company": "롯데",
       "store": "대구점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 13,
-      "failedPages": 0,
-      "expectedPages": 13,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0024",
       "company": "롯데",
       "store": "상인점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 13,
-      "failedPages": 0,
-      "expectedPages": 13,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0012",
       "company": "롯데",
       "store": "대전점",
-      "status": "ok",
-      "brands": 12,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0015",
       "company": "롯데",
       "store": "울산점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 9,
-      "failedPages": 0,
-      "expectedPages": 9,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0025",
       "company": "롯데",
       "store": "전주점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 10,
-      "failedPages": 0,
-      "expectedPages": 10,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0017",
       "company": "롯데",
       "store": "창원점",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 7,
-      "failedPages": 0,
-      "expectedPages": 7,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "롯데-0014",
       "company": "롯데",
       "store": "포항점",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 13,
-      "failedPages": 0,
-      "expectedPages": 13,
-      "source": "browser"
+      "status": "error",
+      "error": "모든 층 호출 실패 (10/10)"
     },
     {
       "storeId": "현대-B00142000",
@@ -489,131 +368,92 @@
       "storeId": "신세계-SC00002",
       "company": "신세계",
       "store": "강남",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00002\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00006",
       "company": "신세계",
       "store": "광주",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00011",
       "company": "신세계",
       "store": "김해",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00011\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00013",
       "company": "신세계",
       "store": "대구",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00013\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00060",
       "company": "신세계",
       "store": "대전",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00060\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00005",
       "company": "신세계",
       "store": "마산",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00005\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00001",
       "company": "신세계",
       "store": "본점",
-      "status": "ok",
-      "brands": 4,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00001\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00008",
       "company": "신세계",
       "store": "센텀",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00010",
       "company": "신세계",
       "store": "의정부",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00009",
       "company": "신세계",
       "store": "천안아산",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00003",
       "company": "신세계",
       "store": "타임스퀘어",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00003\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00012",
       "company": "신세계",
       "store": "하남",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00012\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00007",
       "company": "신세계",
       "store": "경기",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00007\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     }
   ],
   "supplementarySources": {},
@@ -624,8 +464,9 @@
       "storeId": "롯데-0001",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -633,8 +474,9 @@
       "storeId": "롯데-0001",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -642,8 +484,9 @@
       "storeId": "롯데-0001",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -651,8 +494,9 @@
       "storeId": "롯데-0001",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -660,8 +504,9 @@
       "storeId": "롯데-0001",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -669,8 +514,9 @@
       "storeId": "롯데-0001",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -678,8 +524,9 @@
       "storeId": "롯데-0001",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -687,8 +534,9 @@
       "storeId": "롯데-0001",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -696,8 +544,9 @@
       "storeId": "롯데-0002",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -705,8 +554,9 @@
       "storeId": "롯데-0002",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -714,8 +564,9 @@
       "storeId": "롯데-0002",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -723,8 +574,9 @@
       "storeId": "롯데-0002",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -732,8 +584,9 @@
       "storeId": "롯데-0002",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -741,8 +594,9 @@
       "storeId": "롯데-0002",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -750,8 +604,9 @@
       "storeId": "롯데-0002",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -759,8 +614,9 @@
       "storeId": "롯데-0002",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -768,8 +624,9 @@
       "storeId": "롯데-0002",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -777,8 +634,9 @@
       "storeId": "롯데-0002",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -786,8 +644,9 @@
       "storeId": "롯데-0348",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -795,8 +654,9 @@
       "storeId": "롯데-0013",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -804,8 +664,9 @@
       "storeId": "롯데-0013",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -813,8 +674,9 @@
       "storeId": "롯데-0013",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -822,8 +684,9 @@
       "storeId": "롯데-0013",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -831,8 +694,9 @@
       "storeId": "롯데-0013",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -840,8 +704,9 @@
       "storeId": "롯데-0013",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -849,8 +714,9 @@
       "storeId": "롯데-0013",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -858,8 +724,9 @@
       "storeId": "롯데-0013",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -867,8 +734,9 @@
       "storeId": "롯데-0013",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -876,8 +744,9 @@
       "storeId": "롯데-0013",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -885,8 +754,9 @@
       "storeId": "롯데-0028",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -894,8 +764,9 @@
       "storeId": "롯데-0028",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -903,8 +774,9 @@
       "storeId": "롯데-0028",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -912,8 +784,9 @@
       "storeId": "롯데-0028",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -921,8 +794,9 @@
       "storeId": "롯데-0028",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -930,8 +804,9 @@
       "storeId": "롯데-0028",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -939,8 +814,9 @@
       "storeId": "롯데-0028",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -948,8 +824,9 @@
       "storeId": "롯데-0028",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -957,8 +834,9 @@
       "storeId": "롯데-0028",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -966,8 +844,9 @@
       "storeId": "롯데-0028",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -975,8 +854,9 @@
       "storeId": "롯데-0006",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -984,8 +864,9 @@
       "storeId": "롯데-0006",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -993,8 +874,9 @@
       "storeId": "롯데-0006",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1002,8 +884,9 @@
       "storeId": "롯데-0006",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1011,8 +894,9 @@
       "storeId": "롯데-0006",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1020,8 +904,9 @@
       "storeId": "롯데-0006",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1029,8 +914,9 @@
       "storeId": "롯데-0006",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1038,8 +924,9 @@
       "storeId": "롯데-0006",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1047,8 +934,9 @@
       "storeId": "롯데-0340",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1056,8 +944,9 @@
       "storeId": "롯데-0340",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1065,8 +954,9 @@
       "storeId": "롯데-0340",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1074,8 +964,9 @@
       "storeId": "롯데-0340",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1083,8 +974,9 @@
       "storeId": "롯데-0340",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1092,8 +984,9 @@
       "storeId": "롯데-0340",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1101,8 +994,9 @@
       "storeId": "롯데-0340",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1110,8 +1004,9 @@
       "storeId": "롯데-0340",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1119,8 +1014,9 @@
       "storeId": "롯데-0340",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1128,8 +1024,9 @@
       "storeId": "롯데-0340",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1137,8 +1034,9 @@
       "storeId": "롯데-0340",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1146,8 +1044,9 @@
       "storeId": "롯데-0022",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1155,8 +1054,9 @@
       "storeId": "롯데-0022",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1164,8 +1064,9 @@
       "storeId": "롯데-0022",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1173,8 +1074,9 @@
       "storeId": "롯데-0022",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1182,8 +1084,9 @@
       "storeId": "롯데-0022",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1191,8 +1094,9 @@
       "storeId": "롯데-0022",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1200,8 +1104,9 @@
       "storeId": "롯데-0022",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1209,8 +1114,9 @@
       "storeId": "롯데-0022",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1218,8 +1124,9 @@
       "storeId": "롯데-0022",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1227,8 +1134,9 @@
       "storeId": "롯데-0026",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1236,8 +1144,9 @@
       "storeId": "롯데-0026",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1245,8 +1154,9 @@
       "storeId": "롯데-0026",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1254,8 +1164,9 @@
       "storeId": "롯데-0026",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1263,8 +1174,9 @@
       "storeId": "롯데-0026",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1272,8 +1184,9 @@
       "storeId": "롯데-0026",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1281,8 +1194,9 @@
       "storeId": "롯데-0026",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1290,8 +1204,9 @@
       "storeId": "롯데-0026",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1299,8 +1214,9 @@
       "storeId": "롯데-0026",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1308,8 +1224,9 @@
       "storeId": "롯데-0010",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1317,8 +1234,9 @@
       "storeId": "롯데-0010",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1326,8 +1244,9 @@
       "storeId": "롯데-0010",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1335,8 +1254,9 @@
       "storeId": "롯데-0010",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1344,8 +1264,9 @@
       "storeId": "롯데-0010",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1353,8 +1274,9 @@
       "storeId": "롯데-0010",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1362,8 +1284,9 @@
       "storeId": "롯데-0010",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1371,8 +1294,9 @@
       "storeId": "롯데-0010",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1380,8 +1304,9 @@
       "storeId": "롯데-0010",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1389,8 +1314,9 @@
       "storeId": "롯데-0010",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1398,8 +1324,9 @@
       "storeId": "롯데-0010",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1407,8 +1334,9 @@
       "storeId": "롯데-0004",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1416,8 +1344,9 @@
       "storeId": "롯데-0004",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1425,8 +1354,9 @@
       "storeId": "롯데-0004",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1434,8 +1364,9 @@
       "storeId": "롯데-0004",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1443,8 +1374,9 @@
       "storeId": "롯데-0004",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1452,8 +1384,9 @@
       "storeId": "롯데-0004",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1461,8 +1394,9 @@
       "storeId": "롯데-0004",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1470,8 +1404,9 @@
       "storeId": "롯데-0004",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1479,8 +1414,9 @@
       "storeId": "롯데-0004",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1488,8 +1424,9 @@
       "storeId": "롯데-0004",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1497,8 +1434,9 @@
       "storeId": "롯데-0004",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1506,8 +1444,9 @@
       "storeId": "롯데-0004",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1515,8 +1454,9 @@
       "storeId": "롯데-0344",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1524,8 +1464,9 @@
       "storeId": "롯데-0344",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1533,8 +1474,9 @@
       "storeId": "롯데-0344",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1542,8 +1484,9 @@
       "storeId": "롯데-0344",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1551,8 +1494,9 @@
       "storeId": "롯데-0344",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1560,8 +1504,9 @@
       "storeId": "롯데-0344",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1569,8 +1514,9 @@
       "storeId": "롯데-0344",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1578,8 +1524,9 @@
       "storeId": "롯데-0399",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1587,8 +1534,9 @@
       "storeId": "롯데-0399",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1596,8 +1544,9 @@
       "storeId": "롯데-0399",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1605,8 +1554,9 @@
       "storeId": "롯데-0399",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1614,8 +1564,9 @@
       "storeId": "롯데-0399",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1623,8 +1574,9 @@
       "storeId": "롯데-0399",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1632,8 +1584,9 @@
       "storeId": "롯데-0399",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1641,8 +1594,9 @@
       "storeId": "롯데-0399",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1650,8 +1604,9 @@
       "storeId": "롯데-0335",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1659,8 +1614,9 @@
       "storeId": "롯데-0335",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1668,8 +1624,9 @@
       "storeId": "롯데-0335",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1677,8 +1634,9 @@
       "storeId": "롯데-0335",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1686,8 +1644,9 @@
       "storeId": "롯데-0335",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1695,8 +1654,9 @@
       "storeId": "롯데-0335",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1704,8 +1664,9 @@
       "storeId": "롯데-0335",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1713,8 +1674,9 @@
       "storeId": "롯데-0335",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1722,8 +1684,9 @@
       "storeId": "롯데-0335",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1731,8 +1694,9 @@
       "storeId": "롯데-0335",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1740,8 +1704,9 @@
       "storeId": "롯데-0349",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1749,8 +1714,9 @@
       "storeId": "롯데-0349",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1758,8 +1724,9 @@
       "storeId": "롯데-0349",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1767,8 +1734,9 @@
       "storeId": "롯데-0349",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1776,8 +1744,9 @@
       "storeId": "롯데-0349",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1785,8 +1754,9 @@
       "storeId": "롯데-0349",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1794,8 +1764,9 @@
       "storeId": "롯데-0349",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1803,8 +1774,9 @@
       "storeId": "롯데-0349",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1812,8 +1784,9 @@
       "storeId": "롯데-0349",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1821,8 +1794,9 @@
       "storeId": "롯데-0336",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1830,8 +1804,9 @@
       "storeId": "롯데-0336",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1839,8 +1814,9 @@
       "storeId": "롯데-0336",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1848,8 +1824,9 @@
       "storeId": "롯데-0336",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1857,8 +1834,9 @@
       "storeId": "롯데-0336",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1866,8 +1844,9 @@
       "storeId": "롯데-0336",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1875,8 +1854,9 @@
       "storeId": "롯데-0336",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1884,8 +1864,9 @@
       "storeId": "롯데-0011",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1893,8 +1874,9 @@
       "storeId": "롯데-0011",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1902,8 +1884,9 @@
       "storeId": "롯데-0011",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1911,8 +1894,9 @@
       "storeId": "롯데-0011",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1920,8 +1904,9 @@
       "storeId": "롯데-0011",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1929,8 +1914,9 @@
       "storeId": "롯데-0011",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1938,8 +1924,9 @@
       "storeId": "롯데-0011",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1947,8 +1934,9 @@
       "storeId": "롯데-0011",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1956,8 +1944,9 @@
       "storeId": "롯데-0011",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1965,8 +1954,9 @@
       "storeId": "롯데-0011",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1974,8 +1964,9 @@
       "storeId": "롯데-0011",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1983,8 +1974,9 @@
       "storeId": "롯데-0334",
       "brand": "PAT",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -1992,8 +1984,9 @@
       "storeId": "롯데-0334",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2001,8 +1994,9 @@
       "storeId": "롯데-0334",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2010,8 +2004,9 @@
       "storeId": "롯데-0334",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2019,8 +2014,9 @@
       "storeId": "롯데-0334",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2028,8 +2024,9 @@
       "storeId": "롯데-0334",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2037,8 +2034,9 @@
       "storeId": "롯데-0334",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2046,8 +2044,9 @@
       "storeId": "롯데-0334",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2055,8 +2054,9 @@
       "storeId": "롯데-0334",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2064,8 +2064,9 @@
       "storeId": "롯데-0334",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2073,8 +2074,9 @@
       "storeId": "롯데-0334",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2082,8 +2084,9 @@
       "storeId": "롯데-0334",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2091,8 +2094,9 @@
       "storeId": "롯데-0341",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2100,8 +2104,9 @@
       "storeId": "롯데-0341",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2109,8 +2114,9 @@
       "storeId": "롯데-0341",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2118,8 +2124,9 @@
       "storeId": "롯데-0341",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2127,8 +2134,9 @@
       "storeId": "롯데-0341",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2136,8 +2144,9 @@
       "storeId": "롯데-0341",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2145,8 +2154,9 @@
       "storeId": "롯데-0341",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2154,8 +2164,9 @@
       "storeId": "롯데-0341",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2163,8 +2174,9 @@
       "storeId": "롯데-0341",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2172,8 +2184,9 @@
       "storeId": "롯데-0341",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2181,8 +2194,9 @@
       "storeId": "롯데-0341",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2190,8 +2204,9 @@
       "storeId": "롯데-0005",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2199,8 +2214,9 @@
       "storeId": "롯데-0005",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2208,8 +2224,9 @@
       "storeId": "롯데-0005",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2217,8 +2234,9 @@
       "storeId": "롯데-0005",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2226,8 +2244,9 @@
       "storeId": "롯데-0005",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2235,8 +2254,9 @@
       "storeId": "롯데-0005",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2244,8 +2264,9 @@
       "storeId": "롯데-0005",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2253,8 +2274,9 @@
       "storeId": "롯데-0005",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2262,8 +2284,9 @@
       "storeId": "롯데-0005",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2271,8 +2294,9 @@
       "storeId": "롯데-0005",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2280,8 +2304,9 @@
       "storeId": "롯데-0005",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2289,8 +2314,9 @@
       "storeId": "롯데-0005",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2298,8 +2324,9 @@
       "storeId": "롯데-0333",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2307,8 +2334,9 @@
       "storeId": "롯데-0333",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2316,8 +2344,9 @@
       "storeId": "롯데-0333",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2325,8 +2354,9 @@
       "storeId": "롯데-0333",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2334,8 +2364,9 @@
       "storeId": "롯데-0333",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2343,8 +2374,9 @@
       "storeId": "롯데-0333",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2352,8 +2384,9 @@
       "storeId": "롯데-0333",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2361,8 +2394,9 @@
       "storeId": "롯데-0333",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2370,8 +2404,9 @@
       "storeId": "롯데-0333",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2379,8 +2414,9 @@
       "storeId": "롯데-0333",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2388,8 +2424,9 @@
       "storeId": "롯데-0333",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2397,8 +2434,9 @@
       "storeId": "롯데-0016",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2406,8 +2444,9 @@
       "storeId": "롯데-0016",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2415,8 +2454,9 @@
       "storeId": "롯데-0016",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2424,8 +2464,9 @@
       "storeId": "롯데-0016",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2433,8 +2474,9 @@
       "storeId": "롯데-0016",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2442,8 +2484,9 @@
       "storeId": "롯데-0016",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2451,8 +2494,9 @@
       "storeId": "롯데-0016",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2460,8 +2504,9 @@
       "storeId": "롯데-0016",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2469,8 +2514,9 @@
       "storeId": "롯데-0016",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2478,8 +2524,9 @@
       "storeId": "롯데-0016",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2487,8 +2534,9 @@
       "storeId": "롯데-0016",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2496,8 +2544,9 @@
       "storeId": "롯데-0027",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2505,8 +2554,9 @@
       "storeId": "롯데-0027",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2514,8 +2564,9 @@
       "storeId": "롯데-0027",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2523,8 +2574,9 @@
       "storeId": "롯데-0027",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2532,8 +2584,9 @@
       "storeId": "롯데-0027",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2541,8 +2594,9 @@
       "storeId": "롯데-0027",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2550,8 +2604,9 @@
       "storeId": "롯데-0027",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2559,8 +2614,9 @@
       "storeId": "롯데-0027",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2568,8 +2624,9 @@
       "storeId": "롯데-0007",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2577,8 +2634,9 @@
       "storeId": "롯데-0007",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2586,8 +2644,9 @@
       "storeId": "롯데-0007",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2595,8 +2654,9 @@
       "storeId": "롯데-0007",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2604,8 +2664,9 @@
       "storeId": "롯데-0007",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2613,8 +2674,9 @@
       "storeId": "롯데-0007",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2622,8 +2684,9 @@
       "storeId": "롯데-0007",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2631,8 +2694,9 @@
       "storeId": "롯데-0007",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2640,8 +2704,9 @@
       "storeId": "롯데-0007",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2649,8 +2714,9 @@
       "storeId": "롯데-0007",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2658,8 +2724,9 @@
       "storeId": "롯데-0023",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2667,8 +2734,9 @@
       "storeId": "롯데-0023",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2676,8 +2744,9 @@
       "storeId": "롯데-0023",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2685,8 +2754,9 @@
       "storeId": "롯데-0023",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2694,8 +2764,9 @@
       "storeId": "롯데-0023",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2703,8 +2774,9 @@
       "storeId": "롯데-0023",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2712,8 +2784,9 @@
       "storeId": "롯데-0023",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2721,8 +2794,9 @@
       "storeId": "롯데-0023",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2730,8 +2804,9 @@
       "storeId": "롯데-0023",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2739,8 +2814,9 @@
       "storeId": "롯데-0023",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2748,8 +2824,9 @@
       "storeId": "롯데-0023",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2757,8 +2834,9 @@
       "storeId": "롯데-0024",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2766,8 +2844,9 @@
       "storeId": "롯데-0024",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2775,8 +2854,9 @@
       "storeId": "롯데-0024",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2784,8 +2864,9 @@
       "storeId": "롯데-0024",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2793,8 +2874,9 @@
       "storeId": "롯데-0024",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2802,8 +2884,9 @@
       "storeId": "롯데-0024",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2811,8 +2894,9 @@
       "storeId": "롯데-0024",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2820,8 +2904,9 @@
       "storeId": "롯데-0024",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2829,8 +2914,9 @@
       "storeId": "롯데-0024",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2838,8 +2924,9 @@
       "storeId": "롯데-0024",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2847,8 +2934,9 @@
       "storeId": "롯데-0024",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2856,8 +2944,9 @@
       "storeId": "롯데-0012",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2865,8 +2954,9 @@
       "storeId": "롯데-0012",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2874,8 +2964,9 @@
       "storeId": "롯데-0012",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2883,8 +2974,9 @@
       "storeId": "롯데-0012",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2892,8 +2984,9 @@
       "storeId": "롯데-0012",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2901,8 +2994,9 @@
       "storeId": "롯데-0012",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2910,8 +3004,9 @@
       "storeId": "롯데-0012",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2919,8 +3014,9 @@
       "storeId": "롯데-0012",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2928,8 +3024,9 @@
       "storeId": "롯데-0012",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2937,8 +3034,9 @@
       "storeId": "롯데-0012",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2946,8 +3044,9 @@
       "storeId": "롯데-0012",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2955,8 +3054,9 @@
       "storeId": "롯데-0012",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2964,8 +3064,9 @@
       "storeId": "롯데-0015",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2973,8 +3074,9 @@
       "storeId": "롯데-0015",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2982,8 +3084,9 @@
       "storeId": "롯데-0015",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -2991,8 +3094,9 @@
       "storeId": "롯데-0015",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3000,8 +3104,9 @@
       "storeId": "롯데-0015",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3009,8 +3114,9 @@
       "storeId": "롯데-0015",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3018,8 +3124,9 @@
       "storeId": "롯데-0015",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3027,8 +3134,9 @@
       "storeId": "롯데-0015",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3036,8 +3144,9 @@
       "storeId": "롯데-0015",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3045,8 +3154,9 @@
       "storeId": "롯데-0025",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3054,8 +3164,9 @@
       "storeId": "롯데-0025",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3063,8 +3174,9 @@
       "storeId": "롯데-0025",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3072,8 +3184,9 @@
       "storeId": "롯데-0025",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3081,8 +3194,9 @@
       "storeId": "롯데-0025",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3090,8 +3204,9 @@
       "storeId": "롯데-0025",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3099,8 +3214,9 @@
       "storeId": "롯데-0025",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3108,8 +3224,9 @@
       "storeId": "롯데-0025",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3117,8 +3234,9 @@
       "storeId": "롯데-0025",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3126,8 +3244,9 @@
       "storeId": "롯데-0025",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3135,8 +3254,9 @@
       "storeId": "롯데-0025",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3144,8 +3264,9 @@
       "storeId": "롯데-0017",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3153,8 +3274,9 @@
       "storeId": "롯데-0017",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3162,8 +3284,9 @@
       "storeId": "롯데-0017",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3171,8 +3294,9 @@
       "storeId": "롯데-0017",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3180,8 +3304,9 @@
       "storeId": "롯데-0017",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3189,8 +3314,9 @@
       "storeId": "롯데-0017",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3198,8 +3324,9 @@
       "storeId": "롯데-0017",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3207,8 +3334,9 @@
       "storeId": "롯데-0017",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3216,8 +3344,9 @@
       "storeId": "롯데-0017",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3225,8 +3354,9 @@
       "storeId": "롯데-0017",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3234,8 +3364,9 @@
       "storeId": "롯데-0017",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3243,8 +3374,9 @@
       "storeId": "롯데-0014",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3252,8 +3384,9 @@
       "storeId": "롯데-0014",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3261,8 +3394,9 @@
       "storeId": "롯데-0014",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3270,8 +3404,9 @@
       "storeId": "롯데-0014",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3279,8 +3414,9 @@
       "storeId": "롯데-0014",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3288,8 +3424,9 @@
       "storeId": "롯데-0014",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3297,8 +3434,9 @@
       "storeId": "롯데-0014",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3306,8 +3444,9 @@
       "storeId": "롯데-0014",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "롯데",
@@ -3315,8 +3454,9 @@
       "storeId": "롯데-0014",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4250,8 +4390,9 @@
       "storeId": "신세계-SC00002",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4259,8 +4400,9 @@
       "storeId": "신세계-SC00002",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4268,8 +4410,9 @@
       "storeId": "신세계-SC00002",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4277,8 +4420,9 @@
       "storeId": "신세계-SC00002",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4286,8 +4430,9 @@
       "storeId": "신세계-SC00002",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4295,8 +4440,9 @@
       "storeId": "신세계-SC00002",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4304,8 +4450,9 @@
       "storeId": "신세계-SC00002",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4313,8 +4460,9 @@
       "storeId": "신세계-SC00002",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4322,8 +4470,9 @@
       "storeId": "신세계-SC00006",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4331,8 +4480,9 @@
       "storeId": "신세계-SC00006",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4340,8 +4490,9 @@
       "storeId": "신세계-SC00006",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4349,8 +4500,9 @@
       "storeId": "신세계-SC00006",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4358,8 +4510,9 @@
       "storeId": "신세계-SC00006",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4367,8 +4520,9 @@
       "storeId": "신세계-SC00006",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4376,8 +4530,9 @@
       "storeId": "신세계-SC00006",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4385,8 +4540,9 @@
       "storeId": "신세계-SC00011",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4394,8 +4550,9 @@
       "storeId": "신세계-SC00011",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4403,8 +4560,9 @@
       "storeId": "신세계-SC00011",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4412,8 +4570,9 @@
       "storeId": "신세계-SC00011",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4421,8 +4580,9 @@
       "storeId": "신세계-SC00011",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4430,8 +4590,9 @@
       "storeId": "신세계-SC00011",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4439,8 +4600,9 @@
       "storeId": "신세계-SC00011",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4448,8 +4610,9 @@
       "storeId": "신세계-SC00011",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4457,8 +4620,9 @@
       "storeId": "신세계-SC00011",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4466,8 +4630,9 @@
       "storeId": "신세계-SC00011",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4475,8 +4640,9 @@
       "storeId": "신세계-SC00013",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4484,8 +4650,9 @@
       "storeId": "신세계-SC00013",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4493,8 +4660,9 @@
       "storeId": "신세계-SC00013",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4502,8 +4670,9 @@
       "storeId": "신세계-SC00013",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4511,8 +4680,9 @@
       "storeId": "신세계-SC00013",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4520,8 +4690,9 @@
       "storeId": "신세계-SC00013",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4529,8 +4700,9 @@
       "storeId": "신세계-SC00013",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4538,8 +4710,9 @@
       "storeId": "신세계-SC00013",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4547,8 +4720,9 @@
       "storeId": "신세계-SC00060",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4556,8 +4730,9 @@
       "storeId": "신세계-SC00060",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4565,8 +4740,9 @@
       "storeId": "신세계-SC00060",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4574,8 +4750,9 @@
       "storeId": "신세계-SC00060",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4583,8 +4760,9 @@
       "storeId": "신세계-SC00060",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4592,8 +4770,9 @@
       "storeId": "신세계-SC00060",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4601,8 +4780,9 @@
       "storeId": "신세계-SC00060",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4610,8 +4790,9 @@
       "storeId": "신세계-SC00060",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4619,8 +4800,9 @@
       "storeId": "신세계-SC00005",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4628,8 +4810,9 @@
       "storeId": "신세계-SC00005",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4637,8 +4820,9 @@
       "storeId": "신세계-SC00005",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4646,8 +4830,9 @@
       "storeId": "신세계-SC00005",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4655,8 +4840,9 @@
       "storeId": "신세계-SC00005",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4664,8 +4850,9 @@
       "storeId": "신세계-SC00005",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4673,8 +4860,9 @@
       "storeId": "신세계-SC00005",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4682,8 +4870,9 @@
       "storeId": "신세계-SC00005",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4691,8 +4880,9 @@
       "storeId": "신세계-SC00005",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4700,8 +4890,9 @@
       "storeId": "신세계-SC00005",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4709,8 +4900,9 @@
       "storeId": "신세계-SC00001",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4718,8 +4910,9 @@
       "storeId": "신세계-SC00001",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4727,8 +4920,9 @@
       "storeId": "신세계-SC00001",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4736,8 +4930,9 @@
       "storeId": "신세계-SC00001",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4745,8 +4940,9 @@
       "storeId": "신세계-SC00008",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4754,8 +4950,9 @@
       "storeId": "신세계-SC00008",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4763,8 +4960,9 @@
       "storeId": "신세계-SC00008",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4772,8 +4970,9 @@
       "storeId": "신세계-SC00008",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4781,8 +4980,9 @@
       "storeId": "신세계-SC00008",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4790,8 +4990,9 @@
       "storeId": "신세계-SC00008",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4799,8 +5000,9 @@
       "storeId": "신세계-SC00008",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4808,8 +5010,9 @@
       "storeId": "신세계-SC00008",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4817,8 +5020,9 @@
       "storeId": "신세계-SC00010",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4826,8 +5030,9 @@
       "storeId": "신세계-SC00010",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4835,8 +5040,9 @@
       "storeId": "신세계-SC00010",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4844,8 +5050,9 @@
       "storeId": "신세계-SC00010",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4853,8 +5060,9 @@
       "storeId": "신세계-SC00010",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4862,8 +5070,9 @@
       "storeId": "신세계-SC00010",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4871,8 +5080,9 @@
       "storeId": "신세계-SC00010",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4880,8 +5090,9 @@
       "storeId": "신세계-SC00010",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4889,8 +5100,9 @@
       "storeId": "신세계-SC00010",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4898,8 +5110,9 @@
       "storeId": "신세계-SC00009",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4907,8 +5120,9 @@
       "storeId": "신세계-SC00009",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4916,8 +5130,9 @@
       "storeId": "신세계-SC00009",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4925,8 +5140,9 @@
       "storeId": "신세계-SC00009",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4934,8 +5150,9 @@
       "storeId": "신세계-SC00009",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4943,8 +5160,9 @@
       "storeId": "신세계-SC00009",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4952,8 +5170,9 @@
       "storeId": "신세계-SC00009",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4961,8 +5180,9 @@
       "storeId": "신세계-SC00009",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4970,8 +5190,9 @@
       "storeId": "신세계-SC00003",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4979,8 +5200,9 @@
       "storeId": "신세계-SC00003",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4988,8 +5210,9 @@
       "storeId": "신세계-SC00003",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4997,8 +5220,9 @@
       "storeId": "신세계-SC00003",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5006,8 +5230,9 @@
       "storeId": "신세계-SC00003",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5015,8 +5240,9 @@
       "storeId": "신세계-SC00003",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5024,8 +5250,9 @@
       "storeId": "신세계-SC00003",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5033,8 +5260,9 @@
       "storeId": "신세계-SC00003",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5042,8 +5270,9 @@
       "storeId": "신세계-SC00003",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5051,8 +5280,9 @@
       "storeId": "신세계-SC00012",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5060,8 +5290,9 @@
       "storeId": "신세계-SC00012",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5069,8 +5300,9 @@
       "storeId": "신세계-SC00012",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5078,8 +5310,9 @@
       "storeId": "신세계-SC00012",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5087,8 +5320,9 @@
       "storeId": "신세계-SC00012",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5096,8 +5330,9 @@
       "storeId": "신세계-SC00012",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5105,8 +5340,9 @@
       "storeId": "신세계-SC00012",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5114,8 +5350,9 @@
       "storeId": "신세계-SC00012",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5123,8 +5360,9 @@
       "storeId": "신세계-SC00007",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5132,8 +5370,9 @@
       "storeId": "신세계-SC00007",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5141,8 +5380,9 @@
       "storeId": "신세계-SC00007",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5150,8 +5390,9 @@
       "storeId": "신세계-SC00007",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5159,8 +5400,9 @@
       "storeId": "신세계-SC00007",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5168,8 +5410,9 @@
       "storeId": "신세계-SC00007",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5177,8 +5420,9 @@
       "storeId": "신세계-SC00007",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5186,8 +5430,9 @@
       "storeId": "신세계-SC00007",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -5195,8 +5440,9 @@
       "storeId": "신세계-SC00007",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "dataQuality": "stale"
     }
   ]
 }
