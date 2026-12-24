@@ -1,7 +1,55 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-23T07:29:03.268Z",
+  "lastUpdated": "2026-12-24T07:36:01.100Z",
   "events": [
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "5F"
+    },
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "3F"
+    },
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B2"
+    },
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "무역센터",
+      "storeId": "현대-B00122000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-24T07:36:01.100Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B1"
+    },
     {
       "detectedAt": "2026-12-23T07:29:03.268Z",
       "type": "도면 변경",
@@ -4272,7 +4320,7 @@
       "label": "5F 층 안내도",
       "url": "floor-maps/hyundai/B00142000/5F.svg",
       "brands": [],
-      "signature": "1250508a79d7e43872972ca9fb61584be2ac4e0dbdd8d734a5f9cd7696e6eafd"
+      "signature": "0dace64242c2795adf575895e5a51bc25af59472697c8d682716e25fa3d6aa9a"
     },
     "현대-B00142000|4F|4F 층 안내도": {
       "company": "현대",
@@ -4292,7 +4340,7 @@
       "label": "3F 층 안내도",
       "url": "floor-maps/hyundai/B00142000/3F.svg",
       "brands": [],
-      "signature": "2f6e73cc3ddcf3bce9337f25eff1896cab2a5f597e6703a9c4911426b322a416"
+      "signature": "094e2ffa05452effa8ff11c6d719e5ed17e0fa35cec036aa8b7cbdbc53ad6d79"
     },
     "현대-B00142000|2F|2F 층 안내도": {
       "company": "현대",
@@ -4330,7 +4378,7 @@
         "폴로",
         "헤지스"
       ],
-      "signature": "f6504ef060cae74b89294fbcddcc291ddb57efa665217d368bcf68cc9ebbb2fb"
+      "signature": "9e8f6b018287861edd4eb244846d3a8c2852564c68a24346ffcdc991bea25ec2"
     },
     "현대-B00142000|B2|B2 층 안내도": {
       "company": "현대",
@@ -4340,7 +4388,7 @@
       "label": "B2 층 안내도",
       "url": "floor-maps/hyundai/B00142000/B2.svg",
       "brands": [],
-      "signature": "7517c09960329acfa3f20f00b2f1501882fb51edc6e30d08065e5cb74f920834"
+      "signature": "868284b7c943314d9b0a8927db4d0b673271cc0a59c711b5d5479e883f8ba750"
     },
     "현대-B00142000|B3|B3 층 안내도": {
       "company": "현대",
@@ -4505,7 +4553,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00122000/B1.svg",
       "brands": [],
-      "signature": "4953a7cf90e6cd804419d1af7c95d481d8cd5363a16d3fa8adf45ffe102b66b1"
+      "signature": "367cfea4f380d9b1f1aee813e78aa5e4105f2e4396398947c1db08464e68fcc2"
     },
     "현대-B00122000|B2|B2 층 안내도": {
       "company": "현대",
@@ -5277,7 +5325,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00129000/B1.svg",
       "brands": [],
-      "signature": "cadb08222e32adc7d60f37ab64872983572fcacb829ca161338951bab5c2e265"
+      "signature": "ee053b90af3d6c47680012b4cf5928999fa2df958dfd3381a012358e60251bde"
     },
     "현대-B00129000|B2|B2 층 안내도": {
       "company": "현대",
