@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T03:02:36.754Z",
+  "lastUpdated": "2026-12-25T02:55:55.412Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 8,
+      "candidates": 10,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 12,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -157,7 +157,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 13,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -270,7 +270,7 @@
       "queries": [
         "DKNY 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -283,7 +283,7 @@
         "클럽모나코",
         "클럽모나코 패션 브랜드"
       ],
-      "candidates": 3,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -309,7 +309,7 @@
         "수트서플라이",
         "수트서플라이 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -348,7 +348,7 @@
         "POTTERY 패션 브랜드",
         "포터리 의류 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,14 @@
   ],
   "industry": [
     {
+      "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
+      "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
+      "source": "slist.kr",
+      "pubDate": "2026-12-25T00:22:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "[유통갤러리] 현대백화점, 'F/W 시즌 오프' 돌입 外",
       "link": "https://theviewers.co.kr/View.aspx?No=4372755",
       "source": "theviewers.co.kr",
@@ -545,16 +553,6 @@
       "pubDate": "2026-12-22T12:46:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "[패션·잡화 트렌드] 노이스, 현대백화점 판교점서 겨울 팝업스토어 운...",
-      "link": "https://www.ibabynews.com/news/articleView.html?idxno=158712",
-      "source": "ibabynews.com",
-      "pubDate": "2026-12-22T04:08:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "신규 매장·팝업"
-      ]
     }
   ],
   "data": {
@@ -669,6 +667,14 @@
         "events": []
       },
       {
+        "title": "방한객 2000만 시대, 패션 매장이 여행 편의를 챙기는 이유",
+        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105960",
+        "source": "dailypop.kr",
+        "pubDate": "2026-12-18T04:36:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
         "title": "삼성패션연구소, 내년 국내 패션시장 2.2% 성장 전망",
         "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142836",
         "source": "newslock.co.kr",
@@ -679,6 +685,18 @@
           "입점·유통",
           "리뉴얼·확장",
           "실적·성장"
+        ]
+      },
+      {
+        "title": "삼성물산 패션,'연금술사'가 2027 패션 이끈다",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096320",
+        "source": "shinailbo.co.kr",
+        "pubDate": "2026-12-17T02:00:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "입점·유통",
+          "리뉴얼·확장"
         ]
       },
       {
@@ -758,13 +776,11 @@
     "비이커": [
       {
         "title": "삼성물산, 비이커·아미 앞세워 홀리데이 마케팅",
-        "link": "https://biz.heraldcorp.com/article/10979610?ref=naver",
-        "source": "biz.heraldcorp.com",
-        "pubDate": "2026-12-24T02:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxUEdOQmJ0aTM4Um1lcTJPX0JPYTZsWlJaYmtlcjBvOU4tSnRrM2JBUFR0WTdGSnMzZG1fZFp5M2xQRVNrckU5aDItU3pBVExFa1JEQk93?oc=5",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-24T02:31:14.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "[핵심 상권 리포트] 홍대 / 성수·뚝섬 / 이태원·한남",
@@ -775,14 +791,6 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "음악 공연·크리스마스 장식으로 꾸민 비이커·아미, 홀리…-증권플러스",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPZ3g0YUxOYmJIZVpRcVlWZjkzaTFTQTdnd3pYTXp6dE5DblVXQmFheDZqWnVkUEJ0Q3M1enZpMWZoY0NHRWtiQ0pwWlJEYTZxWWtHbGRQZw?oc=5",
-        "source": "증권플러스",
-        "pubDate": "2026-12-17T12:44:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "[오늘의 특가] 크린랩, 공식몰서 ‘연말 마지막 빅 세일’ 프로모션 진...",
@@ -864,24 +872,54 @@
     ],
     "바버": [
       {
-        "title": "“뭐 나올까” 기대감에 지갑 연다…유통가 ‘설렘 마케팅’ 확산",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=04742886645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "2026-12-23T07:40:00.000Z",
-        "sentiment": "positive",
-        "events": []
+        "title": "크리스마스 겨냥한 백화점 3사… 전시 공간·공연·디저트 팝업 운영",
+        "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029671",
+        "source": "nbntv.co.kr",
+        "pubDate": "2026-12-24T04:40:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
       },
       {
-        "title": "크리스마스 나들이 어디로 가볼까?…유통가의 색다른 연말 공간 [직접 ...",
-        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105603",
-        "source": "dailypop.kr",
-        "pubDate": "2026-12-10T08:36:00.000Z",
+        "title": "LF가 수입·판매하는 '바버(Barbour)'는 프랑스 컨템포러리 브랜드 아페쎄(A.P.C.)와 협업한 2026 가을·겨울(FW) 시즌 컬렉션을 출시했다고 밝혔다.",
+        "link": "https://news.google.com/rss/articles/CBMizwlBVV95cUxOaHR2TW9Bejd3cTVMWXZxakhtX09zbE51d0tYTHNDWmJSUEY0cDZuVG1jc3ZBTFBqN25mcklDYVZDcWhIYU5PalBtOGpoMmpfSlI1Mmt6ODR3ZUtlS2ZKdlo0M2lMWGRaa2ZnX2JOQm5Vdmdyb1l1ZWstYzBmS2hBV3lHOXhoODdXbGRWTklZNnJ2WkFZS19DSXZaTjlISDJybDdxMW9LbjlmRVEyR29sUU1JemwwUWJnZFlKWW1ISGZhNXcwUzlvYUh1WXAyczhmSmJpa2cxZ3NVNS1rcWFDVm1iZVh3MDVRcThlV01GaVQ2VThqS3kxdDczaTh2WkFEb0FiUlZCZm4xNWd5RHg3OVdwaF9FdjZGTVBpRkxJS2Y0b1R6c2IyRXZBX1hFNXhkeEtERG03UU5jREZkRktLVEdORno5aTh1ekF3dzJRajBfNE05aWtTNmlOM1RXaHlKbm9oa1JSeHY0Qk1TMWtkUGotd0VVLXNoRG9rb1l0anEyNkIxMTJFcG5oRkRpVGx1RHBlMzBKdUlMNjZXZDgzc1laNHlpX1YxeWtWb2YybTRROHUzd21PckRUQmkyVmJMZzVTTk5IcXhLN3g4NDUtWU9BQkxUMFlueEExeldmYlFKQ3h0cWFSam0tRUNXZE5oZVAtaXlhcmRsTDQ2VEF3cDQxNklGWTZxaHRGa2FYYW90VHZvQzVkTEotQXBhRUtlMHN1SW1QZjdDM19lWWtCc3VERHZwcmZuNGtVdmt3VDJ1VUpta3c0em5vZlZ4OXE3N1RIXzdSY3hESko0RnVSMnNrTjhTSllaRWNSSWFKY2lBc1JZVUNfeS1MdE9VdFhBLU54RHVjYnpBZ2dxRExjeldZV1BkUkgyc1VjcUloYThCS1c0WHNTdkFzNFlrYzFhSE5mLXpHSVc4bE16b0Z0cmhpcVZBTjJ1VTZucExSNDJXZ0hzaTBwQnNHeDZNMHJtMHZKcFdZR29pTzNPUU5Md3Nfd3FHNTYtcWRjeFp6emZOaUdiS240SEstb1IxeGJWcXVPRGpsdTMxNG1IREZYbzRxTkhYazVSZEF4MFZ1cm9OclJ6cXVLcUl4WlBENkZ6ZEpHcndCWU1TLUpFZ3RfY3oxQkJEMllfeG00eS1yeUgxN1pDa2xOeW1qNl9CYU9vdEd5clJwMjNlRVRlYXlhY2otdUttcW56QUZxQlozc3ZMT0lFNHp3dFd4S25zY0UtWVlBbFZmVllOaXJydGozMHZ5WUxWRElQRGV1UGxtLTBJNXExbG55MDgyZ2NZZzlnUG9HTldTU1ozWWZZN2tuMk4weWVmQjVGMFgtTmk0NFBta0ZfZnhUNFFVNEZ0c216aTMwUUpZbE1QMkx3LVE2WXZsZzlPcmR6VGtFTEZEV3pxTDJQcEM3bHFaYXZwd3EzZXUzOEYtcEF1RDVFQlJ6QTUwN1hUNE9CYmxCa0JnTlMtTm5UcDdreU1ReGlyeEl5M2p5bk10VENBcDIxdW9jNUU2TjduZUJEQk8wMjZuSUVTWnBEY2tOTS1ZeGFpbkIzdldVbHJUa3hXQUVNZUVtVVFpZXJ5a1JmMnJIbS1ab1RDYTJFdm0zNmFmYWtYbGZxc2dFRjJSUHV5OFZ0dHln?oc=5",
+        "source": "전자신문",
+        "pubDate": "2026-12-20T05:43:53.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "바버 비데일 왁스 BARBOUR 자켓 세이지 MWX0018",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MRlk2S1NyNXRGeHpNWmYzRk5CSVV6WkZMTk5PM1lfYWJILThMN0V5UkUtOUl4OUZsYTQ0cE9Jbk1Lcm1GeWpN?oc=5",
+        "source": "판다랭크",
+        "pubDate": "2026-12-18T10:38:10.000Z",
         "sentiment": "neutral",
         "events": []
       }
     ],
     "산드로옴므": [],
     "알레그리": [
+      {
+        "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
+        "source": "slist.kr",
+        "pubDate": "2026-12-25T00:22:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "유행보다 나다운 스타일…2027년 패션 키워드는 ‘차별화’",
+        "link": "https://www.segye.com/newsView/20261224514341?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-24T09:19:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "LF, 주요 패션 브랜드 코트 판매 증가",
         "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229862",
@@ -939,29 +977,27 @@
         "pubDate": "2026-12-23T06:38:00.000Z",
         "sentiment": "neutral",
         "events": []
+      }
+    ],
+    "질스튜어트뉴욕": [
+      {
+        "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
+        "source": "slist.kr",
+        "pubDate": "2026-12-25T00:22:00.000Z",
+        "sentiment": "positive",
+        "events": []
       },
       {
-        "title": "LF, 겨울 코트 수요 커졌다···닥스 재킷형 매출 3배",
-        "link": "https://www.smartbizn.com/news/articleView.html?idxno=163341",
-        "source": "smartbizn.com",
-        "pubDate": "2026-12-23T06:18:00.000Z",
-        "sentiment": "neutral",
+        "title": "유행보다 나다운 스타일…2027년 패션 키워드는 ‘차별화’",
+        "link": "https://www.segye.com/newsView/20261224514341?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-24T09:19:00.000Z",
+        "sentiment": "positive",
         "events": [
           "실적·성장"
         ]
       },
-      {
-        "title": "패딩 일색 겨울 패션에 변화…다시 주목받는 코트",
-        "link": "http://www.segyebiz.com/newsView/20261223511456?OutUrl=naver",
-        "source": "segyebiz.com",
-        "pubDate": "2026-12-23T05:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
-      }
-    ],
-    "질스튜어트뉴욕": [
       {
         "title": "코트는 불티, 패딩은 뒤늦게…달라진 겨울옷 장사",
         "link": "https://www.kmib.co.kr/article/20261223501838",
@@ -1019,26 +1055,6 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "패딩 대신 코트 찾는 소비자들…LF, 주요 브랜드 코트 매출 껑충",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217195",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-12-23T06:20:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "패딩 일색 겨울 패션에 변화…다시 주목받는 코트",
-        "link": "http://www.segyebiz.com/newsView/20261223511456?OutUrl=naver",
-        "source": "segyebiz.com",
-        "pubDate": "2026-12-23T05:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "아스페시": [
@@ -1051,19 +1067,19 @@
         "events": []
       },
       {
-        "title": "[유통 레이더] 한섬·교촌에프앤비·파리바게뜨, 연말 행보… 해외패션...",
-        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204494",
-        "source": "thevaluenews.co.kr",
-        "pubDate": "2026-12-17T08:20:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "상미당홀딩스 스타벅스 쿠팡 外(여기 유통 이슈)",
         "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087466",
         "source": "newsclaim.co.kr",
         "pubDate": "2026-12-17T08:20:00.000Z",
         "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "[유통 레이더] 한섬·교촌에프앤비·파리바게뜨, 연말 행보… 해외패션...",
+        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204494",
+        "source": "thevaluenews.co.kr",
+        "pubDate": "2026-12-17T08:20:00.000Z",
+        "sentiment": "neutral",
         "events": []
       },
       {
@@ -1077,68 +1093,136 @@
     ],
     "DKNY맨": [
       {
-        "title": "현대백화점, 해외패션 F/W 시즌 오프…50여개 브랜드 참여",
-        "link": "https://www.newsinside.kr/news/articleView.html?idxno=5078425",
-        "source": "newsinside.kr",
-        "pubDate": "2026-12-24T03:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "르메르·아미부터 토템까지…현대백화점, '신명품' 앞세워 연말 쇼핑 수...",
-        "link": "https://www.techm.kr/news/articleView.html?idxno=158663",
-        "source": "techm.kr",
-        "pubDate": "2026-12-24T02:16:00.000Z",
+        "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...'최대 50% 할인'",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156423",
+        "source": "bizwnews.com",
+        "pubDate": "2026-12-24T23:02:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "[채널·커머스 Pick] 판매 행사와 사회공헌 활동 병행",
-        "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213637",
-        "source": "lcnews.co.kr",
-        "pubDate": "2026-12-24T02:14:00.000Z",
+        "title": "12/26~ 12/27 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간...",
+        "link": "http://www.newskr.kr/news/articleView.html?idxno=109268",
+        "source": "newskr.kr",
+        "pubDate": "2026-12-24T15:10:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "[위클리오늘] 현대백화점, 쿠팡(12.24)",
-        "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806811",
-        "source": "weeklytoday.com",
-        "pubDate": "2026-12-24T01:38:00.000Z",
+        "title": "[유통24시] 세븐일레븐, 하정우 협업 와인 2종 출시 外",
+        "link": "https://news.dealsitetv.com/articles/180502",
+        "source": "news.dealsitetv.com",
+        "pubDate": "2026-12-24T06:28:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "\"해외패션 겨울상품 반값까지 낮춰 연말연시 잡는다\" 현대백화점, FW시즌...",
+        "link": "https://www.catchnews.kr/news/articleView.html?idxno=132037",
+        "source": "catchnews.kr",
+        "pubDate": "2026-12-24T06:26:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "이마트·롯데마트·현대百, 홈파티 장보기부터 겨울옷 쇼핑까지 ‘연말...",
-        "link": "https://www.news2day.co.kr/article/20261224500079",
-        "source": "news2day.co.kr",
-        "pubDate": "2026-12-24T01:12:00.000Z",
+        "title": "[유통 레이더] 대상웰라이프·롯데웰푸드·현대백화점, 연말 접점 확대...",
+        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204759",
+        "source": "thevaluenews.co.kr",
+        "pubDate": "2026-12-24T06:24:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "[유통레이더] 현대백화점, hy, 오비맥주, SK인텔릭스, 롯데글로벌로지스...",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438738",
+        "source": "daily.hankooki.com",
+        "pubDate": "2026-12-24T06:02:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[A 오늘의 유통] 쿠팡·현대백화점·비레디 外",
+        "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277553",
+        "source": "asiaa.co.kr",
+        "pubDate": "2026-12-24T06:00:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "현대百, 해외패션 시즌오프 돌입…'신명품' 앞세워 연말 소비 공략",
+        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591908343660",
+        "source": "megaeconomy.co.kr",
+        "pubDate": "2026-12-24T05:50:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
     ],
     "클럽모나코": [
       {
-        "title": "현대백화점, 해외패션 F/W 시즌 오프…50여개 브랜드 참여",
-        "link": "https://www.newsinside.kr/news/articleView.html?idxno=5078425",
-        "source": "newsinside.kr",
-        "pubDate": "2026-12-24T03:00:00.000Z",
+        "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...'최대 50% 할인'",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156423",
+        "source": "bizwnews.com",
+        "pubDate": "2026-12-24T23:02:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "12/26~ 12/27 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간...",
+        "link": "http://www.newskr.kr/news/articleView.html?idxno=109268",
+        "source": "newskr.kr",
+        "pubDate": "2026-12-24T15:10:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "르메르·아미부터 토템까지…현대백화점, '신명품' 앞세워 연말 쇼핑 수...",
-        "link": "https://www.techm.kr/news/articleView.html?idxno=158663",
-        "source": "techm.kr",
-        "pubDate": "2026-12-24T02:16:00.000Z",
+        "title": "유통업계, 화해와 뷰티 기획전 진행...'2026년 해외패션 가을·겨울 시즌...",
+        "link": "https://www.wsobi.com/news/articleView.html?idxno=400887",
+        "source": "wsobi.com",
+        "pubDate": "2026-12-24T09:40:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "이마트·롯데마트·현대百, 홈파티 장보기부터 겨울옷 쇼핑까지 ‘연말...",
-        "link": "https://www.news2day.co.kr/article/20261224500079",
-        "source": "news2day.co.kr",
-        "pubDate": "2026-12-24T01:12:00.000Z",
+        "title": "[유통24시] 세븐일레븐, 하정우 협업 와인 2종 출시 外",
+        "link": "https://news.dealsitetv.com/articles/180502",
+        "source": "news.dealsitetv.com",
+        "pubDate": "2026-12-24T06:28:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
+      },
+      {
+        "title": "\"해외패션 겨울상품 반값까지 낮춰 연말연시 잡는다\" 현대백화점, FW시즌...",
+        "link": "https://www.catchnews.kr/news/articleView.html?idxno=132037",
+        "source": "catchnews.kr",
+        "pubDate": "2026-12-24T06:26:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[유통 레이더] 대상웰라이프·롯데웰푸드·현대백화점, 연말 접점 확대...",
+        "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204759",
+        "source": "thevaluenews.co.kr",
+        "pubDate": "2026-12-24T06:24:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[유통레이더] 현대백화점, hy, 오비맥주, SK인텔릭스, 롯데글로벌로지스...",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438738",
+        "source": "daily.hankooki.com",
+        "pubDate": "2026-12-24T06:02:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[A 오늘의 유통] 쿠팡·현대백화점·비레디 外",
+        "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277553",
+        "source": "asiaa.co.kr",
+        "pubDate": "2026-12-24T06:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -1161,19 +1245,19 @@
         "events": []
       }
     ],
-    "수트서플라이": [],
-    "슬로웨어": [],
-    "지제로": [],
-    "POTTERY": [
+    "수트서플라이": [
       {
-        "title": "포터리 울 아가일 니트 홀리데이 에디션, 컬러와 기프트 패키징",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1RuNFBmWkFzdVlPZ0ZQMDNObkRUMkd1ZGZCaVhiczJveExUR09XcHJYUTZVVGtQdkRtY2FQcXBTYk9EWXAwdTdHXzJUNW10ZE5tS0N6QjA5VjhnLXJtXzV6OVkxX3NNZ29Fa19rYUZXc0VNcnlCbVNrdU5nQUtfc3Rjcw?oc=5",
-        "source": "PAP Magazine",
-        "pubDate": "2026-12-10T08:00:00.000Z",
+        "title": "“재킷 옷깃 끝이 위를 향한다면”…피크드 라펠 구별법",
+        "link": "https://www.vegannews.co.kr/news/article.html?no=429916",
+        "source": "vegannews.co.kr",
+        "pubDate": "2026-12-25T02:50:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
     ],
+    "슬로웨어": [],
+    "지제로": [],
+    "POTTERY": [],
     "캡틴선샤인": [],
     "PAF": [
       {
