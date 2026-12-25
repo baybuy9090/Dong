@@ -1,7 +1,15 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-24T07:36:01.100Z",
+  "lastUpdated": "2026-12-25T07:49:47.109Z",
   "events": [
+    {
+      "detectedAt": "2026-12-25T07:49:47.109Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "4F"
+    },
     {
       "detectedAt": "2026-12-24T07:36:01.100Z",
       "type": "도면 변경",
@@ -4330,7 +4338,7 @@
       "label": "4F 층 안내도",
       "url": "floor-maps/hyundai/B00142000/4F.svg",
       "brands": [],
-      "signature": "2331023bca1a07a70a9b62aea1415c794bbc670cefc188836fc14802fbc1757f"
+      "signature": "43793df5363055c6d372c425f284dccd0f416b07511d6b56d1430bfbfbec2d46"
     },
     "현대-B00142000|3F|3F 층 안내도": {
       "company": "현대",
