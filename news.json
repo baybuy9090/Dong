@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-25T02:55:55.412Z",
+  "lastUpdated": "2026-12-26T02:48:12.528Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 20
+    "withNews": 19
   },
   "diagnostics": [
     {
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 10,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -232,7 +232,7 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 14,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 14,
       "sources": {
         "google": true,
         "naver": true
@@ -258,7 +258,7 @@
         "아스페시",
         "아스페시 패션 브랜드"
       ],
-      "candidates": 4,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -270,7 +270,7 @@
       "queries": [
         "DKNY 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -296,7 +296,7 @@
         "맨온더분",
         "맨온더분 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -412,7 +412,7 @@
         "헤리티지플로스",
         "헤리티지플로스 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -651,6 +651,17 @@
     ],
     "준지": [
       {
+        "title": "[2026 K패션 결산·전망] K패션, 글로벌 영토 확장…2027년 해외 수익화...",
+        "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372835",
+        "source": "ftoday.co.kr",
+        "pubDate": "2026-12-25T04:42:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "리뉴얼·확장"
+        ]
+      },
+      {
         "title": "창작의 세계를 공유하는 두 세대의 일문이답",
         "link": "https://www.wkorea.com/2026/12/22/%ec%b0%bd%ec%9e%91%ec%9d%98-%ec%84%b8%ea%b3%84%eb%a5%bc-%ea%b3%b5%ec%9c%a0%ed%95%98%eb%8a%94-%eb%91%90-%ec%84%b8%eb%8c%80%ec%9d%98-%ec%9d%bc%eb%ac%b8%ec%9d%b4%eb%8b%b5/?utm_source=naver&utm_medium=partnership",
         "source": "wkorea.com",
@@ -665,6 +676,16 @@
         "pubDate": "2026-12-22T05:46:00.000Z",
         "sentiment": "neutral",
         "events": []
+      },
+      {
+        "title": "중국 진출 1년 만에 220만명 찾았다…무신사가 노리는 다음 시장",
+        "link": "https://www.segye.com/newsView/20261219501523?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-18T21:52:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
       },
       {
         "title": "방한객 2000만 시대, 패션 매장이 여행 편의를 챙기는 이유",
@@ -903,6 +924,14 @@
     "산드로옴므": [],
     "알레그리": [
       {
+        "title": "브라질 아마존 호수들 바닥 드러냈다…800㎢ 거대 호수 70% 축소",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=855138",
+        "source": "jemin.com",
+        "pubDate": "2026-12-25T06:08:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
         "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
         "source": "slist.kr",
@@ -969,14 +998,6 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "[유통가 오늘] 아워홈·LF·오리온·창고43",
-        "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030024",
-        "source": "cnbnews.com",
-        "pubDate": "2026-12-23T06:38:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "질스튜어트뉴욕": [
@@ -1027,16 +1048,6 @@
         "events": []
       },
       {
-        "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
-        "link": "http://www.breaknews.com/1263359",
-        "source": "breaknews.com",
-        "pubDate": "2026-12-23T07:24:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
         "title": "\"교복 패딩은 이제 그만\"…온화한 겨울 날씨에 '코트' 많이 팔렸다",
         "link": "https://www.thepublic.kr/news/articleView.html?idxno=332924",
         "source": "thepublic.kr",
@@ -1051,6 +1062,16 @@
         "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030024",
         "source": "cnbnews.com",
         "pubDate": "2026-12-23T06:38:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "패딩 대신 코트 찾는 소비자들…LF, 주요 브랜드 코트 매출 껑충",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217195",
+        "source": "thefirstmedia.net",
+        "pubDate": "2026-12-23T06:20:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1089,14 +1110,22 @@
         "pubDate": "2026-12-17T07:28:00.000Z",
         "sentiment": "positive",
         "events": []
+      },
+      {
+        "title": "'취향 저격' 더현대 하이, 스마트앱어워드 최고대상",
+        "link": "https://www.newsis.com/view/NISX20261217_0003912821",
+        "source": "newsis.com",
+        "pubDate": "2026-12-17T01:27:00.000Z",
+        "sentiment": "positive",
+        "events": []
       }
     ],
     "DKNY맨": [
       {
-        "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...'최대 50% 할인'",
-        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156423",
-        "source": "bizwnews.com",
-        "pubDate": "2026-12-24T23:02:00.000Z",
+        "title": "현대백화점, 해외패션 F/W 시즌오프…50여개 브랜드 최대 50% 할인",
+        "link": "https://www.thepublic.kr/news/articleView.html?idxno=333145",
+        "source": "thepublic.kr",
+        "pubDate": "2026-12-25T22:46:00.000Z",
         "sentiment": "positive",
         "events": []
       },
@@ -1117,14 +1146,6 @@
         "events": [
           "협업·신제품"
         ]
-      },
-      {
-        "title": "\"해외패션 겨울상품 반값까지 낮춰 연말연시 잡는다\" 현대백화점, FW시즌...",
-        "link": "https://www.catchnews.kr/news/articleView.html?idxno=132037",
-        "source": "catchnews.kr",
-        "pubDate": "2026-12-24T06:26:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "[유통 레이더] 대상웰라이프·롯데웰푸드·현대백화점, 연말 접점 확대...",
@@ -1161,11 +1182,19 @@
     ],
     "클럽모나코": [
       {
-        "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...'최대 50% 할인'",
-        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156423",
-        "source": "bizwnews.com",
-        "pubDate": "2026-12-24T23:02:00.000Z",
+        "title": "현대백화점, 해외패션 F/W 시즌오프…50여개 브랜드 최대 50% 할인",
+        "link": "https://www.thepublic.kr/news/articleView.html?idxno=333145",
+        "source": "thepublic.kr",
+        "pubDate": "2026-12-25T22:46:00.000Z",
         "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "\"같은 겨울옷도 할인 시기 다르네\"…백화점 연말 쇼핑의 기술",
+        "link": "https://www.gpkorea.com/news/articleView.html?idxno=149987",
+        "source": "gpkorea.com",
+        "pubDate": "2026-12-25T06:38:00.000Z",
+        "sentiment": "neutral",
         "events": []
       },
       {
@@ -1193,14 +1222,6 @@
         "events": [
           "협업·신제품"
         ]
-      },
-      {
-        "title": "\"해외패션 겨울상품 반값까지 낮춰 연말연시 잡는다\" 현대백화점, FW시즌...",
-        "link": "https://www.catchnews.kr/news/articleView.html?idxno=132037",
-        "source": "catchnews.kr",
-        "pubDate": "2026-12-24T06:26:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "[유통 레이더] 대상웰라이프·롯데웰푸드·현대백화점, 연말 접점 확대...",
@@ -1233,14 +1254,6 @@
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByY3RGdmhfcUViLWtPNXlfOWg3cWhOcDU3bVRLTDhCdFZEMnhQRHdxVHpDVTVzc2NFTXVYaU10M0EtNFpPVV9GemZlS1FxYTVHSENkWDNLZ1hUdVdFblNsbF9VZW5LaElFV2kzLTdrWGsxUGIwSmNmMw?oc=5",
         "source": "어패럴뉴스",
         "pubDate": "2026-12-23T15:55:44.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "크리스 에반스, 서울서 맨온더분 착용",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93S2l5UXdLbmJsNDI3RzJkRVl5S3lSalIta3FMVFJYM3NHV0RpclZ0LTQ4MXpNS0o4WDZUZWd0MXhZTHRsV3hNbzNvRDg2aWhCUC1fSUE0Q3gyTUl3MzFVeGhfaU9sOHRUbG9n0gFvQVVfeXFMTTBPeFRmZ1BHenZNN2NYY2l6WlJYWGo5dDNJMklTSkNiRS1SSW1lOTN6bXc2NXo0cnhNSDZNY0dVZ245NkRJMEs2Z09ZakhOaGtWUTdrWGpQZTJGTm5DcUJoUFlaNk02aHVza0dvcjVr?oc=5",
-        "source": "한스경제",
-        "pubDate": "2026-12-11T08:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -1284,19 +1297,7 @@
         ]
       }
     ],
-    "헤리티지플로스": [
-      {
-        "title": "헬리녹스, 글로벌 기어 매출 700억 돌파 전망",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229608",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-11T08:24:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품",
-          "실적·성장"
-        ]
-      }
-    ],
+    "헤리티지플로스": [],
     "에잇디비젼": [],
     "모드맨": [],
     "스컬프스토어": [],
