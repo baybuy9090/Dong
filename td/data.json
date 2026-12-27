@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T06:23:47.040Z",
+  "lastUpdated": "2026-12-27T06:14:30.270Z",
   "comparisonAsOf": "2026-12-22 최초 수집",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-12-22 최초 수집",
@@ -18,22 +18,31 @@
       "storeId": "롯데-0001",
       "company": "롯데",
       "store": "본점",
-      "status": "error",
-      "error": "모든 층 호출 실패 (10/10)"
+      "status": "stale",
+      "brands": 0,
+      "successfulPages": 10,
+      "failedPages": 0,
+      "expectedPages": 10
     },
     {
       "storeId": "롯데-0002",
       "company": "롯데",
       "store": "잠실점",
-      "status": "error",
-      "error": "모든 층 호출 실패 (10/10)"
+      "status": "stale",
+      "brands": 0,
+      "successfulPages": 10,
+      "failedPages": 0,
+      "expectedPages": 10
     },
     {
       "storeId": "롯데-0348",
       "company": "롯데",
       "store": "잠실에비뉴엘",
-      "status": "error",
-      "error": "모든 층 호출 실패 (10/10)"
+      "status": "stale",
+      "brands": 0,
+      "successfulPages": 10,
+      "failedPages": 0,
+      "expectedPages": 10
     },
     {
       "storeId": "롯데-0013",
@@ -41,8 +50,8 @@
       "store": "강남점",
       "status": "stale",
       "brands": 0,
-      "successfulPages": 7,
-      "failedPages": 3,
+      "successfulPages": 10,
+      "failedPages": 0,
       "expectedPages": 10
     },
     {
@@ -450,14 +459,14 @@
       "company": "신세계",
       "store": "강남",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00002\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00002\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00006",
       "company": "신세계",
       "store": "광주",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00011",
@@ -492,28 +501,28 @@
       "company": "신세계",
       "store": "본점",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00001\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00001\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00008",
       "company": "신세계",
       "store": "센텀",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00010",
       "company": "신세계",
       "store": "의정부",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00010\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00009",
       "company": "신세계",
       "store": "천안아산",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00003",
@@ -545,7 +554,7 @@
       "storeId": "롯데-0001",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -555,7 +564,7 @@
       "storeId": "롯데-0001",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -565,7 +574,7 @@
       "storeId": "롯데-0001",
       "brand": "라코스테",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -575,7 +584,7 @@
       "storeId": "롯데-0001",
       "brand": "빈폴",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -585,7 +594,7 @@
       "storeId": "롯데-0001",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -595,7 +604,7 @@
       "storeId": "롯데-0001",
       "brand": "폴로",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -605,7 +614,7 @@
       "storeId": "롯데-0001",
       "brand": "헤지스",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -615,7 +624,7 @@
       "storeId": "롯데-0001",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -625,7 +634,7 @@
       "storeId": "롯데-0002",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -635,7 +644,7 @@
       "storeId": "롯데-0002",
       "brand": "라코스테",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -645,7 +654,7 @@
       "storeId": "롯데-0002",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -655,7 +664,7 @@
       "storeId": "롯데-0002",
       "brand": "빈폴",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -665,7 +674,7 @@
       "storeId": "롯데-0002",
       "brand": "올젠",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -675,7 +684,7 @@
       "storeId": "롯데-0002",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -685,7 +694,7 @@
       "storeId": "롯데-0002",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -695,7 +704,7 @@
       "storeId": "롯데-0002",
       "brand": "폴로",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -705,7 +714,7 @@
       "storeId": "롯데-0002",
       "brand": "헤지스",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -715,7 +724,7 @@
       "storeId": "롯데-0002",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
@@ -725,7 +734,7 @@
       "storeId": "롯데-0348",
       "brand": "폴로",
       "sales": "",
-      "note": "수집 오류 - 직전 정상값 유지",
+      "note": "수집 지연 - 직전 정상값 유지",
       "comparisonCheck": "2026-12-22 최초 수집 입점",
       "dataQuality": "stale"
     },
