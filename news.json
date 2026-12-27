@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T02:48:12.528Z",
+  "lastUpdated": "2026-12-27T02:20:28.551Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 10,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 12,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 11,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 14,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -625,14 +625,6 @@
         "events": []
       },
       {
-        "title": "[우영미] 백로고 후드 티셔츠 블랙 W263TS37 741B",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xMGFzcGhKTjlUNDVjbzdINDh3SzdtV0JRU2pEVWM1N3VCNjBudDhjWlJTX0lDWmFDXzZwUlNYdk9ZamJnWWNZ?oc=5",
-        "source": "판다랭크",
-        "pubDate": "2026-12-18T17:33:48.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "충북도, AI로 자활복지 혁신 가속화",
         "link": "https://www.viva100.com/article/20261216501376",
         "source": "viva100.com",
@@ -647,9 +639,33 @@
         "pubDate": "2026-12-16T07:32:00.000Z",
         "sentiment": "neutral",
         "events": []
+      },
+      {
+        "title": "충북도, 내년 모든 저소득층 자활 현장에 AI 활용 프로그램 도입",
+        "link": "https://www.news1.kr/local/sejong-chungbuk/6388572",
+        "source": "news1.kr",
+        "pubDate": "2026-12-16T01:53:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "준지": [
+      {
+        "title": "불황에도 영토 넓힌 패션업계…유통·국경·산업의 경계를 넘다 [2026 산...",
+        "link": "https://www.kukinews.com/article/view/kuk202612160210?mtm_campaign=naver",
+        "source": "kukinews.com",
+        "pubDate": "2026-12-26T21:02:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
+        "source": "enewstoday.co.kr",
+        "pubDate": "2026-12-26T08:47:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
       {
         "title": "[2026 K패션 결산·전망] K패션, 글로벌 영토 확장…2027년 해외 수익화...",
         "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372835",
@@ -703,30 +719,6 @@
         "sentiment": "positive",
         "events": [
           "신규 매장·팝업",
-          "입점·유통",
-          "리뉴얼·확장",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "삼성물산 패션,'연금술사'가 2027 패션 이끈다",
-        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096320",
-        "source": "shinailbo.co.kr",
-        "pubDate": "2026-12-17T02:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "입점·유통",
-          "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "[Biz 포커스] 옷보다 취향, 상품보다 경험…2026 패션업계, 새로운 성장...",
-        "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103375",
-        "source": "newsian.co.kr",
-        "pubDate": "2026-12-16T23:34:00.000Z",
-        "sentiment": "positive",
-        "events": [
           "입점·유통",
           "리뉴얼·확장",
           "실적·성장"
@@ -789,12 +781,30 @@
         "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
         "source": "PAP Magazine",
-        "pubDate": "2026-12-16T00:00:00.000Z",
+        "pubDate": "2026-12-16T08:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
     ],
     "비이커": [
+      {
+        "title": "그거 속옷 브랜드였어?…제니·카리나도 입더니 '대박'",
+        "link": "https://www.hankyung.com/article/2026122734977",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-26T22:36:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "입점·유통"
+        ]
+      },
+      {
+        "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
+        "source": "enewstoday.co.kr",
+        "pubDate": "2026-12-26T08:47:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "삼성물산, 비이커·아미 앞세워 홀리데이 마케팅",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxUEdOQmJ0aTM4Um1lcTJPX0JPYTZsWlJaYmtlcjBvOU4tSnRrM2JBUFR0WTdGSnMzZG1fZFp5M2xQRVNrckU5aDItU3pBVExFa1JEQk93?oc=5",
@@ -844,14 +854,6 @@
         "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
         "source": "slist.kr",
         "pubDate": "2026-12-16T23:24:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "'비이커 속 개구리'가 된 판사들...고작 근조(謹弔) 리본인가",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fQVVlQ0FjTW5rY0VkRVA2Y0Uwa2Y4ZEt6dnh0WHhxakc5SUx0T2ZvMmRxak8wMzlLSERLMkRrZlRIaWw2YUh2Nk44TVkyRGl4RXF1NmI2dkppYnRZYTlXU3hTMlLSAWhBVV95cUxNM3Atb2ppNUxiWm91UXhXOFVacEN4emxIRk0zRGpwbmV1M195MEt0Mm9tQWczVkRJVlBoQ0k0YnhuVzAzSXA4dHdPd2R1M0UwSW9xUUI5ZmZjVV9iblJyVExDcl9UTEdBbA?oc=5",
-        "source": "최보식의언론",
-        "pubDate": "2026-12-12T08:00:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -893,6 +895,14 @@
     ],
     "바버": [
       {
+        "title": "바버와 에드윈, 30년의 빈티지 데님을 재조명하다",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1RsTkRJdzN4dXAwZ2FBMGRKT2wtMm1kak9SemE5SFpiTDZhVFZNSV9OMXlyTi16cXlkbk5wMHFsYzZhRXNSQnAtbURNenBaT2dObEk4aWJXM3VPdHZMRHhFWjNZVG9GaldZRHBwVFlGWFdRMDQ5OE9zUURwRTk3dkt3?oc=5",
+        "source": "Hypebeast.KR",
+        "pubDate": "2026-12-26T08:00:51.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "크리스마스 겨냥한 백화점 3사… 전시 공간·공연·디저트 팝업 운영",
         "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029671",
         "source": "nbntv.co.kr",
@@ -911,18 +921,18 @@
         "events": [
           "협업·신제품"
         ]
-      },
-      {
-        "title": "바버 비데일 왁스 BARBOUR 자켓 세이지 MWX0018",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MRlk2S1NyNXRGeHpNWmYzRk5CSVV6WkZMTk5PM1lfYWJILThMN0V5UkUtOUl4OUZsYTQ0cE9Jbk1Lcm1GeWpN?oc=5",
-        "source": "판다랭크",
-        "pubDate": "2026-12-18T10:38:10.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "산드로옴므": [],
     "알레그리": [
+      {
+        "title": "\"패딩 일색 겨울 패션은 옛말\"... 코트부터 하이넥까지 선택지 확대 [최...",
+        "link": "https://www.meconomynews.com/news/articleView.html?idxno=205248",
+        "source": "meconomynews.com",
+        "pubDate": "2026-12-27T00:14:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "브라질 아마존 호수들 바닥 드러냈다…800㎢ 거대 호수 70% 축소",
         "link": "https://www.jemin.com/news/articleView.html?idxno=855138",
@@ -988,19 +998,19 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "\"교복 패딩은 이제 그만\"…온화한 겨울 날씨에 '코트' 많이 팔렸다",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=332924",
-        "source": "thepublic.kr",
-        "pubDate": "2026-12-23T06:50:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "질스튜어트뉴욕": [
+      {
+        "title": "\"패딩 일색 겨울 패션은 옛말\"... 코트부터 하이넥까지 선택지 확대 [최...",
+        "link": "https://www.meconomynews.com/news/articleView.html?idxno=205248",
+        "source": "meconomynews.com",
+        "pubDate": "2026-12-27T00:14:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
       {
         "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
         "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
@@ -1062,16 +1072,6 @@
         "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030024",
         "source": "cnbnews.com",
         "pubDate": "2026-12-23T06:38:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "패딩 대신 코트 찾는 소비자들…LF, 주요 브랜드 코트 매출 껑충",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217195",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-12-23T06:20:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
