@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T03:17:15.986Z",
+  "lastUpdated": "2026-12-27T02:46:07.725Z",
   "windowDays": 14,
   "coverage": {
     "total": 15,
@@ -12,7 +12,7 @@
         "폴로 랄프로렌",
         "폴로랄프로렌 남성"
       ],
-      "candidates": 6,
+      "candidates": 5,
       "sources": {
         "google": true,
         "naver": true
@@ -25,7 +25,7 @@
         "빈폴 패션",
         "빈폴맨"
       ],
-      "candidates": 11,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -38,7 +38,7 @@
         "라코스테",
         "라코스테 패션 브랜드"
       ],
-      "candidates": 18,
+      "candidates": 19,
       "sources": {
         "google": true,
         "naver": true
@@ -51,7 +51,7 @@
         "헤지스",
         "헤지스 패션 브랜드"
       ],
-      "candidates": 24,
+      "candidates": 25,
       "sources": {
         "google": true,
         "naver": true
@@ -64,7 +64,7 @@
         "타미힐피거",
         "타미힐피거 패션 브랜드"
       ],
-      "candidates": 14,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "브룩스브라더스",
         "브룩스브라더스 패션 브랜드"
       ],
-      "candidates": 6,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -116,7 +116,7 @@
         "노매뉴얼 브랜드",
         "노매뉴얼 NOMANUAL"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
         "google": true,
         "naver": true
@@ -182,7 +182,7 @@
         "웰메이드 남성복",
         "브루노바피"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -205,6 +205,32 @@
     }
   ],
   "industry": [
+    {
+      "title": "절제된 미니멀리즘에 화려함 더했다... 연말 모임룩의 변신 [최기자의 ...",
+      "link": "https://www.meconomynews.com/news/articleView.html?idxno=205247",
+      "source": "meconomynews.com",
+      "pubDate": "2026-12-27T00:04:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "깃 끝 단추 셔츠, 넥타이와도 어울릴까?",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=431067",
+      "source": "vegannews.co.kr",
+      "pubDate": "2026-12-26T16:52:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
+      "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
+      "source": "enewstoday.co.kr",
+      "pubDate": "2026-12-26T08:47:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
     {
       "title": "[김영권의 기업 이야기]⑤ 토종 의류 브랜드의 저력",
       "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
@@ -249,44 +275,10 @@
       "pubDate": "2026-12-24T07:28:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "에스티오, 제주 서귀포서 STCO 직영점 운영",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDOF9RN0hMOWdTQXIxNTY5M0h1Q2xGQV9ENUctT0RSQVdibkVBM0ZsY2JudFYyYWRtT3JDMncwRzBRS0JiZjhiczZiRDVWTFMx?oc=5",
-      "source": "패션비즈",
-      "pubDate": "2026-12-24T03:41:13.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "LF, 주요 패션 브랜드 코트 판매 증가",
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229862",
-      "source": "apparelnews.co.kr",
-      "pubDate": "2026-12-24T02:40:00.000Z",
-      "sentiment": "negative",
-      "events": []
-    },
-    {
-      "title": "포근한 날씨가 바꾼 겨울 패션…코트 매출 3배 뛰었다",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSUZVYUwwRDA5MTAwTGtaSGZzYVVvWDFDaFRVNHhRQ0hsMHItS3BuUF9IbGR2ODJfdXdQV2hXVE9lc2F6dnRuVXdla1hRN1B6a0hocUZwempEMlJZRFM5OdIBeEFVX3lxTE11bVhUZ2VOTGIwUk1qRmdVbUQtcjF1aVoySk15ZFMxNlpsaFNZT1RBc002VTNNcUdxUlZVUHNjeEhaQ1lJOTZXMWlQS1VkcVZEMEFnYWx4TzBjVE9mdU82Wkp1UGFLQVdmMXBqQk9oYWVIWE1ycjE0cA?oc=5",
-      "source": "뉴시스",
-      "pubDate": "2026-12-23T20:00:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "실적·성장"
-      ]
     }
   ],
   "data": {
     "폴로": [
-      {
-        "title": "폴로 랄프로렌 코튼라운지팬츠 커플 남자 여자 잠옷 파자마 홈웨어 바지",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01MGxfaXc4ai1naDRJSXlsQzlkblJlbEpieDJRclRtN0U2NEtiQ05KTkdpUTIzNmJUT0kybzdNMWR3UHJGRTFB?oc=5",
-        "source": "판다랭크",
-        "pubDate": "2026-12-19T02:31:54.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
       {
         "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
         "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
@@ -307,6 +299,44 @@
       }
     ],
     "빈폴": [
+      {
+        "title": "내년 패션시장 2%대 성장 전망…대표 상품과 팬덤이 성패 가른다",
+        "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92243",
+        "source": "industrynews.co.kr",
+        "pubDate": "2026-12-27T01:18:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[D테일] 연말룩의 포인트는 ‘하이넥’…방한 디테일이 스타일로",
+        "link": "https://www.ddaily.co.kr/page/view/2026122617173286616",
+        "source": "ddaily.co.kr",
+        "pubDate": "2026-12-26T12:51:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "유행보다 개성, 외형보다 내실…2027 패션 키워드 ‘STRIDE’",
+        "link": "https://www.mk.co.kr/article/12242345",
+        "source": "mk.co.kr",
+        "pubDate": "2026-12-26T12:01:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
+        "source": "enewstoday.co.kr",
+        "pubDate": "2026-12-26T08:47:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "내년 패션시장 키워드는 'STRIDE'…저성장 속 선택과 집중 방점",
         "link": "https://www.dailian.co.kr/news/view/1731819/?sc=Naver",
@@ -337,54 +367,12 @@
         "events": []
       },
       {
-        "title": "유행보다 나다운 스타일…2027년 패션 키워드는 ‘차별화’",
-        "link": "https://www.segye.com/newsView/20261224514341?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-12-24T09:19:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
         "title": "빈폴, ‘본질’에 집중한다",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CeFgwdkNvU29LS1gtVWJkVVdsLTFYUm1HcmJOcFlhV1p2U2RXOC1jOC1iMDBZRFcydlpmdmNoRktSNjNiTTJrRlpSazE0dE9FVlNsMEFVUUNtdkhhbDY4QUR4ZlNOT1ZwdDlKM2ludkUxQVl2TlFGUlVR?oc=5",
         "source": "패션포스트",
-        "pubDate": "2026-12-24T00:17:17.000Z",
+        "pubDate": "2026-12-25T02:41:01.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "삼성패션연구소 \"내년 패션시장 2%대 성장…대표 상품·수익성 집중해야...",
-        "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907935",
-        "source": "newsworks.co.kr",
-        "pubDate": "2026-12-23T13:26:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "메가 트렌드는 끝났다…2027 패션업계 새 생존 공식은?",
-        "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009881",
-        "source": "asiatoday.co.kr",
-        "pubDate": "2026-12-23T08:34:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "내년 패션시장 성장률 2.2%로 둔화…명품·대중 브랜드 양극화",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124757",
-        "source": "4th.kr",
-        "pubDate": "2026-12-23T03:06:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
       }
     ],
     "라코스테": [
@@ -405,6 +393,14 @@
         "events": [
           "신규 매장·팝업"
         ]
+      },
+      {
+        "title": "라코스테와 더블유의 컬처 살롱, 어느 음악적 하루",
+        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSF84eEQ0SFZoRGhNVE1tN2ltVmhGb2FjX3hid2poWl9zRnUyb0c2Q05rbjVVTVd3RHp3cVEzbWlSX2JNNjRrRjJOT0hBQ1NIczFVR3JGRXd3UUt1Qlh3Skg2d3BKSmR1WmVNSC1WeWtKcVQxSElnY1pqSHdmRmRmajRfc2Z4bk55Y0hDTncwVGxIakYyQlJpM1I2OVhfdUZkZjJXQnQ3ME1YRm5rc1hYUnd1N0NoMGpJZlA3VWFGeXNEVGsxbmExc09OY0lEd2o2aXAzSHBHdGM5RDdvRUVnaVpuay1GYmdIZG1qRm1FR0NSOFBOQnVSNnpxSm9WaWw0TG95R3FFenAyODgxb1dacVlhOXFFbFBibjRjQ0RnU3ExdUxESXkyV2k2ZzJueHZ6c0NkWF8zUTE4TVRfb3NHZmtUQQ?oc=5",
+        "source": "W Korea",
+        "pubDate": "2026-12-23T01:03:27.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "겨울을 맞이하는 피부를 위한 선택",
@@ -445,17 +441,17 @@
         "pubDate": "2026-12-18T00:20:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
-        "source": "slist.kr",
-        "pubDate": "2026-12-16T23:24:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "헤지스": [
+      {
+        "title": "날씨 추워지자 반려견 옷부터 샀다…패션업계가 ‘펫웨어’ 주목하는 이...",
+        "link": "https://www.segye.com/newsView/20261226503462?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2026-12-26T08:02:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
       {
         "title": "경량패딩만 팔리더니…기온 8도 뚝 떨어지자 롱패딩의 반격",
         "link": "https://www.segye.com/newsView/20261226500831?OutUrl=naver",
@@ -520,19 +516,17 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "한국인보다 더 큰손…방한 관광객 2000만명 'K유통' 지도 바뀌었다",
-        "link": "https://www.peoplewatch.co.kr/article/view/ppw202612210017",
-        "source": "peoplewatch.co.kr",
-        "pubDate": "2026-12-21T08:16:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "타미힐피거": [
+      {
+        "title": "스트라이프 슈트와 패턴 타이, 레더 장갑으로 무장한 파워 드레싱",
+        "link": "https://www.esquirekorea.co.kr/article/1915331",
+        "source": "esquirekorea.co.kr",
+        "pubDate": "2026-12-26T23:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "[이번주뭘살까] 올해 마지막 주말…연말 홈파티·팝업스토어 풍성",
         "link": "https://www.yna.co.kr/view/AKR20261224127800030?input=1195m",
@@ -552,14 +546,6 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "타미힐피거, 트렌디한 남성 스윔웨어 출시",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81QlBuREJBOUw2cGNPZWloQ0RqbnM4TUFaX0VnOHNLQWc4VlBrQlYxNl9QMUhudm9yWHJjZHJ3a1JxZHRMNG9KeExmY0hHSWpOUl8xWXNPWVNIalY2c0xWYW9rWG4?oc=5",
-        "source": "bnt뉴스",
-        "pubDate": "2026-12-24T08:15:50.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "2026 글로벌 패션 M&A '격렬'…브랜드 지형 이렇게 바뀌었다",
@@ -585,14 +571,6 @@
         "source": "news1.kr",
         "pubDate": "2026-12-20T01:07:00.000Z",
         "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[경제산업소식] 하나금융, 취약계층 아동에 맞춤형 행복상자 111개 지원",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124512",
-        "source": "4th.kr",
-        "pubDate": "2026-12-20T00:00:00.000Z",
-        "sentiment": "positive",
         "events": []
       }
     ],
@@ -634,6 +612,14 @@
     ],
     "브룩스브라더스": [
       {
+        "title": "깃 끝 단추 셔츠, 넥타이와도 어울릴까?",
+        "link": "https://www.vegannews.co.kr/news/article.html?no=431067",
+        "source": "vegannews.co.kr",
+        "pubDate": "2026-12-26T16:52:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "‘아빠 옷’ 이미지 벗는다…헤지스·빈폴·브룩스브라더스, 2030 공략",
         "link": "https://www.asiatime.co.kr/article/20261221500400",
         "source": "asiatime.co.kr",
@@ -671,6 +657,17 @@
     ],
     "노매뉴얼": [
       {
+        "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통...",
+        "link": "https://www.hankyung.com/article/202612241656i",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-26T11:01:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업",
+          "입점·유통"
+        ]
+      },
+      {
         "title": "노매뉴얼, 해외 사업 속도…단독 매장 증설",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMHpKblpvQlN6Zi1HMkV0VnVGMDBBMFRlVlNFZDkwQWxQeC1pZnY5clpWMGtrWEJINElSUl9FdG96eENXbXZZNmdPdGJmbEdzbnVjODZOdDMtU3paT3RMWWRpaTB5MU9pWjdaM2NqUVJNdTJEemc?oc=5",
         "source": "어패럴뉴스",
@@ -686,9 +683,9 @@
     "웰메이드": [
       {
         "title": "인디안, 브랜드 철학 담은 스토리텔링 화보로 겨울 스타일링 제안",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kcFJqVlRsUmZXOFMwc29Ja0xsRXVwaVZpYmp4WjIxWnpqUmZOemZZeGVLWlVNeWtiSVExVHE5WHJHSlJ6MnFCbWE3c0dqSUFVOTFfNHVmSnJmaV9hS1HSAWNBVV95cUxOVjlSY04yYVJqMW5CUm5ZNFowcmpqVFZGaE12b2lUd2o5ZDg3a1J4MEdzT3J5LWtlVllMMFFiQVY4c2UyUmRQZnZhM0F3YW1hcHU1bWNQVXhLUUlVOWlEYkl3Slk?oc=5",
-        "source": "스포츠경향",
-        "pubDate": "2026-12-22T22:28:00.000Z",
+        "link": "https://sports.khan.co.kr/article/202612230728003?pt=nv",
+        "source": "sports.khan.co.kr",
+        "pubDate": "2026-12-22T22:30:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -709,14 +706,6 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "인디안, AI 겨울 화보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwdWtvVVlybVc1OEFDT2hyb3hRd3VCb2ptOFM1UGIwMTFldVEyRWdXMzZkdmhiWkVKQTlKTy11aDM5YWNlZTZhaHpoNWd2N3JWak9hWjY0dTktWXJRTmp1V0tndGxjSEljS1Uwcw?oc=5",
-        "source": "중소기업신문",
-        "pubDate": "2026-12-22T02:06:42.000Z",
-        "sentiment": "neutral",
-        "events": []
       },
       {
         "title": "인디안, AI 스토리텔링 화보 세 번째... '리차드무어'의 크리스마스",
