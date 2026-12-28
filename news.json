@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-27T02:20:28.551Z",
+  "lastUpdated": "2026-12-28T02:43:25.942Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 19
+    "withNews": 18
   },
   "diagnostics": [
     {
@@ -12,7 +12,7 @@
         "타임옴므",
         "타임옴므 패션 브랜드"
       ],
-      "candidates": 1,
+      "candidates": 0,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 12,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 14,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,14 @@
   ],
   "industry": [
     {
+      "title": "[송년기획] 2026 올해의 인물",
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229874",
+      "source": "apparelnews.co.kr",
+      "pubDate": "2026-12-27T13:02:00.000Z",
+      "sentiment": "neutral",
+      "events": []
+    },
+    {
       "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
       "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
       "source": "slist.kr",
@@ -545,30 +553,10 @@
       "events": [
         "실적·성장"
       ]
-    },
-    {
-      "title": "올해 패션시장 키워드 'ALCHEMISTS'...연금술사처럼 가치 창조",
-      "link": "https://www.slist.kr/news/articleView.html?idxno=791765",
-      "source": "slist.kr",
-      "pubDate": "2026-12-22T12:46:00.000Z",
-      "sentiment": "neutral",
-      "events": []
     }
   ],
   "data": {
-    "타임옴므": [
-      {
-        "title": "2026 패션비즈 베스트 브랜드 - 여성복 국내 컨템 1위 '타임'",
-        "link": "https://www.fashionbiz.co.kr/article/231805",
-        "source": "fashionbiz.co.kr",
-        "pubDate": "2026-12-13T23:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "협업·신제품"
-        ]
-      }
-    ],
+    "타임옴므": [],
     "띠어리맨": [],
     "솔리드옴므": [
       {
@@ -798,6 +786,16 @@
         ]
       },
       {
+        "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
+        "link": "https://www.yna.co.kr/view/AKR20261225062500030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "2026-12-26T22:15:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
         "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
         "source": "enewstoday.co.kr",
@@ -848,14 +846,6 @@
         "pubDate": "2026-12-17T04:42:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "타임스퀘어, '윈터 시즌오프'서 패션·잡화 최대 78% 할인",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=790448",
-        "source": "slist.kr",
-        "pubDate": "2026-12-16T23:24:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "톰그레이하운드맨": [
@@ -898,7 +888,7 @@
         "title": "바버와 에드윈, 30년의 빈티지 데님을 재조명하다",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1RsTkRJdzN4dXAwZ2FBMGRKT2wtMm1kak9SemE5SFpiTDZhVFZNSV9OMXlyTi16cXlkbk5wMHFsYzZhRXNSQnAtbURNenBaT2dObEk4aWJXM3VPdHZMRHhFWjNZVG9GaldZRHBwVFlGWFdRMDQ5OE9zUURwRTk3dkt3?oc=5",
         "source": "Hypebeast.KR",
-        "pubDate": "2026-12-26T08:00:51.000Z",
+        "pubDate": "2026-12-26T08:04:10.000Z",
         "sentiment": "neutral",
         "events": []
       },
