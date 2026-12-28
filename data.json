@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-27T04:08:44.195Z",
+  "lastUpdated": "2026-12-28T04:37:58.308Z",
   "comparisonAsOf": "2026-11-30",
   "monthKey": "2026-12",
   "monthStartSnapshot": "2026-11-30",
   "monthlySummary": {
     "new": 3,
-    "exit": 1,
-    "pending": 0,
-    "stale": 320
+    "exit": 10,
+    "pending": 1,
+    "stale": 311
   },
   "health": {
     "status": "degraded",
     "issues": [
-      "롯데 수집 품질 게이트 실패: 정상 1/4, 이상 지점 18/19"
+      "롯데 수집 품질 게이트 실패: 정상 2/4, 이상 지점 17/19"
     ]
   },
   "diagnostics": [
@@ -180,8 +180,8 @@
       "storeId": "롯데-0017",
       "company": "롯데",
       "store": "창원점",
-      "status": "stale",
-      "brands": 0,
+      "status": "ok",
+      "brands": 1,
       "successfulPages": 10,
       "failedPages": 0,
       "expectedPages": 10
@@ -348,7 +348,7 @@
       "company": "신세계",
       "store": "광주",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00011",
@@ -390,7 +390,7 @@
       "company": "신세계",
       "store": "센텀",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00008\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00010",
@@ -404,7 +404,7 @@
       "company": "신세계",
       "store": "천안아산",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00003",
@@ -1887,91 +1887,11 @@
       "company": "롯데",
       "store": "창원점",
       "storeId": "롯데-0017",
-      "brand": "질스튜어트뉴욕",
+      "brand": "PAF",
       "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "솔리드옴므",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "시스템옴므",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "지오송지오",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "클럽모나코",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "타임옴므",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "띠어리맨",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "송지오옴므",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
-    },
-    {
-      "company": "롯데",
-      "store": "창원점",
-      "storeId": "롯데-0017",
-      "brand": "바버",
-      "sales": "",
-      "note": "수집 지연 - 직전 정상값 유지",
-      "comparisonCheck": "2026-11-30 입점",
-      "dataQuality": "stale"
+      "note": "신규 입점 재확인 중",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 미입점"
     },
     {
       "company": "롯데",
@@ -5141,6 +5061,96 @@
       "note": "수집 오류 - 직전 정상값 유지",
       "comparisonCheck": "2026-11-30 입점",
       "dataQuality": "stale"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "질스튜어트뉴욕",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "솔리드옴므",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "시스템옴므",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "지오송지오",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "클럽모나코",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "타임옴므",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "띠어리맨",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "송지오옴므",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
+    },
+    {
+      "company": "롯데",
+      "store": "창원점",
+      "storeId": "롯데-0017",
+      "brand": "바버",
+      "sales": "",
+      "note": "이번 달 퇴점",
+      "changeMonth": "2026-12",
+      "comparisonCheck": "2026-11-30 입점"
     },
     {
       "company": "신세계",
