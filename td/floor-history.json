@@ -1,7 +1,39 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-27T07:30:05.960Z",
+  "lastUpdated": "2026-12-28T08:26:29.823Z",
   "events": [
+    {
+      "detectedAt": "2026-12-28T08:26:29.823Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-28T08:26:29.823Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "미아",
+      "storeId": "현대-B00141000",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-28T08:26:29.823Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "여의도",
+      "storeId": "현대-B00140000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-28T08:26:29.823Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "충청",
+      "storeId": "현대-B00147000",
+      "floor": "5F"
+    },
     {
       "detectedAt": "2026-12-25T07:49:47.109Z",
       "type": "도면 변경",
@@ -4386,7 +4418,7 @@
         "폴로",
         "헤지스"
       ],
-      "signature": "9e8f6b018287861edd4eb244846d3a8c2852564c68a24346ffcdc991bea25ec2"
+      "signature": "1b0995aa48116b3983730adef228cf577aa7f19b394a1317aaae1dfcbfbe76e9"
     },
     "현대-B00142000|B2|B2 층 안내도": {
       "company": "현대",
@@ -4712,7 +4744,7 @@
       "label": "1F 층 안내도",
       "url": "floor-maps/hyundai/B00141000/1F.svg",
       "brands": [],
-      "signature": "09b0ea45fd5a1559bb66b062a8fedbb731cc574dd3d8fcf0589fc24084a8d4eb"
+      "signature": "0c1637942aa1606301790fb848a46eaf3e1a91fdcb2e17e42e853bb5860999e9"
     },
     "현대-B00141000|B1|B1 층 안내도": {
       "company": "현대",
@@ -5131,7 +5163,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00140000/B1.svg",
       "brands": [],
-      "signature": "3db3b65944a4327a69935fbfa62e692bc89d955021ecfb974e86a53316a5c653"
+      "signature": "af8eb9e4cec3216c82f65778dc028b8aa45a60dfc4ff7de49c4c132a195218a8"
     },
     "현대-B00140000|B2|B2 층 안내도": {
       "company": "현대",
@@ -5946,7 +5978,7 @@
       "label": "5F 층 안내도",
       "url": "floor-maps/hyundai/B00147000/5F.svg",
       "brands": [],
-      "signature": "e4ce66d111b5e3a63a7689e7a2fb2f4169b24723bedf23f49ce0940b3fcb2d20"
+      "signature": "5553dad9cc4ff03086920a07ae8834e16ae791cfc85756b892aa737f86d84630"
     },
     "현대-B00147000|4F|4F 층 안내도": {
       "company": "현대",
