@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T02:43:25.942Z",
+  "lastUpdated": "2026-12-29T04:35:16.904Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -64,7 +64,7 @@
         "우영미",
         "우영미 패션 브랜드"
       ],
-      "candidates": 9,
+      "candidates": 7,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 13,
+      "candidates": 18,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 13,
+      "candidates": 14,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 14,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 5,
+      "candidates": 6,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,59 @@
   ],
   "industry": [
     {
+      "title": "경량패딩만 1만5000장 팔렸다…2030 푹 빠진 '이 브랜드' [권용훈의 트렌...",
+      "link": "https://www.hankyung.com/article/202612297416i",
+      "source": "hankyung.com",
+      "pubDate": "2026-12-29T04:01:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "협업·신제품",
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "LF 히스 헤지스, 올해 매출 2.2배 성장… 2030 고객 공략 통했다",
+      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160600",
+      "source": "koreaittimes.com",
+      "pubDate": "2026-12-29T00:52:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "[예술돋보기] 인정하고 싶지 않을지라도 (To my chagrin)",
+      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323614",
+      "source": "daejonilbo.com",
+      "pubDate": "2026-12-28T09:00:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "협업·신제품"
+      ]
+    },
+    {
+      "title": "오픈런프로젝트, 1000억 너머 내실경영 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkSVZQVzM4aU1SaDhoTEh2TFJ0aHZ6WjVaRzNGV1AteE9hTlJHTEhZNkt4Z01TSXVvYnZXRlMtbzg1WUduWWx5ajR1LUJiSXU4MDNlRVhZYlN3bm9XdXZDMm1iRzdtRTBT?oc=5",
+      "source": "한국섬유신문",
+      "pubDate": "2026-12-28T05:31:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
+      "title": "[결산] 굿바이 2026년! 패션엔 선정 국내 패션시장 강타한 핫뉴스 TOP 10",
+      "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63637",
+      "source": "fashionn.com",
+      "pubDate": "2026-12-28T04:54:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "신규 매장·팝업",
+        "리뉴얼·확장",
+        "실적·성장"
+      ]
+    },
+    {
       "title": "[송년기획] 2026 올해의 인물",
       "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229874",
       "source": "apparelnews.co.kr",
@@ -505,54 +558,6 @@
       "pubDate": "2026-12-24T00:28:00.000Z",
       "sentiment": "neutral",
       "events": []
-    },
-    {
-      "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4zeXpUcUdMOTFLVUpYcUVfZkZ5M3IzVGFGYklGblNnTmhwREFjVHlQRlFUOXZRX0tKR3RRWUwzRkxSZw?oc=5",
-      "source": "브레이크뉴스",
-      "pubDate": "2026-12-23T06:31:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "패딩 일색 겨울 패션에 변화…다시 주목받는 코트",
-      "link": "http://www.segyebiz.com/newsView/20261223511456?OutUrl=naver",
-      "source": "segyebiz.com",
-      "pubDate": "2026-12-23T05:32:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "올 겨울은 패딩 보다 코트! 확 달라진 요즘 아우터 트렌드 따뜻한 날씨...",
-      "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63598",
-      "source": "fashionn.com",
-      "pubDate": "2026-12-23T02:06:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "올겨울 코트가 뜬다…재킷형부터 맥시 코트까지 판매 호조",
-      "link": "https://www.news1.kr/industry/distribution/6396268",
-      "source": "news1.kr",
-      "pubDate": "2026-12-23T01:39:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "실적·성장"
-      ]
-    },
-    {
-      "title": "패딩 대신 코트 찾는 소비자 늘었다...LF, 주요 브랜드 코트 매출 성장세",
-      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145234",
-      "source": "popcornnews.net",
-      "pubDate": "2026-12-23T00:20:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "실적·성장"
-      ]
     }
   ],
   "data": {
@@ -573,10 +578,34 @@
     "시스템옴므": [],
     "우영미": [
       {
-        "title": "“취향 맞는 커피, 이젠 앱으로 찾아요”…美 ‘코피’ CEO가 한국 찾은...",
-        "link": "https://www.munhwa.com/article/11640922?ref=naver",
-        "source": "munhwa.com",
-        "pubDate": "2026-12-23T12:52:00.000Z",
+        "title": "충북도, 민선9기 첫 조직개편 4급 이상 인사 단행 ··· 3급 5명·4급 14...",
+        "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202212",
+        "source": "ggilbo.com",
+        "pubDate": "2026-12-29T02:30:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[인사]충북도 2027년 1월 1일자",
+        "link": "http://www.breaknews.com/1264726",
+        "source": "breaknews.com",
+        "pubDate": "2026-12-28T11:24:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "[인사] 충청북도",
+        "link": "https://www.nocutnews.co.kr/news/6628140?utm_source=naver&utm_medium=article&utm_campaign=20261228180305",
+        "source": "nocutnews.co.kr",
+        "pubDate": "2026-12-28T09:04:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "김민정·우영미·이용일·이정노·차은녀 부이사관 승진",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taUNEdTBaWUJBemxsQ3RfemxseHdfRjNWMmczZnNEWTZfUWFfT1AzTGJhMERUcXowc01PYm5XUHo1WmthUHE5MGNJbV9CY3l5SlFKenFQajBLYkVPaXctSnowbVZzZmdSWFHSAW5BVV95cUxQbG5Ha1QzdU5jZm1QNUxtckZZN1RkSHhfUTk1RWdfWlFBU1lxZ2U4QW03ZTlXUkV3R05EcHI4WWtxN2E3UHJyTFlwTmY5ODZveFNWYWh1QkV4V3k1aTJaQlZLUUF3dnJrR2U0UE9rdw?oc=5",
+        "source": "중부매일",
+        "pubDate": "2026-12-28T07:56:28.000Z",
         "sentiment": "neutral",
         "events": []
       },
@@ -585,132 +614,94 @@
         "link": "https://www.marieclairekorea.com/fashion/2026/12/in-other-forms/?utm_source=naver&utm_medium=partnership",
         "source": "marieclairekorea.com",
         "pubDate": "2026-12-22T05:46:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "2027 S/S 파리 남성복 패션위크, 내년 1월 19일부터 24일까지 6일동안 개...",
-        "link": "http://www.fashionn.com/board/read_new.php?table=1025&number=63567",
-        "source": "fashionn.com",
-        "pubDate": "2026-12-21T11:32:00.000Z",
-        "sentiment": "neutral",
-        "events": []
+        "sentiment": "positive",
+        "events": [
+          "협업·신제품"
+        ]
       },
       {
         "title": "'독창성' 내세운 지오송지오, 유사 디자인 못 걸렀다...신발 5종 전액 환...",
         "link": "http://www.popcornnews.net/news/articleView.html?idxno=144963",
         "source": "popcornnews.net",
         "pubDate": "2026-12-21T07:00:00.000Z",
-        "sentiment": "negative",
-        "events": []
-      },
-      {
-        "title": "\"안전하고 따뜻한 겨울나기\"…충북도, 취약계층 보호대책 추진",
-        "link": "https://www.nocutnews.co.kr/news/6624404?utm_source=naver&utm_medium=article&utm_campaign=20261219164215",
-        "source": "nocutnews.co.kr",
-        "pubDate": "2026-12-19T07:43:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "충북도, AI로 자활복지 혁신 가속화",
-        "link": "https://www.viva100.com/article/20261216501376",
-        "source": "viva100.com",
-        "pubDate": "2026-12-16T23:36:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "'서류 대신 상담' 충북 자활지원 방식 바꾼다",
-        "link": "https://www.bzeronews.com/news/articleView.html?idxno=826888",
-        "source": "bzeronews.com",
-        "pubDate": "2026-12-16T07:32:00.000Z",
+        "title": "K가방 아베크백, 파리 럭셔리 백화점 문턱 넘다",
+        "link": "https://www.sedaily.com/article/20127129?ref=naver",
+        "source": "sedaily.com",
+        "pubDate": "2026-12-15T22:01:00.000Z",
         "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "충북도, 내년 모든 저소득층 자활 현장에 AI 활용 프로그램 도입",
-        "link": "https://www.news1.kr/local/sejong-chungbuk/6388572",
-        "source": "news1.kr",
-        "pubDate": "2026-12-16T01:53:00.000Z",
-        "sentiment": "neutral",
-        "events": []
+        "events": [
+          "입점·유통"
+        ]
       }
     ],
     "준지": [
       {
-        "title": "불황에도 영토 넓힌 패션업계…유통·국경·산업의 경계를 넘다 [2026 산...",
-        "link": "https://www.kukinews.com/article/view/kuk202612160210?mtm_campaign=naver",
-        "source": "kukinews.com",
-        "pubDate": "2026-12-26T21:02:00.000Z",
+        "title": "안효섭, 톰 행크스·잭 블랙도 제쳤다…한국 배우 최초 기록 세운 2026년",
+        "link": "https://www.tenasia.co.kr/article/2026122977994",
+        "source": "tenasia.co.kr",
+        "pubDate": "2026-12-29T02:01:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
-        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
-        "source": "enewstoday.co.kr",
-        "pubDate": "2026-12-26T08:47:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "[2026 K패션 결산·전망] K패션, 글로벌 영토 확장…2027년 해외 수익화...",
-        "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372835",
-        "source": "ftoday.co.kr",
-        "pubDate": "2026-12-25T04:42:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "리뉴얼·확장"
-        ]
-      },
-      {
-        "title": "창작의 세계를 공유하는 두 세대의 일문이답",
-        "link": "https://www.wkorea.com/2026/12/22/%ec%b0%bd%ec%9e%91%ec%9d%98-%ec%84%b8%ea%b3%84%eb%a5%bc-%ea%b3%b5%ec%9c%a0%ed%95%98%eb%8a%94-%eb%91%90-%ec%84%b8%eb%8c%80%ec%9d%98-%ec%9d%bc%eb%ac%b8%ec%9d%b4%eb%8b%b5/?utm_source=naver&utm_medium=partnership",
-        "source": "wkorea.com",
-        "pubDate": "2026-12-22T07:02:00.000Z",
+        "title": "안효섭, 한국 배우 최초 ‘키즈 초이스’ 성우상..오스카·멧 갈라도 참...",
+        "link": "http://www.breaknews.com/1264861",
+        "source": "breaknews.com",
+        "pubDate": "2026-12-29T01:56:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "2027년 패션의 향방을 가늠할 일곱 가지 질문들",
-        "link": "https://www.marieclairekorea.com/fashion/2026/12/in-other-forms/?utm_source=naver&utm_medium=partnership",
-        "source": "marieclairekorea.com",
-        "pubDate": "2026-12-22T05:46:00.000Z",
+        "title": "드라마·음원·패션 모두 잡은 안효섭, 팬미팅으로 새해 포문",
+        "link": "https://enter.etoday.co.kr/news/view/307315",
+        "source": "enter.etoday.co.kr",
+        "pubDate": "2026-12-29T00:56:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "중국 진출 1년 만에 220만명 찾았다…무신사가 노리는 다음 시장",
-        "link": "https://www.segye.com/newsView/20261219501523?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-12-18T21:52:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "방한객 2000만 시대, 패션 매장이 여행 편의를 챙기는 이유",
-        "link": "http://www.dailypop.kr/news/articleView.html?idxno=105960",
-        "source": "dailypop.kr",
-        "pubDate": "2026-12-18T04:36:00.000Z",
+        "title": "오스카·멧 갈라·빌보드에 성우상까지…안효섭, 국경 넘은 2026년 ‘월...",
+        "link": "https://www.sportsseoul.com/news/read/1659317?ref=naver",
+        "source": "sportsseoul.com",
+        "pubDate": "2026-12-29T00:34:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "삼성패션연구소, 내년 국내 패션시장 2.2% 성장 전망",
-        "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142836",
-        "source": "newslock.co.kr",
-        "pubDate": "2026-12-17T05:14:00.000Z",
+        "title": "할리우드 시상식부터 빌보드·멧 갈라까지…안효섭, 글로벌 스타로 도약...",
+        "link": "https://sports.donga.com/ent/article/all/20261229/135281364/1",
+        "source": "sports.donga.com",
+        "pubDate": "2026-12-29T00:16:00.000Z",
         "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "입점·유통",
-          "리뉴얼·확장",
-          "실적·성장"
-        ]
+        "events": []
+      },
+      {
+        "title": "안효섭, 거침없었던 2026년 행보",
+        "link": "https://www.bntnews.co.kr/article/view/bnt202612290083",
+        "source": "bntnews.co.kr",
+        "pubDate": "2026-12-29T00:10:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "안효섭, 톰 행크스 제치고 美 성우상까지…'케데헌' 타고 글로벌 스타 ...",
+        "link": "https://www.slist.kr/news/articleView.html?idxno=793298",
+        "source": "slist.kr",
+        "pubDate": "2026-12-29T00:08:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "수출 날개 단 K뷰티…양극화 속 새 판 짜는 패션[2026 유통결산③-패션...",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026122815574040649",
+        "source": "newsway.co.kr",
+        "pubDate": "2026-12-28T21:44:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       }
     ],
     "송지오옴므": [],
@@ -776,6 +767,16 @@
     ],
     "비이커": [
       {
+        "title": "[2026 결산] 유니클로는 2조 돌파, 무신사는 상장 추진…달라진 패션 판...",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437138",
+        "source": "daily.hankooki.com",
+        "pubDate": "2026-12-28T21:30:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "그거 속옷 브랜드였어?…제니·카리나도 입더니 '대박'",
         "link": "https://www.hankyung.com/article/2026122734977",
         "source": "hankyung.com",
@@ -838,14 +839,6 @@
         "events": [
           "리뉴얼·확장"
         ]
-      },
-      {
-        "title": "크리스마스를 손꼽아 기다리며 듣는 K-캐럴 4 | 마리끌레르 코리아",
-        "link": "https://www.marieclairekorea.com/culture/2026/12/k-carol/?utm_source=naver&utm_medium=partnership",
-        "source": "marieclairekorea.com",
-        "pubDate": "2026-12-17T04:42:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "톰그레이하운드맨": [
@@ -885,22 +878,20 @@
     ],
     "바버": [
       {
+        "title": "BMW R90을 커스텀 스프링어 포크와 1000cc 업그레이드로 전체 크롬 바버 스타일로 변신! 스페인 벨레스말라가의 Lord Drake Kustoms가 선보인 \"BMW R Springer “Chrome”\" 커스텀 바이크 [World Custom Machines]",
+        "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTWd6RUdyOEtEMVNBd2N3N2VHTF9iWVdKOFhfcWpPTlFSR0c0NGcyd1k3YXE5UUZPbDZKMGRPUHFGT2piUlJqSGVpSkFUS0g1X01ySzZCTVhWY2RYcDZMOXRzMDM3VVdmZ1l5aFJ6LWlLeXN6bEs1azNvVDB1VU8tVTd4QlZNNkdSTVh0R0dUR1Z3cFdVTGFjYVoyN1I4ZWJWLUlJanBJUUttRVpXeUpqRDlHWk56YlNCcXR3TGYxT0lBdEtubjliOXBDWWFzWW9UcWJBUV9xWlFvTS1BTV8zb0ItNVdJOTRTa3N4VVNfR1A3QWR3TkZxSXdrQ1g2d1hDZzVRT294eDd6SVkwRjBUb0JjMEE1V2NYbXh1MmpSdF9JSUttWm9iNEZEQnA1cFFmVHZYeTU5bkZJb0JUYjI4ZUVBT1pEWGp5NUZyalgtc04zcXM?oc=5",
+        "source": "Webike Japan",
+        "pubDate": "2026-12-28T11:38:52.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "바버와 에드윈, 30년의 빈티지 데님을 재조명하다",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1RsTkRJdzN4dXAwZ2FBMGRKT2wtMm1kak9SemE5SFpiTDZhVFZNSV9OMXlyTi16cXlkbk5wMHFsYzZhRXNSQnAtbURNenBaT2dObEk4aWJXM3VPdHZMRHhFWjNZVG9GaldZRHBwVFlGWFdRMDQ5OE9zUURwRTk3dkt3?oc=5",
         "source": "Hypebeast.KR",
         "pubDate": "2026-12-26T08:04:10.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "크리스마스 겨냥한 백화점 3사… 전시 공간·공연·디저트 팝업 운영",
-        "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029671",
-        "source": "nbntv.co.kr",
-        "pubDate": "2026-12-24T04:40:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
       },
       {
         "title": "LF가 수입·판매하는 '바버(Barbour)'는 프랑스 컨템포러리 브랜드 아페쎄(A.P.C.)와 협업한 2026 가을·겨울(FW) 시즌 컬렉션을 출시했다고 밝혔다.",
@@ -1264,10 +1255,36 @@
     "캡틴선샤인": [],
     "PAF": [
       {
+        "title": "[특별기획·상하이 르포] K패션, 중국 핵심 상권의 주류로 올라서다",
+        "link": "http://www.ktnews.com/news/articleView.html?idxno=151191",
+        "source": "ktnews.com",
+        "pubDate": "2026-12-28T05:20:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "올해 패션 산업 키워드는 '연금술사'…\"익숙한 재료에 새 가치\"",
         "link": "https://news.tf.co.kr/read/economy/2402380.htm",
         "source": "news.tf.co.kr",
         "pubDate": "2026-12-17T05:29:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "입점·유통"
+        ]
+      },
+      {
+        "title": "[결산] 굿바이 2026년! 대한민국 패션시장을 뜨겁게 달군 패션 키워드 1...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63517",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-17T02:10:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "불확실성 뚫은 '연금술사'들…2026년 패션, 스포츠·외국인·팬덤이 판 ...",
+        "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69693",
+        "source": "newsroad.co.kr",
+        "pubDate": "2026-12-17T01:06:00.000Z",
         "sentiment": "neutral",
         "events": [
           "입점·유통"
