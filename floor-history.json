@@ -1,7 +1,63 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-28T07:56:38.213Z",
+  "lastUpdated": "2026-12-29T08:01:56.607Z",
   "events": [
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "4F"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "목동",
+      "storeId": "현대-B00142000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "7F"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "3F"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 7F"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "중동",
+      "storeId": "현대-B00143000",
+      "floor": "WEST 3F"
+    },
+    {
+      "detectedAt": "2026-12-29T08:01:56.607Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B2"
+    },
     {
       "detectedAt": "2026-12-28T07:56:38.213Z",
       "type": "도면 변경",
@@ -3973,62 +4029,6 @@
       "store": "부산본점",
       "storeId": "롯데-0005",
       "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "부산본점",
-      "storeId": "롯데-0005",
-      "floor": "에비뉴엘 1F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "수원점",
-      "storeId": "롯데-0349",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실점",
-      "storeId": "롯데-0002",
-      "floor": "03F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "04F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "01F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "롯데",
-      "store": "잠실에비뉴엘",
-      "storeId": "롯데-0348",
-      "floor": "B1F"
-    },
-    {
-      "detectedAt": "2026-11-20T08:17:13.923Z",
-      "type": "도면 변경",
-      "company": "현대",
-      "store": "본점",
-      "storeId": "현대-B00121000",
-      "floor": "3F"
     }
   ],
   "current": {
@@ -6642,7 +6642,7 @@
       "label": "4F 층 안내도",
       "url": "floor-maps/hyundai/B00142000/4F.svg",
       "brands": [],
-      "signature": "43793df5363055c6d372c425f284dccd0f416b07511d6b56d1430bfbfbec2d46"
+      "signature": "57dd3027eb085ea5f64953e435379f38b3158b9336029f978ec4f04bbecaaa31"
     },
     "현대-B00142000|3F|3F 층 안내도": {
       "company": "현대",
@@ -6695,7 +6695,7 @@
         "CP컴퍼니",
         "DKNY맨"
       ],
-      "signature": "f2c24f98302cc9f2cbb9b4a2344a008ef5e98095bb421625ea563b4790bb3a7a"
+      "signature": "673b01289f878843f69c3e3296e26bfacbae7943c75f24a35cc355ddf58e240b"
     },
     "현대-B00142000|B2|B2 층 안내도": {
       "company": "현대",
@@ -7764,7 +7764,7 @@
       "label": "7F 층 안내도",
       "url": "floor-maps/hyundai/B00143000/7F.svg",
       "brands": [],
-      "signature": "a3cec791254456f96dbdbc46eea153e86aa2d3efa2d640b7cbbfdcfba38a7a73"
+      "signature": "1117c9ecfe30089f093aefe76458a9f0e7f43bd81554176ee15a4267e5c69056"
     },
     "현대-B00143000|6F|6F 층 안내도": {
       "company": "현대",
@@ -7814,7 +7814,7 @@
       "label": "3F 층 안내도",
       "url": "floor-maps/hyundai/B00143000/3F.svg",
       "brands": [],
-      "signature": "15ea35b626ad95ce8e20ba2612b1c5fbba7de6dae672d33bcd91aa7522df8946"
+      "signature": "e4946daf617eda14b0aef48d71eec0f5838a0903f4efd482ba127271c0774364"
     },
     "현대-B00143000|2F|2F 층 안내도": {
       "company": "현대",
@@ -7934,7 +7934,7 @@
       "label": "WEST 7F 층 안내도",
       "url": "floor-maps/hyundai/B00143100/7F.svg",
       "brands": [],
-      "signature": "a3cec791254456f96dbdbc46eea153e86aa2d3efa2d640b7cbbfdcfba38a7a73"
+      "signature": "1117c9ecfe30089f093aefe76458a9f0e7f43bd81554176ee15a4267e5c69056"
     },
     "현대-B00143000|WEST 6F|WEST 6F 층 안내도": {
       "company": "현대",
@@ -7974,7 +7974,7 @@
       "label": "WEST 3F 층 안내도",
       "url": "floor-maps/hyundai/B00143100/3F.svg",
       "brands": [],
-      "signature": "15ea35b626ad95ce8e20ba2612b1c5fbba7de6dae672d33bcd91aa7522df8946"
+      "signature": "e4946daf617eda14b0aef48d71eec0f5838a0903f4efd482ba127271c0774364"
     },
     "현대-B00143000|WEST 2F|WEST 2F 층 안내도": {
       "company": "현대",
@@ -8825,7 +8825,7 @@
       "label": "B2 층 안내도",
       "url": "floor-maps/hyundai/B00146000/B2.svg",
       "brands": [],
-      "signature": "d1546fa1194b12571406bf150163f3f1951390ff35f476589ce0585a9c9e1ef2"
+      "signature": "44c37ea367d52dc4d8c9f3035ea5329e9634280e7523e159de7224afb78353e5"
     },
     "현대-B00146000|B3|B3 층 안내도": {
       "company": "현대",
