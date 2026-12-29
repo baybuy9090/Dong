@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-28T03:09:03.029Z",
+  "lastUpdated": "2026-12-29T04:50:13.327Z",
   "windowDays": 14,
   "coverage": {
     "total": 15,
-    "withNews": 11
+    "withNews": 12
   },
   "diagnostics": [
     {
@@ -12,7 +12,7 @@
         "폴로 랄프로렌",
         "폴로랄프로렌 남성"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -25,7 +25,7 @@
         "빈폴 패션",
         "빈폴맨"
       ],
-      "candidates": 12,
+      "candidates": 13,
       "sources": {
         "google": true,
         "naver": true
@@ -38,7 +38,7 @@
         "라코스테",
         "라코스테 패션 브랜드"
       ],
-      "candidates": 18,
+      "candidates": 17,
       "sources": {
         "google": true,
         "naver": true
@@ -51,7 +51,7 @@
         "헤지스",
         "헤지스 패션 브랜드"
       ],
-      "candidates": 17,
+      "candidates": 26,
       "sources": {
         "google": true,
         "naver": true
@@ -90,7 +90,7 @@
         "올젠",
         "올젠 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "브룩스브라더스",
         "브룩스브라더스 패션 브랜드"
       ],
-      "candidates": 10,
+      "candidates": 8,
       "sources": {
         "google": true,
         "naver": true
@@ -116,7 +116,7 @@
         "노매뉴얼 브랜드",
         "노매뉴얼 NOMANUAL"
       ],
-      "candidates": 2,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -142,7 +142,7 @@
         "갤럭시 라이프스타일 삼성물산",
         "GLXY 갤럭시"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -182,7 +182,7 @@
         "웰메이드 남성복",
         "브루노바피"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -206,67 +206,78 @@
   ],
   "industry": [
     {
-      "title": "지오지아, ‘페이크 무스탕 재킷’ 판매량 303% 증가",
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229888",
-      "source": "apparelnews.co.kr",
-      "pubDate": "2026-12-28T02:06:00.000Z",
+      "title": "경량패딩만 1만5000장 팔렸다…2030 푹 빠진 '이 브랜드' [권용훈의 트렌...",
+      "link": "https://www.hankyung.com/article/202612297416i",
+      "source": "hankyung.com",
+      "pubDate": "2026-12-29T04:01:00.000Z",
       "sentiment": "positive",
-      "events": []
+      "events": [
+        "협업·신제품",
+        "실적·성장"
+      ]
     },
     {
-      "title": "[12월 마지막 주] 에이빙 추천, 국내외 주요 전시회",
-      "link": "https://kr.aving.net/news/articleView.html?idxno=1818590",
-      "source": "kr.aving.net",
-      "pubDate": "2026-12-28T01:20:00.000Z",
-      "sentiment": "neutral",
-      "events": []
+      "title": "“여기에 이런 옷도 있었어?”…젊은 고객 끌어모은 비결이",
+      "link": "https://www.mk.co.kr/article/12244881",
+      "source": "mk.co.kr",
+      "pubDate": "2026-12-29T01:34:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
     },
     {
-      "title": "“겨울엔 무스탕”... 신성통상 지오지아, 겨울 남성 패션 수요 공략",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SWXRwbGNKMWktaDZ2b1oxQ1NQdW1JQ1dVT3QzRUhjSXZJaXNHamNqbmFCT18tbGRhYlpaTmowS2xGVUlBcndjVHdHUWlBN2F3?oc=5",
-      "source": "패션비즈",
-      "pubDate": "2026-12-28T00:46:28.000Z",
-      "sentiment": "neutral",
-      "events": []
+      "title": "젊은 고객 잡은 LF 히스 헤지스… 올해 매출 2.2배 성장",
+      "link": "https://economist.co.kr/article/view/ecn202612290013",
+      "source": "economist.co.kr",
+      "pubDate": "2026-12-29T01:28:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "실적·성장"
+      ]
     },
     {
-      "title": "포근한 겨울에 무스탕 뜬다…지오지아, 판매량 4배 '쑥'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YOElsOU4zeDBsTHhtWkVqMXpoYlVoLVc4QUN1d2x6M3pIc1hMNVgzX3hvUGFpQXZPY2pBWGhFRENfWV9mWmFFUWRMSVlGNEZyVzNDRXdBRkRQdw?oc=5",
-      "source": "한국경제",
-      "pubDate": "2026-12-27T23:37:36.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "파렌, 2년 만에 매장 38개 구축",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JelJ5QVBMLWRuc0FFaVc1MmcwNjgtY2lHeTNZbzhTcTQ3VHJ5LVdtQ0MtWjk4dDZmUWdrc0hjdlVOMWlhNTFBMmJwZE5VeDJkUmdfWUVfVFhvcy1xWUZkUWk0NDVBV2pnOEFmaU1FU2ZWN1RreGc?oc=5",
-      "source": "어패럴뉴스",
-      "pubDate": "2026-12-27T13:22:31.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "절제된 미니멀리즘에 화려함 더했다... 연말 모임룩의 변신 [최기자의 ...",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=205247",
-      "source": "meconomynews.com",
-      "pubDate": "2026-12-27T00:04:00.000Z",
-      "sentiment": "neutral",
-      "events": []
-    },
-    {
-      "title": "깃 끝 단추 셔츠, 넥타이와도 어울릴까?",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=431067",
+      "title": "“셔츠 아랫단은 왜 둥글까”…넣어 입기 위한 긴 앞뒤 자락",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=432462",
       "source": "vegannews.co.kr",
-      "pubDate": "2026-12-26T16:52:00.000Z",
+      "pubDate": "2026-12-28T13:24:00.000Z",
       "sentiment": "neutral",
       "events": []
     },
     {
-      "title": "[송년기획] 2026 올해의 인물",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ia0dULTdfZlBpZGdlMTVzVHRIS3BZT05zNzl1SzVJREdTYlo4UjlDbVlTcl9xM3YyZDYxc2haVUxtNmowNWpPdXI0TjF2N2Z3aFJvVTN3azM3dG81bXdqQl9JVHFuYllWV1NOYlFkZWpzTkpLc3c?oc=5",
-      "source": "어패럴뉴스",
-      "pubDate": "2026-12-26T15:00:00.000Z",
+      "title": "지오지아, '페이크 무스탕 자켓' 판매량 303% 증가... 겨울 남성 패션 수...",
+      "link": "https://www.insight.co.kr/news/587767",
+      "source": "insight.co.kr",
+      "pubDate": "2026-12-28T07:18:00.000Z",
+      "sentiment": "negative",
+      "events": []
+    },
+    {
+      "title": "오픈런프로젝트, 1000억 너머 내실경영 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkSVZQVzM4aU1SaDhoTEh2TFJ0aHZ6WjVaRzNGV1AteE9hTlJHTEhZNkt4Z01TSXVvYnZXRlMtbzg1WUduWWx5ajR1LUJiSXU4MDNlRVhZYlN3bm9XdXZDMm1iRzdtRTBT?oc=5",
+      "source": "한국섬유신문",
+      "pubDate": "2026-12-28T05:31:00.000Z",
       "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
+      "title": "[TOP's Pick] [유통] CJ올리브영 \"'올영라이브', 3년간 매출 연평균 87%↑...",
+      "link": "https://www.topdaily.kr/articles/113652",
+      "source": "topdaily.kr",
+      "pubDate": "2026-12-28T05:06:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "실적·성장"
+      ]
+    },
+    {
+      "title": "“정장에도 청바지에도 찰떡?”…요즘 남성들 두꺼운 패딩 대신 ‘이 옷...",
+      "link": "https://www.mk.co.kr/article/12244087",
+      "source": "mk.co.kr",
+      "pubDate": "2026-12-28T04:56:00.000Z",
+      "sentiment": "positive",
       "events": []
     }
   ],
@@ -295,19 +306,48 @@
         "pubDate": "2026-12-16T23:24:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "앤처스, 롯데탑스 기흥점 이어 의왕점 '마크오프' 입점",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229635",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-14T05:46:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
       }
     ],
     "빈폴": [
+      {
+        "title": "수출 날개 단 K뷰티…양극화 속 새 판 짜는 패션[2026 유통결산③-패션...",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026122815574040649",
+        "source": "newsway.co.kr",
+        "pubDate": "2026-12-28T21:44:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[2027전망] 내년 패션시장 2.2% 성장…저성장 돌파구는",
+        "link": "http://www.4th.kr/news/articleView.html?idxno=2125055",
+        "source": "4th.kr",
+        "pubDate": "2026-12-28T08:38:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업",
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "[결산] 굿바이 2026년! 패션엔 선정 국내 패션시장 강타한 핫뉴스 TOP 10",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63637",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-28T04:54:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "빈폴, ‘본질’에 집중한다",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CeFgwdkNvU29LS1gtVWJkVVdsLTFYUm1HcmJOcFlhV1p2U2RXOC1jOC1iMDBZRFcydlpmdmNoRktSNjNiTTJrRlpSazE0dE9FVlNsMEFVUUNtdkhhbDY4QUR4ZlNOT1ZwdDlKM2ludkUxQVl2TlFGUlVR?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-27T21:19:34.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "내년 패션시장 2%대 성장 전망…대표 상품과 팬덤이 성패 가른다",
         "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92243",
@@ -345,43 +385,6 @@
         "pubDate": "2026-12-26T08:47:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "내년 패션시장 키워드는 'STRIDE'…저성장 속 선택과 집중 방점",
-        "link": "https://www.dailian.co.kr/news/view/1731819/?sc=Naver",
-        "source": "dailian.co.kr",
-        "pubDate": "2026-12-26T00:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "새해 영어 공부 결심했다면…백화점 3사 이색 팝업 가볼까[위클리 쇼핑...",
-        "link": "https://www.newsis.com/view/NISX20261224_0003923241",
-        "source": "newsis.com",
-        "pubDate": "2026-12-25T22:00:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
-        "title": "[김영권의 기업 이야기]⑤ 토종 의류 브랜드의 저력",
-        "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
-        "source": "kfenews.co.kr",
-        "pubDate": "2026-12-25T17:06:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "빈폴, ‘본질’에 집중한다",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CeFgwdkNvU29LS1gtVWJkVVdsLTFYUm1HcmJOcFlhV1p2U2RXOC1jOC1iMDBZRFcydlpmdmNoRktSNjNiTTJrRlpSazE0dE9FVlNsMEFVUUNtdkhhbDY4QUR4ZlNOT1ZwdDlKM2ludkUxQVl2TlFGUlVR?oc=5",
-        "source": "패션포스트",
-        "pubDate": "2026-12-25T02:41:01.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "라코스테": [
@@ -391,6 +394,24 @@
         "source": "dynews.co.kr",
         "pubDate": "2026-12-27T11:12:00.000Z",
         "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "라코스테, 인천국제공항 제2여객터미널(T2)에 프리미엄 쇼케이스 매장 오픈",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnhpRkNsdlMwQjJ4SWt6eDk3T0MxQUI5VTIxVVVMNjdvdkI4WEJPZk9lZDVPbmNxUjQza3ZRTjEwdkZiMzhKSHFsM2FmanVGUFE3TFZtWW05LTJEY1MtZlFyb2dFajJKRlFBMnlnclBWRkZuNGR3UTZn?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-27T02:17:13.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "\"같은 겨울옷도 할인 시기 다르네\"…백화점 연말 쇼핑의 기술",
+        "link": "https://www.gpkorea.com/news/articleView.html?idxno=149987",
+        "source": "gpkorea.com",
+        "pubDate": "2026-12-25T06:38:00.000Z",
+        "sentiment": "positive",
         "events": []
       },
       {
@@ -418,16 +439,6 @@
         "events": []
       },
       {
-        "title": "라코스테, 인천국제공항 제2여객터미널(T2)에 프리미엄 쇼케이스 매장 오픈",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91ZnhpRkNsdlMwQjJ4SWt6eDk3T0MxQUI5VTIxVVVMNjdvdkI4WEJPZk9lZDVPbmNxUjQza3ZRTjEwdkZiMzhKSHFsM2FmanVGUFE3TFZtWW05LTJEY1MtZlFyb2dFajJKRlFBMnlnclBWRkZuNGR3UTZn?oc=5",
-        "source": "패션포스트",
-        "pubDate": "2026-12-24T06:44:59.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업"
-        ]
-      },
-      {
         "title": "겨울을 맞이하는 피부를 위한 선택",
         "link": "https://www.vogue.co.kr/2026/12/21/%ea%b2%a8%ec%9a%b8%ec%9d%84-%eb%a7%9e%ec%9d%b4%ed%95%98%eb%8a%94-%ed%94%bc%eb%b6%80%eb%a5%bc-%ec%9c%84%ed%95%9c-%ec%84%a0%ed%83%9d/?utm_source=naver&utm_medium=partnership",
         "source": "vogue.co.kr",
@@ -442,97 +453,94 @@
         "pubDate": "2026-12-20T00:14:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "“크리스마스 특수 잡아라”…복합쇼핑몰, 체험·할인 경쟁 ‘후끈’",
-        "link": "https://www.ekn.kr/web/view.php?key=20261218028535283",
-        "source": "ekn.kr",
-        "pubDate": "2026-12-18T09:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "헤지스": [
       {
-        "title": "[심층분석] 올해 20조 쓴 외국인… 기업 매출 지도 바꾸다",
-        "link": "https://www.globalepic.co.kr/view.php?ud=2026122811554710748439a4874_29",
-        "source": "globalepic.co.kr",
-        "pubDate": "2026-12-28T03:00:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "LF 헤지스 명동점 외국인 매출 80% 증가…\"방한 전후 공략\"",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMDdkWG1pR1FuRW1XVHdKd015ZEI5RGRrWWxrYmduZ0dmV1VPV0l5cWR1X3gtT2dtTTRoOTZ0b0Z1ZkFiZ09MRDhjWnl1aFpJNExZOUVPWVhtbHPSAWBBVV95cUxPdXpTQU9wWEpkVzJqemFBQ2s2dWppMUw0XzRWcV9tQ2cwS1h2TzZhMHpnOGtyM29Zb2dXY010TW9PYkVZMUVWRF9RalVKUVp2Zjc3RzUtMVNpaUVUd25GNVU?oc=5",
-        "source": "연합뉴스",
-        "pubDate": "2026-12-28T01:49:35.000Z",
-        "sentiment": "neutral",
+        "title": "경량패딩만 1만5000장 팔렸다…2030 푹 빠진 '이 브랜드' [권용훈의 트렌...",
+        "link": "https://www.hankyung.com/article/202612297416i",
+        "source": "hankyung.com",
+        "pubDate": "2026-12-29T04:01:00.000Z",
+        "sentiment": "positive",
         "events": [
           "실적·성장"
         ]
       },
       {
-        "title": "한국 여행 시작부터 끝까지… 헤지스, 글로벌 팬덤 키운다",
-        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734183",
-        "source": "the-biz.co.kr",
-        "pubDate": "2026-12-28T01:36:00.000Z",
+        "title": "LF 히스 헤지스, 올해 매출 2.2배 늘어…경량 다운 1만5000장 판매",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTVkFGSjJVd09LS085YlRXQ0QwcmRSNFQ2VFh6OFR6RVBYbkhHTC1UYWQwOU83UEJZMlY3V0NfUXYzMkpwV1NPcUh5aVlPUEd6MU50dTN3Q3pSQdIBVEFVX3lxTFBFcWNrV1VDWlRIQ0M0cHl3VEt6dDBWR3IwNEZPTDVlNFJKOE1OUW1iYnAtU2lPT0l2cTJYb25kUDZKQWN2OTQ4M2FkUE91cU1BTDVQNQ?oc=5",
+        "source": "더팩트",
+        "pubDate": "2026-12-29T03:06:55.000Z",
         "sentiment": "neutral",
         "events": [
-          "신규 매장·팝업"
+          "실적·성장"
         ]
       },
       {
-        "title": "LF 헤지스, 방한 외국인 관광객 대상 고객 경험 전략 강화",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMkx0V0c1aHdWWWZTODM0NWNTOVNhRDNRdmlabWc2VDZrOUxSYVM4QU1GaVFnbllreV8tTWJ3Zks2VXl1aTJyWWJXM3VHQQ?oc=5",
-        "source": "전자신문",
-        "pubDate": "2026-12-28T00:55:22.000Z",
+        "title": "LF 히스 헤지스, 젊은 감성의 프리미엄 전략 통했다! 매출 전년대비 2.2...",
+        "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63646",
+        "source": "fashionn.com",
+        "pubDate": "2026-12-29T01:34:00.000Z",
         "sentiment": "neutral",
-        "events": []
+        "events": [
+          "실적·성장"
+        ]
       },
       {
-        "title": "짐 맡기고 한글 이름 짓고…LF 헤지스의 외국인 공략법",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uSzJ4VGw3VU1iT1BFS2gwY1BDckdQaFZkTGRqMVN4QlhPSDdHdzJwR1R0ME1ma2RYOXJWb0JVZ2F1LTVQX0JRdUM2Rmh0QlQ1TksxdGEzdEczUS1GQ2J5R9IBeEFVX3lxTE1TaGxZc19nRjVzS0t3SUtRVngyTXpXUnd6M1p5Y253c3FNTXlVWVZHcXI3X1NXT2U2NjdiOWo2Y1Bnc2xVdmdrUTR1X1htRUN6Zlp2Q3ZwaUpXeVZQR3YxS0FmUC1JYjJWTzR0Wk0xbUF0c0FWdWhOdQ?oc=5",
+        "title": "\"나이 든 브랜드 아니네\"…2030 겨냥한 히스 헤지스, 매출 2배 '쑥'",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjSVNCc0NLQVhwQ1h6UGZoRzBNMFlkaGRqbmtZSTJ2a2hXNVRSamtlU2ZkYzBGTU01Vk9HZVpxVnJZa2JHcjZIODljcVZwN1drMUItVGZfc085Zw?oc=5",
+        "source": "한국경제",
+        "pubDate": "2026-12-28T23:38:47.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "젊어진 LF 헤지스…서브라인 '히스' 매출 2.2배 증가",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HSFVLa2xORU1pY19UNk9BOHo5cGwwVVFTQllLbjc3eEpDMkJ0U01IYlNtZkYxckRaQlVocEdRc2RVakhYOU9VNWR4RnVxWXZvQ0dIQ18zYWNzNDRSZFlYWlFuaTU1UW82NEZFTDZsdG5idGdJcTFWUtIBeEFVX3lxTE9HSFVLa2xORU1pY19UNk9BOHo5cGwwVVFTQllLbjc3eEpDMkJ0U01IYlNtZkYxckRaQlVocEdRc2RVakhYOU9VNWR4RnVxWXZvQ0dIQ18zYWNzNDRSZFlYWlFuaTU1UW82NEZFTDZsdG5idGdJcTFWUg?oc=5",
         "source": "뉴시스",
-        "pubDate": "2026-12-27T23:29:34.000Z",
+        "pubDate": "2026-12-28T23:33:14.000Z",
         "sentiment": "neutral",
-        "events": []
+        "events": [
+          "실적·성장"
+        ]
       },
       {
-        "title": "LF 헤지스, SNS·문화 체험 앞세워 글로벌 고객 확보",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NZDJ0ckE0SXhIdXJ1NmdWeFRlcjN6Q1hObTlLLUdXU082SXNHXzNudXZUa3JON1o4RDRUQlZUaFR3X08zX1F6bkFQNXRVZTVyOWdNbzdUSVlCNXVybEhxXzRvRjJsdC00N3ZV0gFuQVVfeXFMT0VCSXZVSG1yM0htNEcyQzJUc1NKaEVTejBBLXA4T0R0OERXOHhqUkpWUEdMNnFtZjlMd0RVZGJHOEtsRUZhRG4ydzhyVk9NTi15WmVTU0o3LWx1aEUxRldJM2djeG10R043TVVZZlE?oc=5",
-        "source": "뉴스드림",
-        "pubDate": "2026-12-27T23:00:32.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "'K패션' 對中 수출액 2년 연속 10억 달러 돌파…무신사·LF 등 공략 가속",
-        "link": "https://www.news1.kr/industry/distribution/6398502",
-        "source": "news1.kr",
-        "pubDate": "2026-12-27T21:10:00.000Z",
+        "title": "[2026 행동주의 분석] 옛 LG패션 LF, 오너 지분 60% 육박…자사주 소각은...",
+        "link": "https://dealsite.co.kr/articles/175320",
+        "source": "dealsite.co.kr",
+        "pubDate": "2026-12-28T23:06:00.000Z",
         "sentiment": "positive",
         "events": [
           "실적·성장"
         ]
       },
       {
-        "title": "날씨 추워지자 반려견 옷부터 샀다…패션업계가 ‘펫웨어’ 주목하는 이...",
-        "link": "https://www.segye.com/newsView/20261226503462?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "2026-12-26T08:02:00.000Z",
+        "title": "LF 히스 헤지스(HIS HAZZYS), 프리미엄 감도 높이며 새로운 성장 궤도 진입",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBteHZ4NHBpdWN1VGMyUmY0SnpVdWhYZkp5QXQwaU1ZYktMODBzOWp0a0hqdTFvQjVBb2pod1dNS1U1XzkxcUpncnMwTDQtOXU4bEhySG0tOC1MSDhWTnVKWlBYMmF5dzNQ?oc=5",
+        "source": "핀테크경제신문",
+        "pubDate": "2026-12-28T22:35:46.000Z",
         "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "수출 날개 단 K뷰티…양극화 속 새 판 짜는 패션[2026 유통결산③-패션...",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026122815574040649",
+        "source": "newsway.co.kr",
+        "pubDate": "2026-12-28T21:44:00.000Z",
+        "sentiment": "neutral",
         "events": []
       }
     ],
     "타미힐피거": [
       {
-        "title": "롯데프리미엄아울렛 김해점, 새해맞이 ‘럭키7 페스타’",
-        "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558453",
-        "source": "knnews.co.kr",
-        "pubDate": "2026-12-28T00:36:00.000Z",
+        "title": "롯데프리미엄아울렛 김해점, 새해 '럭키7 페스타'",
+        "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601762",
+        "source": "gnmaeil.com",
+        "pubDate": "2026-12-28T05:12:00.000Z",
         "sentiment": "positive",
         "events": []
       },
@@ -545,6 +553,16 @@
         "events": []
       },
       {
+        "title": "[이번주뭘살까] 올해 마지막 주말…연말 홈파티·팝업스토어 풍성",
+        "link": "https://www.yna.co.kr/view/AKR20261224127800030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "2026-12-25T22:00:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
         "title": "새해 영어 공부 결심했다면…백화점 3사 이색 팝업 가볼까[위클리 쇼핑...",
         "link": "https://www.newsis.com/view/NISX20261224_0003923241",
         "source": "newsis.com",
@@ -555,14 +573,12 @@
         ]
       },
       {
-        "title": "[이번주뭘살까] 올해 마지막 주말…연말 홈파티·팝업스토어 풍성",
-        "link": "https://www.yna.co.kr/view/AKR20261224127800030?input=1195m",
-        "source": "yna.co.kr",
-        "pubDate": "2026-12-25T22:00:00.000Z",
+        "title": "\"같은 겨울옷도 할인 시기 다르네\"…백화점 연말 쇼핑의 기술",
+        "link": "https://www.gpkorea.com/news/articleView.html?idxno=149987",
+        "source": "gpkorea.com",
+        "pubDate": "2026-12-25T06:38:00.000Z",
         "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업"
-        ]
+        "events": []
       },
       {
         "title": "[백화점산책] 롯데백화점 대전점, 크리스마스 연휴 맞아 '선물 상품전'",
@@ -589,14 +605,6 @@
         "events": [
           "입점·유통"
         ]
-      },
-      {
-        "title": "신세계사이먼, 연말 쇼핑 수요 공략…할인전·크리스마스 콘텐츠 강화",
-        "link": "http://www.inews24.com/view/9990083",
-        "source": "inews24.com",
-        "pubDate": "2026-12-20T06:55:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "헨리코튼": [
@@ -619,6 +627,14 @@
     ],
     "올젠": [
       {
+        "title": "탑텐 키운 ‘토종의 힘’… 58년 제조 노하우에 데이터 입힌다 [헤리티...",
+        "link": "https://www.seoul.co.kr/news/plan/Heritage-20/2026/12/29/20261229032002?wlog_tag3=naver",
+        "source": "seoul.co.kr",
+        "pubDate": "2026-12-28T20:06:00.000Z",
+        "sentiment": "negative",
+        "events": []
+      },
+      {
         "title": "올젠, 시간의 흐름 속 깊어지는 삶",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LN1JKN2Fnc3QzWGZEaGJJTGw0bjI4TmhNOGZ5dFFuSDMxTndWdG00bjRHWklrbnloQVRLaU51NkhXYVlzakF4aVBvS0k0TW83MkFmekdjZFhtS0Q2dDBrTHBDc19rcmF5TnNuWHpPaVhvYmtNVHdXTEZ3?oc=5",
         "source": "패션포스트",
@@ -637,19 +653,11 @@
     ],
     "브룩스브라더스": [
       {
-        "title": "CJ ENM·메조미디어·DXE, 국내외 광고 시상식서 12개 상 수상",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02610886645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "2026-12-28T02:16:00.000Z",
+        "title": "CJ ENM, 국내외 광고 시상식서 12개 상…“제작·전략 경쟁력 인정”",
+        "link": "https://biz.heraldcorp.com/article/10981789?ref=naver",
+        "source": "biz.heraldcorp.com",
+        "pubDate": "2026-12-28T05:37:00.000Z",
         "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "“AI·K팝 광고서도 통했다”…CJ ENM, 국내외 시상식 휩쓸어",
-        "link": "https://www.ddaily.co.kr/page/view/2026122810542760036",
-        "source": "ddaily.co.kr",
-        "pubDate": "2026-12-28T02:01:00.000Z",
-        "sentiment": "neutral",
         "events": []
       },
       {
@@ -694,17 +702,19 @@
         "pubDate": "2026-12-20T01:07:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "[경제산업소식] 하나금융, 취약계층 아동에 맞춤형 행복상자 111개 지원",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124512",
-        "source": "4th.kr",
-        "pubDate": "2026-12-20T00:00:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "노매뉴얼": [
+      {
+        "title": "노매뉴얼 김주현 대표 \"독창적 콘셉트로 니치 마켓 공략, 글로벌 성장 열...",
+        "link": "http://www.ktnews.com/news/articleView.html?idxno=151214",
+        "source": "ktnews.com",
+        "pubDate": "2026-12-28T05:54:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
       {
         "title": "KT&G, 릴 하이브리드 디자인 차별화 확대…3,0 아트 컬렉션 한정판 선보...",
         "link": "https://www.sportschosun.com/life/2026-12-28/202612280100160000011962",
@@ -753,7 +763,16 @@
         "events": []
       }
     ],
-    "갤럭시라이프스타일": [],
+    "갤럭시라이프스타일": [
+      {
+        "title": "마운트곡스 지갑 7개월 만에 3만 4,358 BTC 이동…16억 6,000만 달러 규모",
+        "link": "https://www.wikitree.co.kr/articles/1187089",
+        "source": "wikitree.co.kr",
+        "pubDate": "2026-12-28T11:10:00.000Z",
+        "sentiment": "negative",
+        "events": []
+      }
+    ],
     "페라로밀라노": [],
     "에디션": [],
     "웰메이드": [
@@ -788,14 +807,6 @@
         "link": "https://www.fashionbiz.co.kr/article/232051",
         "source": "fashionbiz.co.kr",
         "pubDate": "2026-12-22T01:12:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "가상의 런던 건축가가 고른 겨울옷…인디안, AI 화보 3편 공개",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSblhWdFNONWVXOXdhX296MlFpaEMxTmhMMlRsdTRubS00amlFYUotYTJkNDZ2d0ozYy1CNGpTRlRHRm9ZUnQxdGFNcU84cjVlSEg0V2xsUWRrNXpOVHpQb0U5ckJtdVRDVlVIWA?oc=5",
-        "source": "뉴스탭",
-        "pubDate": "2026-12-22T00:41:43.000Z",
         "sentiment": "neutral",
         "events": []
       }
