@@ -1,7 +1,55 @@
 {
   "schemaVersion": 5,
-  "lastUpdated": "2026-12-29T08:33:25.697Z",
+  "lastUpdated": "2026-12-30T08:07:07.347Z",
   "events": [
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "본점",
+      "storeId": "현대-B00121000",
+      "floor": "1F"
+    },
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "신촌",
+      "storeId": "현대-B00127000",
+      "floor": "10F"
+    },
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "울산",
+      "storeId": "현대-B00129000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "8F"
+    },
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "판교",
+      "storeId": "현대-B00148000",
+      "floor": "B1"
+    },
+    {
+      "detectedAt": "2026-12-30T08:07:07.347Z",
+      "type": "도면 변경",
+      "company": "현대",
+      "store": "대구",
+      "storeId": "현대-B00146000",
+      "floor": "B2"
+    },
     {
       "detectedAt": "2026-12-29T08:33:25.697Z",
       "type": "도면 변경",
@@ -4910,7 +4958,7 @@
       "label": "1F 층 안내도",
       "url": "floor-maps/hyundai/B00121000/1F.svg",
       "brands": [],
-      "signature": "8b83173b67942fb508e25d414ca5082f5ab1a1db81aca5288e9b02b0923c6168"
+      "signature": "e17b9f3f9b3ca95413697824ff8e20f2ae25b6a71c14839034522cce04247d01"
     },
     "현대-B00121000|B1|B1 층 안내도": {
       "company": "현대",
@@ -4990,7 +5038,7 @@
       "label": "10F 층 안내도",
       "url": "floor-maps/hyundai/B00127000/10F.svg",
       "brands": [],
-      "signature": "e142bccaf943a7c6f7d14f3e17c3690ca6f43b4bfaaae6907a70627c1fd9ec77"
+      "signature": "118ca0687575f7d7046d4332fe7878f59bd5016ebc8ee90c1efe861b81cc64fd"
     },
     "현대-B00127000|9F|9F 층 안내도": {
       "company": "현대",
@@ -5421,7 +5469,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00129000/B1.svg",
       "brands": [],
-      "signature": "ee053b90af3d6c47680012b4cf5928999fa2df958dfd3381a012358e60251bde"
+      "signature": "d1bb06782b0c8b5b13788d86abc1bc05db30e65470eb332fc827d60134dfdfbe"
     },
     "현대-B00129000|B2|B2 층 안내도": {
       "company": "현대",
@@ -6306,7 +6354,7 @@
       "label": "8F 층 안내도",
       "url": "floor-maps/hyundai/B00148000/8F.svg",
       "brands": [],
-      "signature": "5e2e8863fb66428e0d1d9739069e40bcaae5945ecd9ab0b3e0fe97bb81e93c4c"
+      "signature": "fd3c18aa02e6fed784161a0f021978b8f571b3ba7e03bec1ebb543f53a36763c"
     },
     "현대-B00148000|7F|7F 층 안내도": {
       "company": "현대",
@@ -6396,7 +6444,7 @@
       "label": "B1 층 안내도",
       "url": "floor-maps/hyundai/B00148000/B1.svg",
       "brands": [],
-      "signature": "8d81279ef2d1d5e3b87e55399189f669bfceb50018fa982a8e03f66a926660c5"
+      "signature": "5f2fe5592700f72e16d669339b54be8edc761ac04b0dd383c7470e142edd278b"
     },
     "현대-B00148000|B2|B2 층 안내도": {
       "company": "현대",
@@ -6565,7 +6613,7 @@
       "label": "B2 층 안내도",
       "url": "floor-maps/hyundai/B00146000/B2.svg",
       "brands": [],
-      "signature": "44c37ea367d52dc4d8c9f3035ea5329e9634280e7523e159de7224afb78353e5"
+      "signature": "d8ef9b05fe9223e80fa5816f07f1d2a071135fa248879538a0aa212e87628f24"
     },
     "현대-B00146000|B3|B3 층 안내도": {
       "company": "현대",
