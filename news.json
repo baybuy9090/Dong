@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T03:18:22.322Z",
+  "lastUpdated": "2026-12-31T03:29:45.903Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
@@ -51,7 +51,7 @@
         "시스템옴므",
         "시스템옴므 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -77,7 +77,7 @@
         "JUUN.J 패션",
         "준지 패션"
       ],
-      "candidates": 16,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "스톤아일랜드",
         "스톤아일랜드 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 3,
       "sources": {
         "google": true,
         "naver": true
@@ -118,7 +118,7 @@
         "C.P. COMPANY 패션",
         "CP COMPANY 패션"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
         "google": true,
         "naver": true
@@ -131,7 +131,7 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 13,
+      "candidates": 11,
       "sources": {
         "google": true,
         "naver": true
@@ -206,7 +206,7 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 9,
+      "candidates": 12,
       "sources": {
         "google": true,
         "naver": true
@@ -245,7 +245,7 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 14,
+      "candidates": 15,
       "sources": {
         "google": true,
         "naver": true
@@ -258,7 +258,7 @@
         "아스페시",
         "아스페시 패션 브랜드"
       ],
-      "candidates": 5,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -270,7 +270,7 @@
       "queries": [
         "DKNY 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -285,7 +285,7 @@
       ],
       "candidates": 10,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -374,7 +374,7 @@
         "PAF 패션 브랜드",
         "포스트아카이브팩션"
       ],
-      "candidates": 6,
+      "candidates": 4,
       "sources": {
         "google": true,
         "naver": true
@@ -483,6 +483,48 @@
   ],
   "industry": [
     {
+      "title": "백화점 3사, 내달 2일부터 신년 정기세일…최대 70% 할인",
+      "link": "https://www.metroseoul.co.kr/article/20261230500688",
+      "source": "metroseoul.co.kr",
+      "pubDate": "2026-12-30T06:04:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
+      "title": "새해 쇼핑 욕망 정조준...백화점 3色 전략",
+      "link": "http://www.00news.co.kr/news/articleView.html?idxno=109172",
+      "source": "00news.co.kr",
+      "pubDate": "2026-12-30T05:32:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업",
+        "협업·신제품"
+      ]
+    },
+    {
+      "title": "신세계百, '온리 신세계 세일'로 새해 연다...11월 '정기세일' 관심도 6...",
+      "link": "https://www.thebigdata.co.kr/view.php?ud=202612301324166535d0a8833aad_23",
+      "source": "thebigdata.co.kr",
+      "pubDate": "2026-12-30T04:30:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
+    {
+      "title": "LF, '1조 브랜드' 헤지스에 새 성장축···\"히스 헤지스 매출 2.2배 '쑥'...",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509977",
+      "source": "enewstoday.co.kr",
+      "pubDate": "2026-12-30T03:30:00.000Z",
+      "sentiment": "positive",
+      "events": [
+        "리뉴얼·확장",
+        "실적·성장"
+      ]
+    },
+    {
       "title": "새해 첫 쇼핑 어디서 할까…마트·백화점 할인 행사 풍성",
       "link": "https://www.socialvalue.kr/news/view/1065578900502694",
       "source": "socialvalue.kr",
@@ -503,17 +545,6 @@
       ]
     },
     {
-      "title": "새해 첫 쇼핑 수요 잡아라…백화점 3사, 신년 정기 세일 돌입",
-      "link": "https://www.donga.com/news/Economy/article/all/20261230/135289184/1",
-      "source": "donga.com",
-      "pubDate": "2026-12-30T01:05:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "신규 매장·팝업",
-        "협업·신제품"
-      ]
-    },
-    {
       "title": "백화점 업계, '신년 정기 세일'…위축된 소비 심리에 활력",
       "link": "https://www.cnbizm.com/news/articleView.html?idxno=326363",
       "source": "cnbizm.com",
@@ -525,16 +556,6 @@
       ]
     },
     {
-      "title": "백화점 3사, 새해 첫 할인 경쟁…최대 70% 세일",
-      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5082721",
-      "source": "newsinside.kr",
-      "pubDate": "2026-12-29T23:34:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "신규 매장·팝업"
-      ]
-    },
-    {
       "title": "롯데·현대·신세계百, 새해 첫 정기세일 돌입…최대 70% 할인에 팝업까...",
       "link": "https://www.news2day.co.kr/article/20261230500012",
       "source": "news2day.co.kr",
@@ -543,27 +564,6 @@
       "events": [
         "신규 매장·팝업"
       ]
-    },
-    {
-      "title": "정미년 첫 정기세일 포문…신세계百, 체험·특가 승부",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/50047",
-      "source": "newstopkorea.com",
-      "pubDate": "2026-12-29T21:02:00.000Z",
-      "sentiment": "positive",
-      "events": [
-        "신규 매장·팝업",
-        "협업·신제품"
-      ]
-    },
-    {
-      "title": "신세계백화점, 겨울 패션부터 문화예술까지…새해 첫 정기세일",
-      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143394",
-      "source": "e-science.co.kr",
-      "pubDate": "2026-12-29T21:00:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "협업·신제품"
-      ]
     }
   ],
   "data": {
@@ -571,16 +571,6 @@
     "띠어리맨": [],
     "솔리드옴므": [],
     "시스템옴므": [
-      {
-        "title": "[분석] 실적 반등한 한섬, 개선흐름 이어질까",
-        "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10369",
-        "source": "tleaves.co.kr",
-        "pubDate": "2026-12-30T00:30:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
       {
         "title": "고물가에 뜬 가성비…국경 허문 K패션·뷰티 시장 [2026 유통업계 결산...",
         "link": "https://www.mk.co.kr/article/12245113",
@@ -660,6 +650,14 @@
     ],
     "준지": [
       {
+        "title": "폴로, 6122억·이익률 26% 굳히기···빈폴·헤지스·헨리코튼 '딜레마'",
+        "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726719",
+        "source": "newsfreezone.co.kr",
+        "pubDate": "2026-12-30T23:38:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
         "title": "오스카·멧 갈라·빌보드에 성우상 수상까지···안효섭, 거침없었던 2...",
         "link": "https://sports.khan.co.kr/article/202612300201003?pt=nv",
         "source": "sports.khan.co.kr",
@@ -716,14 +714,6 @@
         "pubDate": "2026-12-29T00:08:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "수출 날개 단 K뷰티…양극화 속 새 판 짜는 패션[2026 유통결산③-패션...",
-        "link": "https://www.newsway.co.kr/news/view?ud=2026122815574040649",
-        "source": "newsway.co.kr",
-        "pubDate": "2026-12-28T21:44:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "송지오옴므": [],
@@ -751,22 +741,6 @@
         "pubDate": "2026-12-17T04:50:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "무신사, 브랜드 이월 재고 중고시장서 판다…새 판로 마련",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=150996",
-        "source": "ktnews.com",
-        "pubDate": "2026-12-17T00:58:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[유통갤러리] 롯데백화점, 다운부터 골프·키즈까지…연말 쇼핑 대축제...",
-        "link": "https://theviewers.co.kr/View.aspx?No=4362436",
-        "source": "theviewers.co.kr",
-        "pubDate": "2026-12-17T00:42:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "CP컴퍼니": [
@@ -777,17 +751,17 @@
         "pubDate": "2026-12-19T21:01:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "맨시티 오렌지 유니폼, 푸마 x C.P. 컴퍼니 스페셜 에디션 공개",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemFValZLZHdnYmxpMGxNN0ZqRlptWE5yZDZXdnNxX3dhQUozTDhWR3ZyRk5GQy1KYnJXV2ZsTEhDcGFjUVo4SGN1Ti1PRXUyMHB4WDBpWFRVT09zR0ZxaENvWGFZU1VoSHdCRVZKYi1URFNPQmhhUXU3STFHR0RQdEln?oc=5",
-        "source": "PAP Magazine",
-        "pubDate": "2026-12-16T08:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "비이커": [
+      {
+        "title": "겨울 사운드 입힌 비이커, 한남 랜드마크 된 아미 ‘홀리데이 공세’",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdEtxWS1sam1CZ29Edk1aOTFEUzJtLUU0QkRRNDk2dlpPdTJoMy1nb0xPZGwzdUYyR1FFd0Y1NzVhOXRuU3dHQXl5TmhWY0tVcHU5U3o4c1Q0YUxBWnl5RUxpeExKazF6eXBqa2ZMNDBhT29SUGNUa1BUTQ?oc=5",
+        "source": "서울신문",
+        "pubDate": "2026-12-30T14:21:03.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "비이커·아미, 연말연시 ‘홀리데이 마케팅’",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lV2NzVmhRMnpvX09qOEt0SHpJNXVRb0p2X2tlb1hlWWQzUkhvYkxJbXFselFjMGpEdEJrUGNlampsMHFENFpZSENPMy0xMFFK?oc=5",
@@ -851,16 +825,6 @@
         "pubDate": "2026-12-17T06:20:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "올해 패션 산업 키워드는 '연금술사'…\"익숙한 재료에 새 가치\"",
-        "link": "https://news.tf.co.kr/read/economy/2402380.htm",
-        "source": "news.tf.co.kr",
-        "pubDate": "2026-12-17T05:29:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장"
-        ]
       }
     ],
     "톰그레이하운드맨": [
@@ -900,66 +864,68 @@
     ],
     "바버": [
       {
-        "title": "새해 첫 쇼핑 어디서 할까…마트·백화점 할인 행사 풍성",
-        "link": "https://www.socialvalue.kr/news/view/1065578900502694",
-        "source": "socialvalue.kr",
-        "pubDate": "2026-12-30T02:14:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "백화점 3사, 새해 첫 정기세일···최대 70% 할인",
-        "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270192",
-        "source": "whitepaper.co.kr",
-        "pubDate": "2026-12-30T02:10:00.000Z",
+        "title": "[유통] 롯데백화점 최대 50%·롯데마트 한우 반값…현대·신세계백화점...",
+        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434685",
+        "source": "webeconomy.co.kr",
+        "pubDate": "2026-12-30T13:28:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "[테크M 이슈] 얼어붙은 소비 녹일 '신년 세일 전쟁'…백화점 3사, 아우터...",
-        "link": "https://www.techm.kr/news/articleView.html?idxno=158774",
-        "source": "techm.kr",
-        "pubDate": "2026-12-30T01:36:00.000Z",
+        "title": "신세계·현대·롯데백화점, 새해 첫 정기세일… 최대 70% 할인",
+        "link": "https://www.hankookilbo.com/news/article/A2026123010570004196?did=NA",
+        "source": "hankookilbo.com",
+        "pubDate": "2026-12-30T08:01:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "백화점업계 '2027 신년 정기 세일'·'온리 신세계 세일'·'더 세일' 진행",
+        "link": "https://www.wsobi.com/news/articleView.html?idxno=401027",
+        "source": "wsobi.com",
+        "pubDate": "2026-12-30T07:52:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "[Weekly 백화점] 신세계백화점ㆍ현대백화점ㆍ롯데백화점",
-        "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823437",
-        "source": "startuptoday.co.kr",
-        "pubDate": "2026-12-30T01:26:00.000Z",
+        "title": "신세계백화점, 신년 세일 '패션 팝업·문화 전시' 더해",
+        "link": "http://www.finomy.com/news/articleView.html?idxno=271514",
+        "source": "finomy.com",
+        "pubDate": "2026-12-30T07:34:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "새해 쇼핑 욕망 정조준...백화점 3色 전략",
+        "link": "http://www.00news.co.kr/news/articleView.html?idxno=109172",
+        "source": "00news.co.kr",
+        "pubDate": "2026-12-30T05:32:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "백화점 업계, '신년 정기 세일'…위축된 소비 심리에 활력",
-        "link": "https://www.cnbizm.com/news/articleView.html?idxno=326363",
-        "source": "cnbizm.com",
-        "pubDate": "2026-12-30T00:18:00.000Z",
+        "title": "겨울 외투 털어낸다… 백화점 3사, 신년 정기 세일 돌입",
+        "link": "https://www.economytalk.kr/news/articleView.html?idxno=426171",
+        "source": "economytalk.kr",
+        "pubDate": "2026-12-30T05:24:00.000Z",
         "sentiment": "neutral",
         "events": []
       },
       {
-        "title": "백화점 3사, 정미년 첫 세일 돌입 … 소비심리 깨운다",
-        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950309.html",
-        "source": "biz.newdaily.co.kr",
-        "pubDate": "2026-12-29T23:00:00.000Z",
-        "sentiment": "neutral",
+        "title": "“지갑 얇아진 소비자 잡아라”…유통가, 새해부터 할인 공세",
+        "link": "http://www.segyebiz.com/newsView/20261230510743?OutUrl=naver",
+        "source": "segyebiz.com",
+        "pubDate": "2026-12-30T05:16:00.000Z",
+        "sentiment": "positive",
         "events": []
       },
       {
-        "title": "BMW R90을 커스텀 스프링어 포크와 1000cc 업그레이드로 전체 크롬 바버 스타일로 변신! 스페인 벨레스말라가의 Lord Drake Kustoms가 선보인 \"BMW R Springer “Chrome”\" 커스텀 바이크 [World Custom Machines]",
-        "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTWd6RUdyOEtEMVNBd2N3N2VHTF9iWVdKOFhfcWpPTlFSR0c0NGcyd1k3YXE5UUZPbDZKMGRPUHFGT2piUlJqSGVpSkFUS0g1X01ySzZCTVhWY2RYcDZMOXRzMDM3VVdmZ1l5aFJ6LWlLeXN6bEs1azNvVDB1VU8tVTd4QlZNNkdSTVh0R0dUR1Z3cFdVTGFjYVoyN1I4ZWJWLUlJanBJUUttRVpXeUpqRDlHWk56YlNCcXR3TGYxT0lBdEtubjliOXBDWWFzWW9UcWJBUV9xWlFvTS1BTV8zb0ItNVdJOTRTa3N4VVNfR1A3QWR3TkZxSXdrQ1g2d1hDZzVRT294eDd6SVkwRjBUb0JjMEE1V2NYbXh1MmpSdF9JSUttWm9iNEZEQnA1cFFmVHZYeTU5bkZJb0JUYjI4ZUVBT1pEWGp5NUZyalgtc04zcXM?oc=5",
-        "source": "Webike Japan",
-        "pubDate": "2026-12-28T11:38:52.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "바버와 에드윈, 30년의 빈티지 데님을 재조명하다",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1RsTkRJdzN4dXAwZ2FBMGRKT2wtMm1kak9SemE5SFpiTDZhVFZNSV9OMXlyTi16cXlkbk5wMHFsYzZhRXNSQnAtbURNenBaT2dObEk4aWJXM3VPdHZMRHhFWjNZVG9GaldZRHBwVFlGWFdRMDQ5OE9zUURwRTk3dkt3?oc=5",
-        "source": "Hypebeast.KR",
-        "pubDate": "2026-12-26T08:04:10.000Z",
+        "title": "새해 첫 쇼핑 어디서 할까…마트·백화점 할인 행사 풍성",
+        "link": "https://www.socialvalue.kr/news/view/1065578900502694",
+        "source": "socialvalue.kr",
+        "pubDate": "2026-12-30T02:14:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
@@ -1043,6 +1009,16 @@
     ],
     "질스튜어트뉴욕": [
       {
+        "title": "뒤늦은 한파에 패딩 수요 급증…겨울옷 할인 경쟁",
+        "link": "http://www.4th.kr/news/articleView.html?idxno=2125288",
+        "source": "4th.kr",
+        "pubDate": "2026-12-31T03:16:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "\"패딩 일색 겨울 패션은 옛말\"... 코트부터 하이넥까지 선택지 확대 [최...",
         "link": "https://www.meconomynews.com/news/articleView.html?idxno=205248",
         "source": "meconomynews.com",
@@ -1081,10 +1057,10 @@
         ]
       },
       {
-        "title": "포근한 날씨가 바꾼 겨울 패션…코트 매출 3배 뛰었다",
-        "link": "https://www.newsis.com/view/NISX20261223_0003921554",
-        "source": "newsis.com",
-        "pubDate": "2026-12-23T20:00:00.000Z",
+        "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
+        "link": "http://www.breaknews.com/1263359",
+        "source": "breaknews.com",
+        "pubDate": "2026-12-23T07:24:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1105,16 +1081,6 @@
         "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030024",
         "source": "cnbnews.com",
         "pubDate": "2026-12-23T06:38:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
-        "title": "패딩 대신 코트 찾는 소비자들…LF, 주요 브랜드 코트 매출 껑충",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217195",
-        "source": "thefirstmedia.net",
-        "pubDate": "2026-12-23T06:20:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1153,14 +1119,6 @@
         "pubDate": "2026-12-17T07:28:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
-      {
-        "title": "'취향 저격' 더현대 하이, 스마트앱어워드 최고대상",
-        "link": "https://www.newsis.com/view/NISX20261217_0003912821",
-        "source": "newsis.com",
-        "pubDate": "2026-12-17T01:27:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "DKNY맨": [
@@ -1173,10 +1131,10 @@
         "events": []
       },
       {
-        "title": "현대백화점, 해외패션 F/W 시즌오프…50여개 브랜드 최대 50% 할인",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=333145",
-        "source": "thepublic.kr",
-        "pubDate": "2026-12-25T22:46:00.000Z",
+        "title": "현대백화점, 해외패션 50여개 브랜드 시즌오프...'최대 50% 할인'",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=156423",
+        "source": "bizwnews.com",
+        "pubDate": "2026-12-24T23:02:00.000Z",
         "sentiment": "positive",
         "events": []
       },
@@ -1197,6 +1155,14 @@
         "events": [
           "협업·신제품"
         ]
+      },
+      {
+        "title": "\"해외패션 겨울상품 반값까지 낮춰 연말연시 잡는다\" 현대백화점, FW시즌...",
+        "link": "https://www.catchnews.kr/news/articleView.html?idxno=132037",
+        "source": "catchnews.kr",
+        "pubDate": "2026-12-24T06:26:00.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "[유통 레이더] 대상웰라이프·롯데웰푸드·현대백화점, 연말 접점 확대...",
@@ -1220,14 +1186,6 @@
         "source": "asiaa.co.kr",
         "pubDate": "2026-12-24T06:00:00.000Z",
         "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "현대百, 해외패션 시즌오프 돌입…'신명품' 앞세워 연말 소비 공략",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591908343660",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "2026-12-24T05:50:00.000Z",
-        "sentiment": "neutral",
         "events": []
       }
     ],
@@ -1347,24 +1305,6 @@
         "link": "https://news.tf.co.kr/read/economy/2402380.htm",
         "source": "news.tf.co.kr",
         "pubDate": "2026-12-17T05:29:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "입점·유통"
-        ]
-      },
-      {
-        "title": "[결산] 굿바이 2026년! 대한민국 패션시장을 뜨겁게 달군 패션 키워드 1...",
-        "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63517",
-        "source": "fashionn.com",
-        "pubDate": "2026-12-17T02:10:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "불확실성 뚫은 '연금술사'들…2026년 패션, 스포츠·외국인·팬덤이 판 ...",
-        "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69693",
-        "source": "newsroad.co.kr",
-        "pubDate": "2026-12-17T01:06:00.000Z",
         "sentiment": "neutral",
         "events": [
           "입점·유통"
