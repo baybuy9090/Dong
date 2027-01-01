@@ -1,17 +1,19 @@
 {
-  "lastUpdated": "2026-12-31T06:59:28.967Z",
-  "comparisonAsOf": "2026-12-22 최초 수집",
-  "monthKey": "2026-12",
-  "monthStartSnapshot": "2026-12-22 최초 수집",
+  "lastUpdated": "2027-01-01T07:25:21.543Z",
+  "comparisonAsOf": "2026-12-31",
+  "monthKey": "2027-01",
+  "monthStartSnapshot": "2026-12-31",
   "monthlySummary": {
     "new": 0,
     "exit": 0,
     "pending": 0,
-    "stale": 406
+    "stale": 508
   },
   "health": {
-    "status": "ok",
-    "issues": []
+    "status": "degraded",
+    "issues": [
+      "현대 수집 품질 게이트 실패: 정상 0/102, 이상 지점 13/13"
+    ]
   },
   "diagnostics": [
     {
@@ -235,131 +237,92 @@
       "storeId": "현대-B00142000",
       "company": "현대",
       "store": "목동",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00122000",
       "company": "현대",
       "store": "무역센터",
-      "status": "ok",
-      "brands": 4,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00141000",
       "company": "현대",
       "store": "미아",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00121000",
       "company": "현대",
       "store": "본점",
-      "status": "ok",
-      "brands": 0,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00127000",
       "company": "현대",
       "store": "신촌",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00140000",
       "company": "현대",
       "store": "여의도",
-      "status": "ok",
-      "brands": 6,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00129000",
       "company": "현대",
       "store": "울산",
-      "status": "ok",
-      "brands": 9,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00143000",
       "company": "현대",
       "store": "중동",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 2,
-      "failedPages": 0,
-      "expectedPages": 2
+      "status": "error",
+      "error": "모든 건물 호출 실패 (2/2)"
     },
     {
       "storeId": "현대-B00126000",
       "company": "현대",
       "store": "천호",
-      "status": "ok",
-      "brands": 10,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00147000",
       "company": "현대",
       "store": "충청",
-      "status": "ok",
-      "brands": 11,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00145000",
       "company": "현대",
       "store": "킨텍스",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00148000",
       "company": "현대",
       "store": "판교",
-      "status": "ok",
-      "brands": 7,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "현대-B00146000",
       "company": "현대",
       "store": "대구",
-      "status": "ok",
-      "brands": 8,
-      "successfulPages": 1,
-      "failedPages": 0,
-      "expectedPages": 1
+      "status": "error",
+      "error": "모든 건물 호출 실패 (1/1)"
     },
     {
       "storeId": "신세계-SC00002",
@@ -373,7 +336,7 @@
       "company": "신세계",
       "store": "광주",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00006\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00011",
@@ -401,7 +364,7 @@
       "company": "신세계",
       "store": "마산",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00005\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15001 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00005\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00001",
@@ -429,7 +392,7 @@
       "company": "신세계",
       "store": "천안아산",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00009\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     },
     {
       "storeId": "신세계-SC00003",
@@ -450,7 +413,7 @@
       "company": "신세계",
       "store": "경기",
       "status": "error",
-      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00007\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
+      "error": "신세계 요청 실패: fetch failed · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: www.shinsegae.com:443, timeout: 10000ms) · fetch failed / IPv4 대체 요청 실패: Command failed: curl --ipv4 --fail --silent --show-error --location --proto =https --proto-redir =https --connect-timeout 15 --max-time 45 --retry 2 --retry-delay 2 --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 https://www.shinsegae.com/store/floor.do?storeCd=SC00007\ncurl: (28) Connection timed out after 15003 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\ncurl: (28) Connection timed out after 15002 milliseconds\n"
     }
   ],
   "supplementarySources": {},
@@ -462,7 +425,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -472,7 +435,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -482,7 +445,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -492,7 +455,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -502,7 +465,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -512,7 +475,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -522,7 +485,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -532,7 +495,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -542,7 +505,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -552,7 +515,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -562,7 +525,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -572,7 +535,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -582,7 +545,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -592,7 +555,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -602,7 +565,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -612,7 +575,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -622,7 +585,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -632,7 +595,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -642,7 +605,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -652,7 +615,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -662,7 +625,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -672,7 +635,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -682,7 +645,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -692,7 +655,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -702,7 +665,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -712,7 +675,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -722,7 +685,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -732,7 +695,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -742,7 +705,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -752,7 +715,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -762,7 +725,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -772,7 +735,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -782,7 +745,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -792,7 +755,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -802,7 +765,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -812,7 +775,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -822,7 +785,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -832,7 +795,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -842,7 +805,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -852,7 +815,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -862,7 +825,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -872,7 +835,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -882,7 +845,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -892,7 +855,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -902,7 +865,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -912,7 +875,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -922,7 +885,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -932,7 +895,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -942,7 +905,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -952,7 +915,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -962,7 +925,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -972,7 +935,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -982,7 +945,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -992,7 +955,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1002,7 +965,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1012,7 +975,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1022,7 +985,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1032,7 +995,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1042,7 +1005,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1052,7 +1015,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1062,7 +1025,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1072,7 +1035,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1082,7 +1045,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1092,7 +1055,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1102,7 +1065,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1112,7 +1075,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1122,7 +1085,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1132,7 +1095,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1142,7 +1105,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1152,7 +1115,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1162,7 +1125,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1172,7 +1135,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1182,7 +1145,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1192,7 +1155,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1202,7 +1165,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1212,7 +1175,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1222,7 +1185,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1232,7 +1195,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1242,7 +1205,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1252,7 +1215,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1262,7 +1225,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1272,7 +1235,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1282,7 +1245,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1292,7 +1255,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1302,7 +1265,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1312,7 +1275,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1322,7 +1285,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1332,7 +1295,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1342,7 +1305,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1352,7 +1315,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1362,7 +1325,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1372,7 +1335,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1382,7 +1345,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1392,7 +1355,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1402,7 +1365,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1412,7 +1375,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1422,7 +1385,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1432,7 +1395,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1442,7 +1405,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1452,7 +1415,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1462,7 +1425,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1472,7 +1435,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1482,7 +1445,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1492,7 +1455,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1502,7 +1465,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1512,7 +1475,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1522,7 +1485,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1532,7 +1495,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1542,7 +1505,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1552,7 +1515,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1562,7 +1525,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1572,7 +1535,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1582,7 +1545,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1592,7 +1555,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1602,7 +1565,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1612,7 +1575,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1622,7 +1585,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1632,7 +1595,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1642,7 +1605,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1652,7 +1615,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1662,7 +1625,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1672,7 +1635,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1682,7 +1645,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1692,7 +1655,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1702,7 +1665,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1712,7 +1675,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1722,7 +1685,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1732,7 +1695,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1742,7 +1705,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1752,7 +1715,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1762,7 +1725,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1772,7 +1735,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1782,7 +1745,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1792,7 +1755,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1802,7 +1765,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1812,7 +1775,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1822,7 +1785,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1832,7 +1795,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1842,7 +1805,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1852,7 +1815,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1862,7 +1825,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1872,7 +1835,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1882,7 +1845,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1892,7 +1855,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1902,7 +1865,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1912,7 +1875,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1922,7 +1885,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1932,7 +1895,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1942,7 +1905,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1952,7 +1915,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1962,7 +1925,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1972,7 +1935,7 @@
       "brand": "PAT",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1982,7 +1945,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -1992,7 +1955,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2002,7 +1965,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2012,7 +1975,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2022,7 +1985,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2032,7 +1995,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2042,7 +2005,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2052,7 +2015,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2062,7 +2025,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2072,7 +2035,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2082,7 +2045,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2092,7 +2055,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2102,7 +2065,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2112,7 +2075,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2122,7 +2085,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2132,7 +2095,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2142,7 +2105,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2152,7 +2115,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2162,7 +2125,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2172,7 +2135,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2182,7 +2145,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2192,7 +2155,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2202,7 +2165,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2212,7 +2175,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2222,7 +2185,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2232,7 +2195,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2242,7 +2205,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2252,7 +2215,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2262,7 +2225,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2272,7 +2235,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2282,7 +2245,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2292,7 +2255,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2302,7 +2265,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2312,7 +2275,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2322,7 +2285,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2332,7 +2295,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2342,7 +2305,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2352,7 +2315,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2362,7 +2325,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2372,7 +2335,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2382,7 +2345,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2392,7 +2355,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2402,7 +2365,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2412,7 +2375,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2422,7 +2385,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2432,7 +2395,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2442,7 +2405,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2452,7 +2415,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2462,7 +2425,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2472,7 +2435,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2482,7 +2445,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2492,7 +2455,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2502,7 +2465,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2512,7 +2475,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2522,7 +2485,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2532,7 +2495,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2542,7 +2505,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2552,7 +2515,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2562,7 +2525,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2572,7 +2535,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2582,7 +2545,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2592,7 +2555,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2602,7 +2565,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2612,7 +2575,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2622,7 +2585,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2632,7 +2595,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2642,7 +2605,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2652,7 +2615,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2662,7 +2625,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2672,7 +2635,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2682,7 +2645,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2692,7 +2655,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2702,7 +2665,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2712,7 +2675,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2722,7 +2685,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2732,7 +2695,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2742,7 +2705,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2752,7 +2715,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2762,7 +2725,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2772,7 +2735,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2782,7 +2745,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2792,7 +2755,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2802,7 +2765,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2812,7 +2775,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2822,7 +2785,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2832,7 +2795,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2842,7 +2805,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2852,7 +2815,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2862,7 +2825,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2872,7 +2835,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2882,7 +2845,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2892,7 +2855,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2902,7 +2865,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2912,7 +2875,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2922,7 +2885,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2932,7 +2895,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2942,7 +2905,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2952,7 +2915,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2962,7 +2925,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2972,7 +2935,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2982,7 +2945,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -2992,7 +2955,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3002,7 +2965,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3012,7 +2975,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3022,7 +2985,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3032,7 +2995,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3042,7 +3005,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3052,7 +3015,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3062,7 +3025,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3072,7 +3035,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3082,7 +3045,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3092,7 +3055,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3102,7 +3065,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3112,7 +3075,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3122,7 +3085,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3132,7 +3095,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3142,7 +3105,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3152,7 +3115,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3162,7 +3125,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3172,7 +3135,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3182,7 +3145,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3192,7 +3155,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3202,7 +3165,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3212,7 +3175,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3222,7 +3185,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3232,7 +3195,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3242,7 +3205,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3252,7 +3215,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3262,7 +3225,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3272,7 +3235,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3282,7 +3245,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3292,7 +3255,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3302,7 +3265,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3312,7 +3275,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3322,7 +3285,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3332,7 +3295,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3342,7 +3305,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3352,7 +3315,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3362,7 +3325,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3372,7 +3335,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3382,7 +3345,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3392,7 +3355,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3402,7 +3365,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3412,7 +3375,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3422,7 +3385,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3432,7 +3395,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3442,7 +3405,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3452,7 +3415,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -3461,8 +3424,9 @@
       "storeId": "현대-B00142000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3470,8 +3434,9 @@
       "storeId": "현대-B00142000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3479,8 +3444,9 @@
       "storeId": "현대-B00142000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3488,8 +3454,9 @@
       "storeId": "현대-B00142000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3497,8 +3464,9 @@
       "storeId": "현대-B00142000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3506,8 +3474,9 @@
       "storeId": "현대-B00142000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3515,8 +3484,9 @@
       "storeId": "현대-B00142000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3524,8 +3494,9 @@
       "storeId": "현대-B00122000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3533,8 +3504,9 @@
       "storeId": "현대-B00122000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3542,8 +3514,9 @@
       "storeId": "현대-B00122000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3551,8 +3524,9 @@
       "storeId": "현대-B00122000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3560,8 +3534,9 @@
       "storeId": "현대-B00141000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3569,8 +3544,9 @@
       "storeId": "현대-B00141000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3578,8 +3554,9 @@
       "storeId": "현대-B00141000",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3587,8 +3564,9 @@
       "storeId": "현대-B00141000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3596,8 +3574,9 @@
       "storeId": "현대-B00141000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3605,8 +3584,9 @@
       "storeId": "현대-B00141000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3614,8 +3594,9 @@
       "storeId": "현대-B00141000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3623,8 +3604,9 @@
       "storeId": "현대-B00141000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3632,8 +3614,9 @@
       "storeId": "현대-B00141000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3641,16 +3624,17 @@
       "storeId": "현대-B00141000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
       "store": "본점",
       "storeId": "현대-B00121000",
-      "brand": "(확인된 브랜드 없음)",
+      "brand": "(오류)",
       "sales": "",
-      "note": "확인"
+      "note": "모든 건물 호출 실패 (1/1)"
     },
     {
       "company": "현대",
@@ -3658,8 +3642,9 @@
       "storeId": "현대-B00127000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3667,8 +3652,9 @@
       "storeId": "현대-B00127000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3676,8 +3662,9 @@
       "storeId": "현대-B00127000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3685,8 +3672,9 @@
       "storeId": "현대-B00127000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3694,8 +3682,9 @@
       "storeId": "현대-B00127000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3703,8 +3692,9 @@
       "storeId": "현대-B00127000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3712,8 +3702,9 @@
       "storeId": "현대-B00127000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3721,8 +3712,9 @@
       "storeId": "현대-B00127000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3730,8 +3722,9 @@
       "storeId": "현대-B00127000",
       "brand": "에디션",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3739,8 +3732,9 @@
       "storeId": "현대-B00127000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3748,8 +3742,9 @@
       "storeId": "현대-B00127000",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3757,8 +3752,9 @@
       "storeId": "현대-B00140000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3766,8 +3762,9 @@
       "storeId": "현대-B00140000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3775,8 +3772,9 @@
       "storeId": "현대-B00140000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3784,8 +3782,9 @@
       "storeId": "현대-B00140000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3793,8 +3792,9 @@
       "storeId": "현대-B00140000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3802,8 +3802,9 @@
       "storeId": "현대-B00140000",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3811,8 +3812,9 @@
       "storeId": "현대-B00129000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3820,8 +3822,9 @@
       "storeId": "현대-B00129000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3829,8 +3832,9 @@
       "storeId": "현대-B00129000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3838,8 +3842,9 @@
       "storeId": "현대-B00129000",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3847,8 +3852,9 @@
       "storeId": "현대-B00129000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3856,8 +3862,9 @@
       "storeId": "현대-B00129000",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3865,8 +3872,9 @@
       "storeId": "현대-B00129000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3874,8 +3882,9 @@
       "storeId": "현대-B00129000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3883,8 +3892,9 @@
       "storeId": "현대-B00129000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3892,8 +3902,9 @@
       "storeId": "현대-B00143000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3901,8 +3912,9 @@
       "storeId": "현대-B00143000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3910,8 +3922,9 @@
       "storeId": "현대-B00143000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3919,8 +3932,9 @@
       "storeId": "현대-B00143000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3928,8 +3942,9 @@
       "storeId": "현대-B00143000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3937,8 +3952,9 @@
       "storeId": "현대-B00143000",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3946,8 +3962,9 @@
       "storeId": "현대-B00143000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3955,8 +3972,9 @@
       "storeId": "현대-B00143000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3964,8 +3982,9 @@
       "storeId": "현대-B00143000",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3973,8 +3992,9 @@
       "storeId": "현대-B00143000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3982,8 +4002,9 @@
       "storeId": "현대-B00143000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -3991,8 +4012,9 @@
       "storeId": "현대-B00126000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4000,8 +4022,9 @@
       "storeId": "현대-B00126000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4009,8 +4032,9 @@
       "storeId": "현대-B00126000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4018,8 +4042,9 @@
       "storeId": "현대-B00126000",
       "brand": "페라로밀라노",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4027,8 +4052,9 @@
       "storeId": "현대-B00126000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4036,8 +4062,9 @@
       "storeId": "현대-B00126000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4045,8 +4072,9 @@
       "storeId": "현대-B00126000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4054,8 +4082,9 @@
       "storeId": "현대-B00126000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4063,8 +4092,9 @@
       "storeId": "현대-B00126000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4072,8 +4102,9 @@
       "storeId": "현대-B00126000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4081,8 +4112,9 @@
       "storeId": "현대-B00147000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4090,8 +4122,9 @@
       "storeId": "현대-B00147000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4099,8 +4132,9 @@
       "storeId": "현대-B00147000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4108,8 +4142,9 @@
       "storeId": "현대-B00147000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4117,8 +4152,9 @@
       "storeId": "현대-B00147000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4126,8 +4162,9 @@
       "storeId": "현대-B00147000",
       "brand": "웰메이드",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4135,8 +4172,9 @@
       "storeId": "현대-B00147000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4144,8 +4182,9 @@
       "storeId": "현대-B00147000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4153,8 +4192,9 @@
       "storeId": "현대-B00147000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4162,8 +4202,9 @@
       "storeId": "현대-B00147000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4171,8 +4212,9 @@
       "storeId": "현대-B00147000",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4180,8 +4222,9 @@
       "storeId": "현대-B00145000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4189,8 +4232,9 @@
       "storeId": "현대-B00145000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4198,8 +4242,9 @@
       "storeId": "현대-B00145000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4207,8 +4252,9 @@
       "storeId": "현대-B00145000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4216,8 +4262,9 @@
       "storeId": "현대-B00145000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4225,8 +4272,9 @@
       "storeId": "현대-B00145000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4234,8 +4282,9 @@
       "storeId": "현대-B00145000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4243,8 +4292,9 @@
       "storeId": "현대-B00145000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4252,8 +4302,9 @@
       "storeId": "현대-B00148000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4261,8 +4312,9 @@
       "storeId": "현대-B00148000",
       "brand": "브룩스브라더스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4270,8 +4322,9 @@
       "storeId": "현대-B00148000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4279,8 +4332,9 @@
       "storeId": "현대-B00148000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4288,8 +4342,9 @@
       "storeId": "현대-B00148000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4297,8 +4352,9 @@
       "storeId": "현대-B00148000",
       "brand": "노매뉴얼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4306,8 +4362,9 @@
       "storeId": "현대-B00148000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4315,8 +4372,9 @@
       "storeId": "현대-B00146000",
       "brand": "갤럭시라이프스타일",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4324,8 +4382,9 @@
       "storeId": "현대-B00146000",
       "brand": "폴로",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4333,8 +4392,9 @@
       "storeId": "현대-B00146000",
       "brand": "빈폴",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4342,8 +4402,9 @@
       "storeId": "현대-B00146000",
       "brand": "라코스테",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4351,8 +4412,9 @@
       "storeId": "현대-B00146000",
       "brand": "타미힐피거",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4360,8 +4422,9 @@
       "storeId": "현대-B00146000",
       "brand": "헤지스",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4369,8 +4432,9 @@
       "storeId": "현대-B00146000",
       "brand": "헨리코튼",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "현대",
@@ -4378,8 +4442,9 @@
       "storeId": "현대-B00146000",
       "brand": "올젠",
       "sales": "",
-      "note": "확인",
-      "comparisonCheck": "2026-12-22 최초 수집 입점"
+      "note": "수집 오류 - 직전 정상값 유지",
+      "comparisonCheck": "2026-12-31 입점",
+      "dataQuality": "stale"
     },
     {
       "company": "신세계",
@@ -4388,7 +4453,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4398,7 +4463,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4408,7 +4473,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4418,7 +4483,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4428,7 +4493,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4438,7 +4503,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4448,7 +4513,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4458,7 +4523,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4468,7 +4533,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4478,7 +4543,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4488,7 +4553,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4498,7 +4563,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4508,7 +4573,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4518,7 +4583,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4528,7 +4593,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4538,7 +4603,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4548,7 +4613,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4558,7 +4623,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4568,7 +4633,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4578,7 +4643,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4588,7 +4653,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4598,7 +4663,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4608,7 +4673,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4618,7 +4683,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4628,7 +4693,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4638,7 +4703,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4648,7 +4713,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4658,7 +4723,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4668,7 +4733,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4678,7 +4743,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4688,7 +4753,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4698,7 +4763,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4708,7 +4773,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4718,7 +4783,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4728,7 +4793,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4738,7 +4803,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4748,7 +4813,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4758,7 +4823,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4768,7 +4833,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4778,7 +4843,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4788,7 +4853,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4798,7 +4863,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4808,7 +4873,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4818,7 +4883,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4828,7 +4893,7 @@
       "brand": "에디션",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4838,7 +4903,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4848,7 +4913,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4858,7 +4923,7 @@
       "brand": "페라로밀라노",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4868,7 +4933,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4878,7 +4943,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4888,7 +4953,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4898,7 +4963,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4908,7 +4973,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4918,7 +4983,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4928,7 +4993,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4938,7 +5003,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4948,7 +5013,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4958,7 +5023,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4968,7 +5033,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4978,7 +5043,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4988,7 +5053,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -4998,7 +5063,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5008,7 +5073,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5018,7 +5083,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5028,7 +5093,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5038,7 +5103,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5048,7 +5113,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5058,7 +5123,7 @@
       "brand": "웰메이드",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5068,7 +5133,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5078,7 +5143,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5088,7 +5153,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5098,7 +5163,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5108,7 +5173,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5118,7 +5183,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5128,7 +5193,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5138,7 +5203,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5148,7 +5213,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5158,7 +5223,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5168,7 +5233,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5178,7 +5243,7 @@
       "brand": "노매뉴얼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5188,7 +5253,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5198,7 +5263,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5208,7 +5273,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5218,7 +5283,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5228,7 +5293,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5238,7 +5303,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5248,7 +5313,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5258,7 +5323,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5268,7 +5333,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5278,7 +5343,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5288,7 +5353,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5298,7 +5363,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5308,7 +5373,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5318,7 +5383,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5328,7 +5393,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5338,7 +5403,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5348,7 +5413,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5358,7 +5423,7 @@
       "brand": "갤럭시라이프스타일",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5368,7 +5433,7 @@
       "brand": "라코스테",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5378,7 +5443,7 @@
       "brand": "브룩스브라더스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5388,7 +5453,7 @@
       "brand": "빈폴",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5398,7 +5463,7 @@
       "brand": "올젠",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5408,7 +5473,7 @@
       "brand": "타미힐피거",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5418,7 +5483,7 @@
       "brand": "폴로",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5428,7 +5493,7 @@
       "brand": "헤지스",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     },
     {
@@ -5438,7 +5503,7 @@
       "brand": "헨리코튼",
       "sales": "",
       "note": "수집 오류 - 직전 정상값 유지",
-      "comparisonCheck": "2026-12-22 최초 수집 입점",
+      "comparisonCheck": "2026-12-31 미입점",
       "dataQuality": "stale"
     }
   ]
