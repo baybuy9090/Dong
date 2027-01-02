@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:57:19.625Z",
+  "lastUpdated": "2027-01-02T03:38:33.459Z",
   "windowDays": 14,
   "coverage": {
     "total": 15,
@@ -25,7 +25,7 @@
         "빈폴 패션",
         "빈폴맨"
       ],
-      "candidates": 15,
+      "candidates": 16,
       "sources": {
         "google": true,
         "naver": true
@@ -38,7 +38,7 @@
         "라코스테",
         "라코스테 패션 브랜드"
       ],
-      "candidates": 19,
+      "candidates": 22,
       "sources": {
         "google": true,
         "naver": true
@@ -103,7 +103,7 @@
         "브룩스브라더스",
         "브룩스브라더스 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 9,
       "sources": {
         "google": true,
         "naver": true
@@ -291,6 +291,16 @@
         "events": []
       },
       {
+        "title": "IPARK몰, 1월 패션파크 팝업 행사…브랜드 최대 80% 할인",
+        "link": "https://www.cstimes.com/news/articleView.html?idxno=733817",
+        "source": "cstimes.com",
+        "pubDate": "2026-12-30T04:26:00.000Z",
+        "sentiment": "positive",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
         "title": "아이파크몰·롯데百, 새해 맞아 겨울 패션 행사 진행",
         "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213827",
         "source": "lcnews.co.kr",
@@ -307,17 +317,17 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "“크리스마스 특수 잡아라”…복합쇼핑몰, 체험·할인 경쟁 ‘후끈’",
-        "link": "https://www.ekn.kr/web/view.php?key=20261218028535283",
-        "source": "ekn.kr",
-        "pubDate": "2026-12-18T09:00:00.000Z",
-        "sentiment": "neutral",
-        "events": []
       }
     ],
     "빈폴": [
+      {
+        "title": "빈폴, ‘본질’에 집중한다",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CeFgwdkNvU29LS1gtVWJkVVdsLTFYUm1HcmJOcFlhV1p2U2RXOC1jOC1iMDBZRFcydlpmdmNoRktSNjNiTTJrRlpSazE0dE9FVlNsMEFVUUNtdkhhbDY4QUR4ZlNOT1ZwdDlKM2ludkUxQVl2TlFGUlVR?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-31T03:46:28.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "폴로, 6122억·이익률 26% 굳히기···빈폴·헤지스·헨리코튼 '딜레마'",
         "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726719",
@@ -345,12 +355,14 @@
         "events": []
       },
       {
-        "title": "빈폴, ‘본질’에 집중한다",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CeFgwdkNvU29LS1gtVWJkVVdsLTFYUm1HcmJOcFlhV1p2U2RXOC1jOC1iMDBZRFcydlpmdmNoRktSNjNiTTJrRlpSazE0dE9FVlNsMEFVUUNtdkhhbDY4QUR4ZlNOT1ZwdDlKM2ludkUxQVl2TlFGUlVR?oc=5",
-        "source": "패션포스트",
-        "pubDate": "2026-12-29T12:09:57.000Z",
+        "title": "[2026 결산] 내수 둔화 속 해외로 눈 돌린 패션...내년 관건은 '내실'",
+        "link": "https://www.mediapen.com/news/view/1147742",
+        "source": "mediapen.com",
+        "pubDate": "2026-12-29T07:50:00.000Z",
         "sentiment": "neutral",
-        "events": []
+        "events": [
+          "신규 매장·팝업"
+        ]
       },
       {
         "title": "수출 날개 단 K뷰티…양극화 속 새 판 짜는 패션[2026 유통결산③-패션...",
@@ -382,20 +394,35 @@
         "events": [
           "신규 매장·팝업"
         ]
-      },
-      {
-        "title": "내년 패션시장 2%대 성장 전망…대표 상품과 팬덤이 성패 가른다",
-        "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92243",
-        "source": "industrynews.co.kr",
-        "pubDate": "2026-12-27T01:18:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "신규 매장·팝업",
-          "실적·성장"
-        ]
       }
     ],
     "라코스테": [
+      {
+        "title": "[유통가 패트롤] 새해부터 지갑 열기 경쟁...백화점 3사, 첫 정기세일 돌...",
+        "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149130",
+        "source": "opinionnews.co.kr",
+        "pubDate": "2027-01-02T00:36:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "패딩·코트 한 바구니에 3만원부터…한우·방어회도 반값, 어디길래",
+        "link": "https://www.segye.com/newsView/20270102501453?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2027-01-02T00:02:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
+        "title": "백화점 신년 세일·팝업부터 마트 한우 반값까지…새해 첫 주말 쇼핑[주...",
+        "link": "https://www.news1.kr/industry/distribution/6404553",
+        "source": "news1.kr",
+        "pubDate": "2027-01-01T22:00:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
       {
         "title": "인간적인 ‘어긋남’에 주목하세요, 2027 봄/여름 주요 트렌드",
         "link": "https://www.vogue.co.kr/2027/01/01/%ec%9d%b8%ea%b0%84%ec%a0%81%ec%9d%b8-%ec%96%b4%ea%b8%8b%eb%82%a8%ec%97%90-%ec%a3%bc%eb%aa%a9%ed%95%98%ec%84%b8%ec%9a%94-2027-%eb%b4%84-%ec%97%ac%eb%a6%84-%ec%a3%bc%ec%9a%94/?utm_source=naver&utm_medium=partnership",
@@ -435,33 +462,33 @@
         "pubDate": "2026-12-31T01:02:00.000Z",
         "sentiment": "positive",
         "events": []
-      },
+      }
+    ],
+    "헤지스": [
       {
-        "title": "12월 31일 비트버니 퀴즈 정답 ‘청약철회권’…H포인트도",
-        "link": "https://www.vegannews.co.kr/news/article.html?no=434276",
-        "source": "vegannews.co.kr",
-        "pubDate": "2026-12-30T23:14:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "[유통] 롯데백화점 최대 50%·롯데마트 한우 반값…현대·신세계백화점...",
-        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434685",
-        "source": "webeconomy.co.kr",
-        "pubDate": "2026-12-30T13:28:00.000Z",
+        "title": "햄버거 세트 반값에 숙박 1박 3만원대…새해 첫 주말, 지갑 여는 할인전",
+        "link": "https://www.segye.com/newsView/20270102501472?OutUrl=naver",
+        "source": "segye.com",
+        "pubDate": "2027-01-02T00:32:00.000Z",
         "sentiment": "positive",
         "events": []
       },
       {
-        "title": "대구신세계百 '트래디셔널 시즌오프'",
-        "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=570029",
-        "source": "idaegu.co.kr",
-        "pubDate": "2026-12-30T12:34:00.000Z",
+        "title": "한우 반값에 ‘금 1돈’ 복권까지…유통가, 새해 첫날부터 세일 대전",
+        "link": "https://www.sedaily.com/article/20133420?ref=naver",
+        "source": "sedaily.com",
+        "pubDate": "2027-01-01T07:01:00.000Z",
         "sentiment": "neutral",
         "events": []
-      }
-    ],
-    "헤지스": [
+      },
+      {
+        "title": "이번 주말에 어른이 볼 만한, 디즈니 플러스 영화 40편",
+        "link": "https://www.gqkorea.co.kr/2027/01/01/%ec%9d%b4%eb%b2%88-%ec%a3%bc%eb%a7%90%ec%97%90-%ec%96%b4%eb%a5%b8%ec%9d%b4-%eb%b3%bc-%eb%a7%8c%ed%95%9c-%eb%94%94%ec%a6%88%eb%8b%88-%ed%94%8c%eb%9f%ac%ec%8a%a4-%ec%98%81%ed%99%94-40%ed%8e%b8/?utm_source=naver&utm_medium=partnership",
+        "source": "gqkorea.co.kr",
+        "pubDate": "2027-01-01T06:19:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "G마켓 새해 첫 '월첫세일' 시작…겨울용품·뷰티 특가",
         "link": "https://www.seoultimes.news/news/article.html?no=2000104267",
@@ -506,30 +533,6 @@
         "source": "newsian.co.kr",
         "pubDate": "2026-12-31T05:34:00.000Z",
         "sentiment": "negative",
-        "events": []
-      },
-      {
-        "title": "G마켓, 1월 1일부터 5일간 '월첫세일'…인기 상품 1500개 할인",
-        "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=308058",
-        "source": "newsquest.co.kr",
-        "pubDate": "2026-12-31T05:10:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
-        "title": "오리온 성운부터 8억 광년 은하단까지…로먼은 왜 이곳을 바라봤나[코스...",
-        "link": "https://www.nocutnews.co.kr/news/6629489?utm_source=naver&utm_medium=article&utm_campaign=20261231120039",
-        "source": "nocutnews.co.kr",
-        "pubDate": "2026-12-31T03:01:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "G마켓·11번가, 새해 첫날부터 겨울 패션·뷰티 할인전",
-        "link": "https://www.etoday.co.kr/news/view/2667280",
-        "source": "etoday.co.kr",
-        "pubDate": "2026-12-31T02:10:00.000Z",
-        "sentiment": "positive",
         "events": []
       }
     ],
@@ -653,6 +656,16 @@
     ],
     "브룩스브라더스": [
       {
+        "title": "브룩스브라더스, 젊은층 공략 통했다…패션 플랫폼 매출 51% 성장",
+        "link": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPd0o5U0FUODVjaS1NR3JhRE5GNUpEdktzYWlLODhlQnRjbks1NWxWZGhpQ1JBSTI0dzZWMVN5RnpScmlvVmw0RXp6Y3VYZU9HRkZpNjJ3OXZ3dFNETmhIZUpNWGdGb1BEZjdvbTRVX2Y3Vk5CeHFHcWtuVEtFUDNOVnRlUTJXU3ZMZ2I0N0NTT1BxTzE0N05FT3hNbWtFRkY3dHVaQTVKTjNNM1h4akVpRUZmRENuRFRyUFd0ZXc3WjlQZWhmQTQtRGNzX3ZfSVJHVU80MG1HT2t1Sno0c1RPTVQzYTVIYWVlTEh2LTJIeVpRYTRHcTBlVWNfdmFiMHNsQVUzUEZkUEpmZkhXSUNORjVFb0liWGY1OUlCUzJ5bHpfLVlIUzdfMmxmQmYtUW91dW50c0JpUVMtSTd1N0R3RTY3bm1QMmg4SzZfVmQ0UGhfc1RLUGVSTVlNRUdmLWp5TXY3cTFlZTNPN09uMFBlRWlrMWM2WEpybWpJajMwSFJoM1ZwUWhpT2NwX1VkMWFJdFZNS0ZVR2VFV2NONXJBXzNIZHFqSGpWV1NJa2hYV3l2X0kxVWNBcjVHel9pS1kyalcwQnM3d2RPQ3NIVGZySTdWZnc2a3ZZMnQwdVdvLUFMVTFCa0ZrQ3FJNERndzI1dGRveEpuMDNWcFIxakQ5cFRkSlRmc3VpSTBXSkNkV0M2UXpJakd2RThaOHE3UkQzR19tYmxldnl3MWduQXVQLWxKcHczbnVJRWt3dU1QSktzcnk4Vmw2ZDhTclBCWktMVUFlRVp0OU5jWkZ1VzczNVZ4alRJQUs5MHdtM0ZDVnA4R1p4RnVlVXRSeE9zSjN4YWstcFkxX2hYZ3J1d1M3cmdoaHYxRnFjck1TdkRwYm5xaHJYVDBXX29JejIyM2dadnoyZkdUM3p5Qk4xNGdOM05kTE9wTkhtb0pZdllWNnVnUjZ3dnN0czhPbVJIQkVXY0otOExPSEdUbVNtRElOT2ltd0tUT01HVDBfWXp4MF96MDAyaXFXemNqOHZsNFRLa0k0d0FCWnBuZEZ1ZjFrNFpGLVZ0UFJ6WXlDbVBoanJjdw?oc=5",
+        "source": "전자신문",
+        "pubDate": "2027-01-01T00:53:56.000Z",
+        "sentiment": "positive",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
         "title": "CJ ENM, 국내외 광고 시상식서 12개 상…“제작·전략 경쟁력 인정”",
         "link": "https://biz.heraldcorp.com/article/10981789?ref=naver",
         "source": "biz.heraldcorp.com",
@@ -708,14 +721,6 @@
         "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454903",
         "source": "businesspost.co.kr",
         "pubDate": "2026-12-20T05:10:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "신세계사이먼, 여주·파주·부산 등 5개 아울렛 '크리스마스 페스타'",
-        "link": "https://www.news1.kr/industry/distribution/6392639",
-        "source": "news1.kr",
-        "pubDate": "2026-12-20T01:07:00.000Z",
         "sentiment": "neutral",
         "events": []
       }
