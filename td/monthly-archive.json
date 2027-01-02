@@ -1,4 +1,12 @@
 {
-  "generatedAt": "2027-01-01T07:52:53.581Z",
-  "months": []
+  "generatedAt": "2027-01-02T07:21:53.412Z",
+  "months": [
+    {
+      "month": "2027-01",
+      "baselineSnapshot": "2026-12-31",
+      "endSnapshot": "2027-01-02",
+      "new": [],
+      "exit": []
+    }
+  ]
 }
