@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T03:45:05.677Z",
+  "lastUpdated": "2027-01-02T03:10:55.022Z",
   "windowDays": 14,
   "coverage": {
     "total": 37,
-    "withNews": 17
+    "withNews": 18
   },
   "diagnostics": [
     {
@@ -14,7 +14,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -27,7 +27,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -40,7 +40,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -53,7 +53,7 @@
       ],
       "candidates": 2,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -66,7 +66,7 @@
       ],
       "candidates": 9,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -79,7 +79,7 @@
       ],
       "candidates": 17,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -92,7 +92,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -105,7 +105,7 @@
       ],
       "candidates": 1,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -120,7 +120,7 @@
       ],
       "candidates": 1,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -131,9 +131,9 @@
         "비이커",
         "비이커 패션 브랜드"
       ],
-      "candidates": 8,
+      "candidates": 7,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -143,9 +143,9 @@
       "queries": [
         "톰그레이하운드 패션"
       ],
-      "candidates": 3,
+      "candidates": 2,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -157,7 +157,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -170,7 +170,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -182,7 +182,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -193,9 +193,9 @@
         "지오송지오",
         "지오송지오 패션 브랜드"
       ],
-      "candidates": 2,
+      "candidates": 1,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -206,9 +206,9 @@
         "바버",
         "바버 패션 브랜드"
       ],
-      "candidates": 9,
+      "candidates": 11,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -221,7 +221,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -232,9 +232,9 @@
         "알레그리",
         "알레그리 패션 브랜드"
       ],
-      "candidates": 15,
+      "candidates": 16,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -245,9 +245,9 @@
         "질스튜어트뉴욕",
         "질스튜어트뉴욕 패션 브랜드"
       ],
-      "candidates": 17,
+      "candidates": 14,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -260,7 +260,7 @@
       ],
       "candidates": 5,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -272,7 +272,7 @@
       ],
       "candidates": 8,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -285,7 +285,7 @@
       ],
       "candidates": 10,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -296,9 +296,9 @@
         "맨온더분",
         "맨온더분 패션 브랜드"
       ],
-      "candidates": 0,
+      "candidates": 1,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -311,7 +311,7 @@
       ],
       "candidates": 1,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -324,7 +324,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -337,7 +337,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -350,7 +350,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -363,7 +363,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -376,7 +376,7 @@
       ],
       "candidates": 2,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -388,7 +388,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -399,9 +399,9 @@
         "이스트로그 패션",
         "프레이트 패션"
       ],
-      "candidates": 1,
+      "candidates": 2,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -414,7 +414,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -427,7 +427,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -439,7 +439,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -451,7 +451,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -463,7 +463,7 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
@@ -475,13 +475,23 @@
       ],
       "candidates": 0,
       "sources": {
-        "google": false,
+        "google": true,
         "naver": true
       },
       "status": "ok"
     }
   ],
   "industry": [
+    {
+      "title": "[유통가 패트롤] 새해부터 지갑 열기 경쟁...백화점 3사, 첫 정기세일 돌...",
+      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149130",
+      "source": "opinionnews.co.kr",
+      "pubDate": "2027-01-02T00:36:00.000Z",
+      "sentiment": "neutral",
+      "events": [
+        "신규 매장·팝업"
+      ]
+    },
     {
       "title": "[전망] AI 확산과 반작용! 2027년 대한민국 패션시장을 관통할 패션 키워...",
       "link": "http://www.fashionn.com/board/read_new.php?table=1004&number=63674",
@@ -551,16 +561,6 @@
         "리뉴얼·확장",
         "실적·성장"
       ]
-    },
-    {
-      "title": "[Weekly 백화점] 신세계백화점ㆍ현대백화점ㆍ롯데백화점",
-      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823437",
-      "source": "startuptoday.co.kr",
-      "pubDate": "2026-12-30T01:26:00.000Z",
-      "sentiment": "neutral",
-      "events": [
-        "신규 매장·팝업"
-      ]
     }
   ],
   "data": {
@@ -569,14 +569,12 @@
     "솔리드옴므": [],
     "시스템옴므": [
       {
-        "title": "[분석] 실적 반등한 한섬, 개선흐름 이어질까",
-        "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10369",
-        "source": "tleaves.co.kr",
-        "pubDate": "2026-12-30T00:30:00.000Z",
+        "title": "K뷰티 다음은 K패션…2027년 한국 대표 수출 산업 될까?",
+        "link": "https://news.tf.co.kr/read/economy/2407811.htm",
+        "source": "news.tf.co.kr",
+        "pubDate": "2027-01-01T15:01:00.000Z",
         "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
+        "events": []
       },
       {
         "title": "고물가에 뜬 가성비…국경 허문 K패션·뷰티 시장 [2026 유통업계 결산...",
@@ -621,14 +619,6 @@
         "events": []
       },
       {
-        "title": "[인사] 충북도",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=333620",
-        "source": "thepublic.kr",
-        "pubDate": "2026-12-29T03:42:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
         "title": "충북도, 민선9기 첫 조직개편 4급 이상 인사 단행 ··· 3급 5명·4급 14...",
         "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202212",
         "source": "ggilbo.com",
@@ -637,11 +627,19 @@
         "events": []
       },
       {
-        "title": "여주 프리미엄 아울렛, 국경을 초월한 세계적 쇼핑단지 만든다",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229905",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-28T23:02:00.000Z",
-        "sentiment": "positive",
+        "title": "[인사]충북도 2027년 1월 1일자",
+        "link": "http://www.breaknews.com/1264726",
+        "source": "breaknews.com",
+        "pubDate": "2026-12-28T11:24:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "김민정·우영미·이용일·이정노·차은녀 부이사관 승진",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taUNEdTBaWUJBemxsQ3RfemxseHdfRjNWMmczZnNEWTZfUWFfT1AzTGJhMERUcXowc01PYm5XUHo1WmthUHE5MGNJbV9CY3l5SlFKenFQajBLYkVPaXctSnowbVZzZmdSWFHSAW5BVV95cUxQbG5Ha1QzdU5jZm1QNUxtckZZN1RkSHhfUTk1RWdfWlFBU1lxZ2U4QW03ZTlXUkV3R05EcHI4WWtxN2E3UHJyTFlwTmY5ODZveFNWYWh1QkV4V3k1aTJaQlZLUUF3dnJrR2U0UE9rdw?oc=5",
+        "source": "중부매일",
+        "pubDate": "2026-12-28T07:56:28.000Z",
+        "sentiment": "neutral",
         "events": []
       },
       {
@@ -656,6 +654,17 @@
       }
     ],
     "준지": [
+      {
+        "title": "[새해 다시 뛰는 패션·뷰티] 절대강자 없는 K-열풍",
+        "link": "http://www.newsdream.kr/news/articleView.html?idxno=125427",
+        "source": "newsdream.kr",
+        "pubDate": "2027-01-01T22:30:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업",
+          "입점·유통"
+        ]
+      },
       {
         "title": "[신년기획 / K뷰티·패션 성장 전략①] 세계로 뻗는 K뷰티·패션···외형...",
         "link": "https://www.seoulfn.com/news/articleView.html?idxno=647222",
@@ -685,14 +694,6 @@
         "events": []
       },
       {
-        "title": "안효섭, 톰 행크스·잭 블랙까지 제쳤다…한국 배우 최초 기록",
-        "link": "https://sports.donga.com/ent/article/all/20261229/135285666/1",
-        "source": "sports.donga.com",
-        "pubDate": "2026-12-29T08:16:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
         "title": "[2026 결산] 내수 둔화 속 해외로 눈 돌린 패션...내년 관건은 '내실'",
         "link": "https://www.mediapen.com/news/view/1147742",
         "source": "mediapen.com",
@@ -714,19 +715,19 @@
         ]
       },
       {
+        "title": "안효섭, 톰 행크스·잭 블랙도 제쳤다…한국 배우 최초 기록 세운 2026년",
+        "link": "https://www.tenasia.co.kr/article/2026122977994",
+        "source": "tenasia.co.kr",
+        "pubDate": "2026-12-29T02:01:00.000Z",
+        "sentiment": "positive",
+        "events": []
+      },
+      {
         "title": "드라마·음원·패션 모두 잡은 안효섭, 팬미팅으로 새해 포문",
         "link": "https://enter.etoday.co.kr/news/view/307315",
         "source": "enter.etoday.co.kr",
         "pubDate": "2026-12-29T00:56:00.000Z",
         "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "할리우드 시상식부터 빌보드·멧 갈라까지…안효섭, 글로벌 스타로 도약...",
-        "link": "https://sports.donga.com/ent/article/all/20261229/135281364/1",
-        "source": "sports.donga.com",
-        "pubDate": "2026-12-29T00:16:00.000Z",
-        "sentiment": "positive",
         "events": []
       }
     ],
@@ -754,13 +755,19 @@
     "비이커": [
       {
         "title": "겨울 사운드 입힌 비이커, 한남 랜드마크 된 아미 ‘홀리데이 공세’",
-        "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/31/20261231023002?wlog_tag3=naver",
-        "source": "seoul.co.kr",
-        "pubDate": "2026-12-30T20:04:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdEtxWS1sam1CZ29Edk1aOTFEUzJtLUU0QkRRNDk2dlpPdTJoMy1nb0xPZGwzdUYyR1FFd0Y1NzVhOXRuU3dHQXl5TmhWY0tVcHU5U3o4c1Q0YUxBWnl5RUxpeExKazF6eXBqa2ZMNDBhT29SUGNUa1BUTQ?oc=5",
+        "source": "서울신문",
+        "pubDate": "2026-12-30T14:21:03.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "비이커·아미, 연말연시 ‘홀리데이 마케팅’",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lV2NzVmhRMnpvX09qOEt0SHpJNXVRb0p2X2tlb1hlWWQzUkhvYkxJbXFselFjMGpEdEJrUGNlampsMHFENFpZSENPMy0xMFFK?oc=5",
+        "source": "문화일보",
+        "pubDate": "2026-12-30T00:25:54.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "[2026 결산] 유니클로는 2조 돌파, 무신사는 상장 추진…달라진 패션 판...",
@@ -783,32 +790,12 @@
         ]
       },
       {
-        "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
-        "link": "https://www.yna.co.kr/view/AKR20261225062500030?input=1195m",
-        "source": "yna.co.kr",
-        "pubDate": "2026-12-26T22:15:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "실적·성장"
-        ]
-      },
-      {
         "title": "[언더 로고] 한국인 옷장에 '브랜드' 심은 삼성물산 패션",
         "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508776",
         "source": "enewstoday.co.kr",
         "pubDate": "2026-12-26T08:47:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "삼성물산, 비이커·아미 앞세워 홀리데이 마케팅",
-        "link": "https://biz.heraldcorp.com/article/10979610?ref=naver",
-        "source": "biz.heraldcorp.com",
-        "pubDate": "2026-12-24T02:32:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
       },
       {
         "title": "[핵심 상권 리포트] 홍대 / 성수·뚝섬 / 이태원·한남",
@@ -822,14 +809,6 @@
       }
     ],
     "톰그레이하운드맨": [
-      {
-        "title": "그거 속옷 브랜드였어?…제니·카리나도 입더니 '대박'",
-        "link": "https://www.hankyung.com/article/2026122734977",
-        "source": "hankyung.com",
-        "pubDate": "2026-12-26T22:36:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
       {
         "title": "'아워레가시·키스’로 대박 친 한섬, 해외 패션 더 키운다",
         "link": "https://www.fnnews.com/news/202612201835347218",
@@ -856,17 +835,6 @@
     "이로맨": [],
     "지오송지오": [
       {
-        "title": "[송년기획] 2026 올해의 인물",
-        "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229874",
-        "source": "apparelnews.co.kr",
-        "pubDate": "2026-12-27T13:02:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "리뉴얼·확장",
-          "협업·신제품"
-        ]
-      },
-      {
         "title": "'독창성' 내세운 지오송지오, 유사 디자인 못 걸렀다...신발 5종 전액 환...",
         "link": "http://www.popcornnews.net/news/articleView.html?idxno=144963",
         "source": "popcornnews.net",
@@ -876,6 +844,24 @@
       }
     ],
     "바버": [
+      {
+        "title": "백화점 3사 새해 나란히 할인 행사…이색 팝업도[위클리 쇼핑]",
+        "link": "https://www.newsis.com/view/NISX20261231_0003931430",
+        "source": "newsis.com",
+        "pubDate": "2027-01-01T22:00:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "신규 매장·팝업"
+        ]
+      },
+      {
+        "title": "바버 비데일 왁스 BARBOUR 자켓 세이지 MWX0018",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqaEhqS0oxc2IzaFZ0cnEydkJsUHBScEkzc2tjZ2VXclBTVzg0QXluUi1ReWtfZEJpX0Q5MktLNmhKazExbjF3?oc=5",
+        "source": "판다랭크",
+        "pubDate": "2027-01-01T07:31:22.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "새해 첫 쇼핑 대전 시작···백화점 3사 할인 경쟁",
         "link": "https://www.newsway.co.kr/news/view?ud=2026123014162891727",
@@ -925,26 +911,26 @@
         "pubDate": "2026-12-30T05:32:00.000Z",
         "sentiment": "neutral",
         "events": []
-      },
-      {
-        "title": "겨울 외투 털어낸다… 백화점 3사, 신년 정기 세일 돌입",
-        "link": "https://www.economytalk.kr/news/articleView.html?idxno=426171",
-        "source": "economytalk.kr",
-        "pubDate": "2026-12-30T05:24:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "“지갑 얇아진 소비자 잡아라”…유통가, 새해부터 할인 공세",
-        "link": "http://www.segyebiz.com/newsView/20261230510743?OutUrl=naver",
-        "source": "segyebiz.com",
-        "pubDate": "2026-12-30T05:16:00.000Z",
-        "sentiment": "positive",
-        "events": []
       }
     ],
     "산드로옴므": [],
     "알레그리": [
+      {
+        "title": "마시밀리아노 알레그리, 2026년 충격적인 실패에도 데 라우렌티스 여전히 지지",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82T0pvOGJwVzdyVkxzbUIzQzh2RVVpZ0h2Q1AtWFpzLVRKX1MtSkd6NjJybVJtcEhsZmdORk1tQWNqbG9rOG9DY0QzNlBhVndMTDZIQnJHZHNyNUJlbjdObkJleldVdw?oc=5",
+        "source": "AllFootball",
+        "pubDate": "2027-01-01T12:12:01.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
+      {
+        "title": "챔피언스리그: 알레그리 밀란, 2026년 22경기서 10승 그쳐 챔스 진출 좌절",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WbjZ0bzVsSElFWldLanJvR19POE53bDhBLUhVbDZKdUlMZE16X3prMHk1MVFtSEljbnktRjZSYThDZU10MHNqQ0oxQ3hLT3lnTlBhem9FTQ?oc=5",
+        "source": "懂球帝",
+        "pubDate": "2026-12-31T18:58:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "\"패딩 일색 겨울 패션은 옛말\"... 코트부터 하이넥까지 선택지 확대 [최...",
         "link": "https://www.meconomynews.com/news/articleView.html?idxno=205248",
@@ -998,24 +984,6 @@
         "events": [
           "실적·성장"
         ]
-      },
-      {
-        "title": "패딩에 밀렸던 코트의 반격…LF, 겨울 아우터 시장 판도 바뀐다",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599185877058",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "2026-12-23T07:48:00.000Z",
-        "sentiment": "neutral",
-        "events": []
-      },
-      {
-        "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
-        "link": "http://www.breaknews.com/1263359",
-        "source": "breaknews.com",
-        "pubDate": "2026-12-23T07:24:00.000Z",
-        "sentiment": "neutral",
-        "events": [
-          "실적·성장"
-        ]
       }
     ],
     "질스튜어트뉴욕": [
@@ -1040,14 +1008,6 @@
         ]
       },
       {
-        "title": "올겨울 '패딩' 대신 '코트'...실루엣 변주부터 캐주얼 코트까지",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=792441",
-        "source": "slist.kr",
-        "pubDate": "2026-12-25T00:22:00.000Z",
-        "sentiment": "positive",
-        "events": []
-      },
-      {
         "title": "유행보다 나다운 스타일…2027년 패션 키워드는 ‘차별화’",
         "link": "https://www.segye.com/newsView/20261224514341?OutUrl=naver",
         "source": "segye.com",
@@ -1068,28 +1028,40 @@
         ]
       },
       {
-        "title": "포근한 날씨가 바꾼 겨울 패션…코트 매출 3배 뛰었다",
-        "link": "https://www.newsis.com/view/NISX20261223_0003921554",
-        "source": "newsis.com",
-        "pubDate": "2026-12-23T20:00:00.000Z",
+        "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
+        "link": "http://www.breaknews.com/1263359",
+        "source": "breaknews.com",
+        "pubDate": "2026-12-23T07:24:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
         ]
       },
       {
-        "title": "패딩에 밀렸던 코트의 반격…LF, 겨울 아우터 시장 판도 바뀐다",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599185877058",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "2026-12-23T07:48:00.000Z",
+        "title": "\"교복 패딩은 이제 그만\"…온화한 겨울 날씨에 '코트' 많이 팔렸다",
+        "link": "https://www.thepublic.kr/news/articleView.html?idxno=332924",
+        "source": "thepublic.kr",
+        "pubDate": "2026-12-23T06:50:00.000Z",
         "sentiment": "neutral",
-        "events": []
+        "events": [
+          "실적·성장"
+        ]
       },
       {
-        "title": "\"온화한 날씨 땡큐\" LF 코트 제품 매출 '껑충'",
-        "link": "http://www.breaknews.com/1263359",
-        "source": "breaknews.com",
-        "pubDate": "2026-12-23T07:24:00.000Z",
+        "title": "[유통가 오늘] 아워홈·LF·오리온·창고43",
+        "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030024",
+        "source": "cnbnews.com",
+        "pubDate": "2026-12-23T06:38:00.000Z",
+        "sentiment": "neutral",
+        "events": [
+          "실적·성장"
+        ]
+      },
+      {
+        "title": "패딩 대신 코트 찾는 소비자들…LF, 주요 브랜드 코트 매출 껑충",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217195",
+        "source": "thefirstmedia.net",
+        "pubDate": "2026-12-23T06:20:00.000Z",
         "sentiment": "neutral",
         "events": [
           "실적·성장"
@@ -1099,13 +1071,11 @@
     "아스페시": [
       {
         "title": "아스페시 재킷과 모토로라 폴더블폰의 공통점은…‘알칸타라’",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=04172166645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "2026-12-31T12:04:00.000Z",
-        "sentiment": "positive",
-        "events": [
-          "협업·신제품"
-        ]
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlZHaDhGRGk4M29DNEV4N1V1XzAwTUpZdzlTOXd0bVNWZExsRGN4X3N4b1RXb1BEUm4zbm1ZaHZ0S3VqSUYyYVJOUHFScUxOcEVXZFVsenEwRTcxREEtaG1DMkdwVE5CMVBCcXJHYTA1b0lWY0ZuWTIzUFBqR1NzQw?oc=5",
+        "source": "이데일리",
+        "pubDate": "2026-12-31T12:02:56.000Z",
+        "sentiment": "neutral",
+        "events": []
       },
       {
         "title": "한섬, 해외패션 브랜드로 승부수",
@@ -1128,11 +1098,11 @@
         ]
       },
       {
-        "title": "현대백화점, 해외패션 50여개 브랜드 할인… 내달 중순까지 순차 진행",
-        "link": "https://biz.chosun.com/distribution/channel/2026/12/24/OELQFCJVTBHV3FAQLE62G4EUVY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "source": "biz.chosun.com",
-        "pubDate": "2026-12-24T00:08:00.000Z",
-        "sentiment": "positive",
+        "title": "한섬, 伊 ‘아스페시’ 첫 매장 개설",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NzY4Um9SRFBPZWI2akw5UnAtZ0c1OFhjQUo2b1J3SzNsVDNnZmdTOEp6eS1SeldwMTZLVUk3bU1RSkh3YThWcHIxY0xSbjJhaTRZSFhwdlVVOTg2RVZfNWd5SWxubHoxNHdETDhIWGZ0WFBLOUcxODZLRFVHNUE?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-27T23:27:37.000Z",
+        "sentiment": "neutral",
         "events": []
       },
       {
@@ -1280,7 +1250,16 @@
         "events": []
       }
     ],
-    "맨온더분": [],
+    "맨온더분": [
+      {
+        "title": "맨온더분, 북미 거래선 확대",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ubzdGWVhJXzJMSmdiS2dhMDROM1pMOW5fLUZINjU1WEZYRk1SdW5xX0FqSGt0cHhFOVdJSEx3U0IzN2ZrWUV4dHZfaG40MWxzVEQxNnFqRkFvT3JXeXR4TjhrVXN2RkdValphVmEzZVBxM0VBR2c?oc=5",
+        "source": "어패럴뉴스",
+        "pubDate": "2026-12-22T15:00:00.000Z",
+        "sentiment": "neutral",
+        "events": []
+      }
+    ],
     "수트서플라이": [
       {
         "title": "“재킷 옷깃 끝이 위를 향한다면”…피크드 라펠 구별법",
@@ -1307,6 +1286,14 @@
     ],
     "TEN-C": [],
     "이스트로그(프레이트)": [
+      {
+        "title": "데상트, 이스트로그와 만나다",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQblNqa3k2MW94NFhIVFVvX2pJVUstdnhDTlc3UGdnVDE5TVd1aU1NOGdOYWRZN2VWa1ItQTUyNS1Mb2wycGNEZERMRlh3ODJLcnZyWERST1VJN3d2WjZrWkVWWTdScmpjeHNEc2d3aXB4M3dvakJ1bjVKMWs1YldkUFZn?oc=5",
+        "source": "패션포스트",
+        "pubDate": "2026-12-28T01:42:19.000Z",
+        "sentiment": "neutral",
+        "events": []
+      },
       {
         "title": "‘아빠 옷’ 이미지 벗는다…헤지스·빈폴·브룩스브라더스, 2030 공략",
         "link": "https://www.asiatime.co.kr/article/20261221500400",
